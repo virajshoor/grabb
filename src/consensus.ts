@@ -740,47 +740,15 @@ export function resolveDevice(db: DatabaseSync, query: string): DeviceResolution
     };
   }
 
-  // 2. FTS5 search on devices_fts
-  const ftsQuery = sanitizeFtsQuery(q);
-  if (ftsQuery) {
-    try {
-      const ftsHit = db
-        .prepare(
-          `SELECT d.*
-           FROM devices_fts f
-           JOIN devices d ON d.id = f.rowid
-           WHERE devices_fts MATCH ?
-           ORDER BY bm25(devices_fts)
-           LIMIT 1`,
-        )
-        .get(ftsQuery);
-      if (ftsHit) {
-        const d = toPlain<(typeof allDevices)[number]>(ftsHit);
-        return {
-          matched: true,
-          confidence: "medium",
-          device: d.display_name,
-          device_scope: d.device_scope,
-          platform: d.platform,
-          brand: d.brand,
-          firmware_families: JSON.parse(d.firmware_families_json || "[]"),
-          high_level_pitfalls: JSON.parse(d.pitfalls_json || "[]"),
-        };
-      }
-    } catch {
-      // Fall through to heuristic
-    }
-  }
-
-  // 3. Heuristic platform fallback
-  let platform: PlatformId = "android_generic";
-  let brand = "generic";
+  // Infer explicit platform hint if obvious in query
+  let inferredPlatform: PlatformId | null = null;
+  let inferredBrand = "generic";
   if (/fire\s*(tv|stick|os|cube)|insignia\s+fire|toshiba\s+fire/i.test(q)) {
-    platform = "fire_tv";
-    brand = "amazon";
+    inferredPlatform = "fire_tv";
+    inferredBrand = "amazon";
   } else if (/google\s*tv|chromecast|tcl|bravia|hisense|onn/i.test(q)) {
-    platform = "google_tv";
-    brand = /tcl/i.test(q)
+    inferredPlatform = "google_tv";
+    inferredBrand = /tcl/i.test(q)
       ? "tcl"
       : /bravia|sony/i.test(q)
         ? "sony"
@@ -790,23 +758,65 @@ export function resolveDevice(db: DatabaseSync, query: string): DeviceResolution
             ? "onn"
             : "google";
   } else if (/android\s*tv|shield|mi\s*box|xiaomi\s*tv/i.test(q)) {
-    platform = "android_tv";
-    brand = /shield|nvidia/i.test(q) ? "nvidia" : /xiaomi|mi\s*box/i.test(q) ? "xiaomi" : "google";
+    inferredPlatform = "android_tv";
+    inferredBrand = /shield|nvidia/i.test(q) ? "nvidia" : /xiaomi|mi\s*box/i.test(q) ? "xiaomi" : "google";
   } else if (/samsung|galaxy|one\s*ui/i.test(q)) {
-    platform = "samsung_oneui";
-    brand = "samsung";
+    inferredPlatform = "samsung_oneui";
+    inferredBrand = "samsung";
   } else if (/xiaomi|redmi|poco|hyperos|miui/i.test(q)) {
-    platform = "xiaomi_hyperos";
-    brand = "xiaomi";
+    inferredPlatform = "xiaomi_hyperos";
+    inferredBrand = "xiaomi";
   }
 
+  // 2. FTS5 search on devices_fts (filtering out generic stopword-only cross-platform mismatches)
+  const ftsQuery = sanitizeFtsQuery(
+    q
+      .replace(/\b(tv|android|phone|tablet|device|smart|4k|pro|max|plus|ultra)\b/gi, " ")
+      .trim() || q,
+  );
+  if (ftsQuery) {
+    try {
+      const ftsHits = db
+        .prepare(
+          `SELECT d.*
+           FROM devices_fts f
+           JOIN devices d ON d.id = f.rowid
+           WHERE devices_fts MATCH ?
+           ORDER BY bm25(devices_fts)
+           LIMIT 5`,
+        )
+        .all(ftsQuery)
+        .map((r) => toPlain<(typeof allDevices)[number]>(r));
+
+      const ftsHit = inferredPlatform
+        ? ftsHits.find((d) => d.platform === inferredPlatform)
+        : ftsHits[0];
+
+      if (ftsHit) {
+        return {
+          matched: true,
+          confidence: "medium",
+          device: ftsHit.display_name,
+          device_scope: ftsHit.device_scope,
+          platform: ftsHit.platform,
+          brand: ftsHit.brand,
+          firmware_families: JSON.parse(ftsHit.firmware_families_json || "[]"),
+          high_level_pitfalls: JSON.parse(ftsHit.pitfalls_json || "[]"),
+        };
+      }
+    } catch {
+      // Fall through to heuristic
+    }
+  }
+
+  // 3. Heuristic platform fallback
   return {
     matched: false,
     confidence: "low",
     device: q,
     device_scope: "all",
-    platform,
-    brand,
+    platform: inferredPlatform || "android_generic",
+    brand: inferredBrand,
     firmware_families: [],
     high_level_pitfalls: [
       "Exact model not found in devices catalog; falling back to platform-wide consensus rules.",

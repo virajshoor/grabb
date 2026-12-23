@@ -7,7 +7,7 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "node --test",
+    "test": "npm run build && node --test tests/grabb.test.ts",
     "build": "tsc",
     "start": "node dist/index.js",
     "seed": "node --experimental-strip-types scripts/build_db.ts"
