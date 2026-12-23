@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "section": "Android TV / Google TV",
+    "query": "Android TV debloat ADB safe to disable packages list",
+    "device": "Android TV"
+  },
+  {
+    "id": 2,
+    "section": "Android TV / Google TV",
+    "query": "Android TV remove ads ADB guide",
+    "device": "Android TV"
+  },
+  {
+    "id": 3,
+    "section": "Android TV / Google TV",
+    "query": "Android TV disable telemetry packages ADB",
+    "device": "Android TV"
+  },
+  {
+    "id": 4,
+    "section": "Android TV / Google TV",
+    "query": "Android TV debloat broke WiFi fix",
+    "device": "Android TV"
+  },
+  {
+    "id": 5,
+    "section": "Android TV / Google TV",
+    "query": "Android TV debloat bootloop bricked recovery",
+    "device": "Android TV"
+  },
+  {
+    "id": 6,
+    "section": "Android TV / Google TV",
+    "query": "Android TV restore disabled packages pm enable rollback",
+    "device": "Android TV"
+  },
+  {
+    "id": 7,
+    "section": "Android TV / Google TV",
+    "query": "Android TV safe debloat list forum",
+    "device": "Android TV"
+  },
+  {
+    "id": 8,
+    "section": "Android TV / Google TV",
+    "query": "Android TV remove bloatware without root ADB",
+    "device": "Android TV"
+  },
+  {
+    "id": 9,
+    "section": "Android TV / Google TV",
+    "query": "Google TV remove ads ADB guide",
+    "device": "Google TV"
+  },
+  {
+    "id": 10,
+    "section": "Android TV / Google TV",
+    "query": "Google TV disable telemetry packages ADB",
+    "device": "Google TV"
+  },
+  {
+    "id": 11,
+    "section": "Android TV / Google TV",
+    "query": "Google TV debloat broke WiFi fix",
+    "device": "Google TV"
+  },
+  {
+    "id": 12,
+    "section": "Android TV / Google TV",
+    "query": "Google TV debloat bootloop bricked recovery",
+    "device": "Google TV"
+  },
+  {
+    "id": 13,
+    "section": "Android TV / Google TV",
+    "query": "Google TV restore disabled packages pm enable rollback",
+    "device": "Google TV"
+  },
+  {
+    "id": 14,
+    "section": "Android TV / Google TV",
+    "query": "Google TV safe debloat list forum",
+    "device": "Google TV"
+  },
+  {
+    "id": 15,
+    "section": "Android TV / Google TV",
+    "query": "Google TV remove bloatware without root ADB",
+    "device": "Google TV"
+  },
+  {
+    "id": 16,
+    "section": "Android TV / Google TV",
+    "query": "Google TV disable OTA updates ADB packages",
+    "device": "Google TV"
+  },
+  {
+    "id": 17,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV disable telemetry packages ADB",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 18,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV debloat broke WiFi fix",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 19,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV debloat bootloop bricked recovery",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 20,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV restore disabled packages pm enable rollback",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 21,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV safe debloat list forum",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 22,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV remove bloatware without root ADB",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 23,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV disable OTA updates ADB packages",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 24,
+    "section": "Android TV / Google TV",
+    "query": "Xiaomi TV replace launcher ADB debloat",
+    "device": "Xiaomi TV"
+  },
+  {
+    "id": 25,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV debloat broke WiFi fix",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 26,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV debloat bootloop bricked recovery",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 27,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV restore disabled packages pm enable rollback",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 28,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV safe debloat list forum",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 29,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV remove bloatware without root ADB",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 30,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV disable OTA updates ADB packages",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 31,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV replace launcher ADB debloat",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 32,
+    "section": "Android TV / Google TV",
+    "query": "TCL Google TV debloat broke settings app fix",
+    "device": "TCL Google TV"
+  },
+  {
+    "id": 33,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV debloat bootloop bricked recovery",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 34,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV restore disabled packages pm enable rollback",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 35,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV safe debloat list forum",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 36,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV remove bloatware without root ADB",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 37,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV disable OTA updates ADB packages",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 38,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV replace launcher ADB debloat",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 39,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV debloat broke settings app fix",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 40,
+    "section": "Android TV / Google TV",
+    "query": "Sony Bravia Google TV packages not to disable debloat warning",
+    "device": "Sony Bravia Google TV"
+  },
+  {
+    "id": 41,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV restore disabled packages pm enable rollback",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 42,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV safe debloat list forum",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 43,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV remove bloatware without root ADB",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 44,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV disable OTA updates ADB packages",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 45,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV replace launcher ADB debloat",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 46,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV debloat broke settings app fix",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 47,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV packages not to disable debloat warning",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 48,
+    "section": "Android TV / Google TV",
+    "query": "Hisense Google TV debloat ADB safe to disable packages list",
+    "device": "Hisense Google TV"
+  },
+  {
+    "id": 49,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV safe debloat list forum",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 50,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV remove bloatware without root ADB",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 51,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV disable OTA updates ADB packages",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 52,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV replace launcher ADB debloat",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 53,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV debloat broke settings app fix",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 54,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV packages not to disable debloat warning",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 55,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV debloat ADB safe to disable packages list",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 56,
+    "section": "Android TV / Google TV",
+    "query": "Chromecast with Google TV remove ads ADB guide",
+    "device": "Chromecast with Google TV"
+  },
+  {
+    "id": 57,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV remove bloatware without root ADB",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 58,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV disable OTA updates ADB packages",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 59,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV replace launcher ADB debloat",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 60,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV debloat broke settings app fix",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 61,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV packages not to disable debloat warning",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 62,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV debloat ADB safe to disable packages list",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 63,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV remove ads ADB guide",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 64,
+    "section": "Android TV / Google TV",
+    "query": "Nvidia Shield TV disable telemetry packages ADB",
+    "device": "Nvidia Shield TV"
+  },
+  {
+    "id": 65,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S disable OTA updates ADB packages",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 66,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S replace launcher ADB debloat",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 67,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S debloat broke settings app fix",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 68,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S packages not to disable debloat warning",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 69,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S debloat ADB safe to disable packages list",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 70,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S remove ads ADB guide",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 71,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S disable telemetry packages ADB",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 72,
+    "section": "Android TV / Google TV",
+    "query": "Mi Box S debloat broke WiFi fix",
+    "device": "Mi Box S"
+  },
+  {
+    "id": 73,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV replace launcher ADB debloat",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 74,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV debloat broke settings app fix",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 75,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV packages not to disable debloat warning",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 76,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV debloat ADB safe to disable packages list",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 77,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV remove ads ADB guide",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 78,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV disable telemetry packages ADB",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 79,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV debloat broke WiFi fix",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 80,
+    "section": "Android TV / Google TV",
+    "query": "onn Google TV debloat bootloop bricked recovery",
+    "device": "onn Google TV"
+  },
+  {
+    "id": 81,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K debloat ADB safe to disable packages list",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 82,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K remove ads ADB guide",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 83,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K disable telemetry packages ADB",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 84,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K debloat broke WiFi fix",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 85,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K debloat bootloop bricked recovery",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 86,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K restore disabled packages pm enable rollback",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 87,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K safe debloat list forum",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 88,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K remove bloatware without root ADB",
+    "device": "Fire TV Stick 4K"
+  },
+  {
+    "id": 89,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max remove ads ADB guide",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 90,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max disable telemetry packages ADB",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 91,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max debloat broke WiFi fix",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 92,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max debloat bootloop bricked recovery",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 93,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max restore disabled packages pm enable rollback",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 94,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max safe debloat list forum",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 95,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max remove bloatware without root ADB",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 96,
+    "section": "Fire TV",
+    "query": "Fire TV Stick 4K Max disable OTA updates ADB packages",
+    "device": "Fire TV Stick 4K Max"
+  },
+  {
+    "id": 97,
+    "section": "Fire TV",
+    "query": "Fire TV Cube disable telemetry packages ADB",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 98,
+    "section": "Fire TV",
+    "query": "Fire TV Cube debloat broke WiFi fix",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 99,
+    "section": "Fire TV",
+    "query": "Fire TV Cube debloat bootloop bricked recovery",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 100,
+    "section": "Fire TV",
+    "query": "Fire TV Cube restore disabled packages pm enable rollback",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 101,
+    "section": "Fire TV",
+    "query": "Fire TV Cube safe debloat list forum",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 102,
+    "section": "Fire TV",
+    "query": "Fire TV Cube remove bloatware without root ADB",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 103,
+    "section": "Fire TV",
+    "query": "Fire TV Cube disable OTA updates ADB packages",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 104,
+    "section": "Fire TV",
+    "query": "Fire TV Cube replace launcher ADB debloat",
+    "device": "Fire TV Cube"
+  },
+  {
+    "id": 105,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite debloat broke WiFi fix",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 106,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite debloat bootloop bricked recovery",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 107,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite restore disabled packages pm enable rollback",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 108,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite safe debloat list forum",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 109,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite remove bloatware without root ADB",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 110,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite disable OTA updates ADB packages",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 111,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite replace launcher ADB debloat",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 112,
+    "section": "Fire TV",
+    "query": "Fire TV Stick Lite debloat broke settings app fix",
+    "device": "Fire TV Stick Lite"
+  },
+  {
+    "id": 113,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV debloat bootloop bricked recovery",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 114,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV restore disabled packages pm enable rollback",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 115,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV safe debloat list forum",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 116,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV remove bloatware without root ADB",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 117,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV disable OTA updates ADB packages",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 118,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV replace launcher ADB debloat",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 119,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV debloat broke settings app fix",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 120,
+    "section": "Fire TV",
+    "query": "Insignia Fire TV packages not to disable debloat warning",
+    "device": "Insignia Fire TV"
+  },
+  {
+    "id": 121,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV restore disabled packages pm enable rollback",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 122,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV safe debloat list forum",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 123,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV remove bloatware without root ADB",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 124,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV disable OTA updates ADB packages",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 125,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV replace launcher ADB debloat",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 126,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV debloat broke settings app fix",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 127,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV packages not to disable debloat warning",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 128,
+    "section": "Fire TV",
+    "query": "Toshiba Fire TV debloat ADB safe to disable packages list",
+    "device": "Toshiba Fire TV"
+  },
+  {
+    "id": 129,
+    "section": "Fire TV",
+    "query": "Fire OS 7 safe debloat list forum",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 130,
+    "section": "Fire TV",
+    "query": "Fire OS 7 remove bloatware without root ADB",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 131,
+    "section": "Fire TV",
+    "query": "Fire OS 7 disable OTA updates ADB packages",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 132,
+    "section": "Fire TV",
+    "query": "Fire OS 7 replace launcher ADB debloat",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 133,
+    "section": "Fire TV",
+    "query": "Fire OS 7 debloat broke settings app fix",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 134,
+    "section": "Fire TV",
+    "query": "Fire OS 7 packages not to disable debloat warning",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 135,
+    "section": "Fire TV",
+    "query": "Fire OS 7 debloat ADB safe to disable packages list",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 136,
+    "section": "Fire TV",
+    "query": "Fire OS 7 remove ads ADB guide",
+    "device": "Fire OS 7"
+  },
+  {
+    "id": 137,
+    "section": "Fire TV",
+    "query": "Fire OS 8 remove bloatware without root ADB",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 138,
+    "section": "Fire TV",
+    "query": "Fire OS 8 disable OTA updates ADB packages",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 139,
+    "section": "Fire TV",
+    "query": "Fire OS 8 replace launcher ADB debloat",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 140,
+    "section": "Fire TV",
+    "query": "Fire OS 8 debloat broke settings app fix",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 141,
+    "section": "Fire TV",
+    "query": "Fire OS 8 packages not to disable debloat warning",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 142,
+    "section": "Fire TV",
+    "query": "Fire OS 8 debloat ADB safe to disable packages list",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 143,
+    "section": "Fire TV",
+    "query": "Fire OS 8 remove ads ADB guide",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 144,
+    "section": "Fire TV",
+    "query": "Fire OS 8 disable telemetry packages ADB",
+    "device": "Fire OS 8"
+  },
+  {
+    "id": 145,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 debloat ADB safe to disable packages list",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 146,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 remove ads ADB guide",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 147,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 disable telemetry packages ADB",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 148,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 debloat broke WiFi fix",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 149,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 debloat bootloop bricked recovery",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 150,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 restore disabled packages pm enable rollback",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 151,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 safe debloat list forum",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 152,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S24 remove bloatware without root ADB",
+    "device": "Samsung Galaxy S24"
+  },
+  {
+    "id": 153,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 remove ads ADB guide",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 154,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 disable telemetry packages ADB",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 155,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 debloat broke WiFi fix",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 156,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 debloat bootloop bricked recovery",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 157,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 restore disabled packages pm enable rollback",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 158,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 safe debloat list forum",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 159,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 remove bloatware without root ADB",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 160,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy S25 disable OTA updates ADB packages",
+    "device": "Samsung Galaxy S25"
+  },
+  {
+    "id": 161,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 disable telemetry packages ADB",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 162,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 debloat broke WiFi fix",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 163,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 debloat bootloop bricked recovery",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 164,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 restore disabled packages pm enable rollback",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 165,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 safe debloat list forum",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 166,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 remove bloatware without root ADB",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 167,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 disable OTA updates ADB packages",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 168,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A55 replace launcher ADB debloat",
+    "device": "Samsung Galaxy A55"
+  },
+  {
+    "id": 169,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 debloat broke WiFi fix",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 170,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 debloat bootloop bricked recovery",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 171,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 restore disabled packages pm enable rollback",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 172,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 safe debloat list forum",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 173,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 remove bloatware without root ADB",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 174,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 disable OTA updates ADB packages",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 175,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 replace launcher ADB debloat",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 176,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy A35 debloat broke settings app fix",
+    "device": "Samsung Galaxy A35"
+  },
+  {
+    "id": 177,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 debloat bootloop bricked recovery",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 178,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 restore disabled packages pm enable rollback",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 179,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 safe debloat list forum",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 180,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 remove bloatware without root ADB",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 181,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 disable OTA updates ADB packages",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 182,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 replace launcher ADB debloat",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 183,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 debloat broke settings app fix",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 184,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy M35 packages not to disable debloat warning",
+    "device": "Samsung Galaxy M35"
+  },
+  {
+    "id": 185,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 restore disabled packages pm enable rollback",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 186,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 safe debloat list forum",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 187,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 remove bloatware without root ADB",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 188,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 disable OTA updates ADB packages",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 189,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 replace launcher ADB debloat",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 190,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 debloat broke settings app fix",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 191,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 packages not to disable debloat warning",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 192,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 6 debloat ADB safe to disable packages list",
+    "device": "Samsung One UI 6"
+  },
+  {
+    "id": 193,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 safe debloat list forum",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 194,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 remove bloatware without root ADB",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 195,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 disable OTA updates ADB packages",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 196,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 replace launcher ADB debloat",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 197,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 debloat broke settings app fix",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 198,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 packages not to disable debloat warning",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 199,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 debloat ADB safe to disable packages list",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 200,
+    "section": "Samsung phones",
+    "query": "Samsung One UI 7 remove ads ADB guide",
+    "device": "Samsung One UI 7"
+  },
+  {
+    "id": 201,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip remove bloatware without root ADB",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 202,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip disable OTA updates ADB packages",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 203,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip replace launcher ADB debloat",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 204,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip debloat broke settings app fix",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 205,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip packages not to disable debloat warning",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 206,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip debloat ADB safe to disable packages list",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 207,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip remove ads ADB guide",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 208,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Z Flip disable telemetry packages ADB",
+    "device": "Samsung Galaxy Z Flip"
+  },
+  {
+    "id": 209,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab disable OTA updates ADB packages",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 210,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab replace launcher ADB debloat",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 211,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab debloat broke settings app fix",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 212,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab packages not to disable debloat warning",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 213,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab debloat ADB safe to disable packages list",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 214,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab remove ads ADB guide",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 215,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab disable telemetry packages ADB",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 216,
+    "section": "Samsung phones",
+    "query": "Samsung Galaxy Tab debloat broke WiFi fix",
+    "device": "Samsung Galaxy Tab"
+  },
+  {
+    "id": 217,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS debloat ADB safe to disable packages list",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 218,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS remove ads ADB guide",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 219,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS disable telemetry packages ADB",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 220,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS debloat broke WiFi fix",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 221,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS debloat bootloop bricked recovery",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 222,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS restore disabled packages pm enable rollback",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 223,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS safe debloat list forum",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 224,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi HyperOS remove bloatware without root ADB",
+    "device": "Xiaomi HyperOS"
+  },
+  {
+    "id": 225,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 remove ads ADB guide",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 226,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 disable telemetry packages ADB",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 227,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 debloat broke WiFi fix",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 228,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 debloat bootloop bricked recovery",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 229,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 restore disabled packages pm enable rollback",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 230,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 safe debloat list forum",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 231,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 remove bloatware without root ADB",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 232,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 13 disable OTA updates ADB packages",
+    "device": "Redmi Note 13"
+  },
+  {
+    "id": 233,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 disable telemetry packages ADB",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 234,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 debloat broke WiFi fix",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 235,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 debloat bootloop bricked recovery",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 236,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 restore disabled packages pm enable rollback",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 237,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 safe debloat list forum",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 238,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 remove bloatware without root ADB",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 239,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 disable OTA updates ADB packages",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 240,
+    "section": "Xiaomi phones",
+    "query": "Redmi Note 14 replace launcher ADB debloat",
+    "device": "Redmi Note 14"
+  },
+  {
+    "id": 241,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 debloat broke WiFi fix",
+    "device": "POCO X6"
+  },
+  {
+    "id": 242,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 debloat bootloop bricked recovery",
+    "device": "POCO X6"
+  },
+  {
+    "id": 243,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 restore disabled packages pm enable rollback",
+    "device": "POCO X6"
+  },
+  {
+    "id": 244,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 safe debloat list forum",
+    "device": "POCO X6"
+  },
+  {
+    "id": 245,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 remove bloatware without root ADB",
+    "device": "POCO X6"
+  },
+  {
+    "id": 246,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 disable OTA updates ADB packages",
+    "device": "POCO X6"
+  },
+  {
+    "id": 247,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 replace launcher ADB debloat",
+    "device": "POCO X6"
+  },
+  {
+    "id": 248,
+    "section": "Xiaomi phones",
+    "query": "POCO X6 debloat broke settings app fix",
+    "device": "POCO X6"
+  },
+  {
+    "id": 249,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 debloat bootloop bricked recovery",
+    "device": "POCO F6"
+  },
+  {
+    "id": 250,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 restore disabled packages pm enable rollback",
+    "device": "POCO F6"
+  },
+  {
+    "id": 251,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 safe debloat list forum",
+    "device": "POCO F6"
+  },
+  {
+    "id": 252,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 remove bloatware without root ADB",
+    "device": "POCO F6"
+  },
+  {
+    "id": 253,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 disable OTA updates ADB packages",
+    "device": "POCO F6"
+  },
+  {
+    "id": 254,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 replace launcher ADB debloat",
+    "device": "POCO F6"
+  },
+  {
+    "id": 255,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 debloat broke settings app fix",
+    "device": "POCO F6"
+  },
+  {
+    "id": 256,
+    "section": "Xiaomi phones",
+    "query": "POCO F6 packages not to disable debloat warning",
+    "device": "POCO F6"
+  },
+  {
+    "id": 257,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 restore disabled packages pm enable rollback",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 258,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 safe debloat list forum",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 259,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 remove bloatware without root ADB",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 260,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 disable OTA updates ADB packages",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 261,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 replace launcher ADB debloat",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 262,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 debloat broke settings app fix",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 263,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 packages not to disable debloat warning",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 264,
+    "section": "Xiaomi phones",
+    "query": "Xiaomi 14 debloat ADB safe to disable packages list",
+    "device": "Xiaomi 14"
+  },
+  {
+    "id": 265,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C safe debloat list forum",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 266,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C remove bloatware without root ADB",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 267,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C disable OTA updates ADB packages",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 268,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C replace launcher ADB debloat",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 269,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C debloat broke settings app fix",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 270,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C packages not to disable debloat warning",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 271,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C debloat ADB safe to disable packages list",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 272,
+    "section": "Xiaomi phones",
+    "query": "Redmi 13C remove ads ADB guide",
+    "device": "Redmi 13C"
+  },
+  {
+    "id": 273,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 remove bloatware without root ADB",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 274,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 disable OTA updates ADB packages",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 275,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 replace launcher ADB debloat",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 276,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 debloat broke settings app fix",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 277,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 packages not to disable debloat warning",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 278,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 debloat ADB safe to disable packages list",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 279,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 remove ads ADB guide",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 280,
+    "section": "Xiaomi phones",
+    "query": "MIUI 14 disable telemetry packages ADB",
+    "device": "MIUI 14"
+  },
+  {
+    "id": 281,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 disable OTA updates ADB packages",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 282,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 replace launcher ADB debloat",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 283,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 debloat broke settings app fix",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 284,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 packages not to disable debloat warning",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 285,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 debloat ADB safe to disable packages list",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 286,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 remove ads ADB guide",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 287,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 disable telemetry packages ADB",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 288,
+    "section": "Xiaomi phones",
+    "query": "HyperOS 2 debloat broke WiFi fix",
+    "device": "HyperOS 2"
+  },
+  {
+    "id": 289,
+    "section": "Cross-device failures and tools",
+    "query": "CleanYourTV github issues bricked bootloop models",
+    "device": "Cross-device failures and tools"
+  },
+  {
+    "id": 290,
+    "section": "Cross-device failures and tools",
+    "query": "tv-detox github issues bootloop Android TV",
+    "device": "Android TV"
+  },
+  {
+    "id": 291,
+    "section": "Cross-device failures and tools",
+    "query": "dumbtv Fire TV github issues broken",
+    "device": "Fire TV"
+  },
+  {
+    "id": 292,
+    "section": "Cross-device failures and tools",
+    "query": "Universal Android Debloater safe list Samsung Xiaomi",
+    "device": "Samsung"
+  },
+  {
+    "id": 293,
+    "section": "Cross-device failures and tools",
+    "query": "pm disable-user broke TV recovery factory reset",
+    "device": "Cross-device failures and tools"
+  },
+  {
+    "id": 294,
+    "section": "Cross-device failures and tools",
+    "query": "Android TV debloat removed package cast broken fix",
+    "device": "Android TV"
+  },
+  {
+    "id": 295,
+    "section": "Cross-device failures and tools",
+    "query": "Fire TV debloat home button broken fix",
+    "device": "Fire TV"
+  },
+  {
+    "id": 296,
+    "section": "Cross-device failures and tools",
+    "query": "Samsung debloat broke banking apps Knox Play Integrity",
+    "device": "Samsung"
+  },
+  {
+    "id": 297,
+    "section": "Cross-device failures and tools",
+    "query": "Xiaomi debloat broke notifications gestures fix",
+    "device": "Xiaomi"
+  },
+  {
+    "id": 298,
+    "section": "Cross-device failures and tools",
+    "query": "HyperOS remove MSA ads daemon ADB",
+    "device": "HyperOS"
+  },
+  {
+    "id": 299,
+    "section": "Cross-device failures and tools",
+    "query": "Android debloat package list safe recommended XDA",
+    "device": "Android"
+  },
+  {
+    "id": 300,
+    "section": "Cross-device failures and tools",
+    "query": "debloat TV Claude Code ADB viral prompt risks",
+    "device": "Cross-device failures and tools"
+  }
+]

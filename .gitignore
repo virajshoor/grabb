@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/grabb.db-wal
+data/grabb.db-shm
+.DS_Store
+*.log
+.env
+.env.*
