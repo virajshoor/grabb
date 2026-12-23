@@ -76,8 +76,7 @@ export function openGrabbDb(dbPath = resolveDbPath(), readOnly = false): Databas
   });
 
   db.exec("PRAGMA busy_timeout = 5000;");
-  if (!readOnly) {
-    db.exec("PRAGMA journal_mode = WAL;");
+  if (!readOnly && dbPath === ":memory:") {
     db.exec("PRAGMA synchronous = NORMAL;");
   }
 
