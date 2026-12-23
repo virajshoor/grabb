@@ -18,19 +18,37 @@ walmart.com ebay.com ebay.co.uk makeuseof.com howtogeek.com techradar.com tomsgu
 digitaltrends.com lifewire.com pcmag.com cnet.com beebom.com guidingtech.com
 gadgetstouse.com smartprix.com 91mobiles.com cashify.in imyfone.com tenorshare.com
 drfone.wondershare.com easeus.com aliexpress.com flipkart.com play.google.com
+thedroidguy.com getdroidtips.com appitika.com en.androidguias.com androidguias.com
+en.androidayuda.com en.androidsis.com lifetips.alibaba.com time.news webnuz.com
+wikihow.com minitool.com mobikin.com cybernews.com engadget.com pcworld.com
+alphr.com cloudwards.net tbreak.com technicskeyboard.com howpremium.com
+gadgetjunction.in explainx.ai toolyardhub.com techbiva.com techqe.com
+fixmytablet.net droidrooter.com androidinfotech.com androidscroll.com yugatech.com
+gizchina.com cloudspress.com androidpolice.com androidauthority.com appuals.com
+tvcomparepro.com technobezz.com theverge.com slashgear.com pocket-lint.com
+lifehacker.com groovypost.com hardreset.info ihardreset.com blog.csdn.net csdn.net
+gadgets360.com asurion.com justanswer.com robots.net smarthomestarter.com
+techwiser.com ytechb.com addicivetips.com addictivetips.com techrepublic.com
+techsarjan.com techrbun.com techjunctions.com moneycontrol.com sundayguardianlive.com
+grokipedia.com mashable.com cbc.ca att.com o2.co.uk phonerepair.co.uk
+whizz-experts.com whizz-mobile.com laptopjudge.com laptop251.com
 """.split())
 CODE = set("github.com raw.githubusercontent.com gist.github.com gitlab.com codeberg.org".split())
 SPECIAL = set("""
-tvbloat.com debloattv.com tvdebloat.com adbtoolkit.com aftvnews.com deepwiki.com
+tvbloat.com debloattv.com tvdebloat.com adbtoolkit.com adbkit.com aftvnews.com deepwiki.com
 techdoctoruk.com kodi.wiki androidtvnews.com grapheneos.org lineageos.org xiaomi.eu
-selinuxproject.org source.android.com developer.android.com
+selinuxproject.org source.android.com developer.android.com avsforum.com
+android.stackexchange.com stackoverflow.com cleanyour.tv cleanyourtv.tools cleanyourtv.wiki
+tidytv.winkle.dev tvremotely.com firetoolbox.net dumbtv.org dev.to github.io gitlab.io
+xiaomifirmware.com velmo.one
 """.split())
 SUBS = set("""
 androidtv firetv degoogle googletv shieldandroidtv android samsunggalaxy galaxys24
-galaxys25 oneui xiaomi pocophones hyperos miui bravia hisense tcltvs chromecast
+galaxys25 galaxys23 galaxytab oneui xiaomi pocophones redmi hyperos miui bravia hisense
+tcltvs chromecast mibox onngoogletv universalandroiddebloater
 """.split())
-BASE = {"tier1_github": 42, "tier1_xda": 40, "tier1_reddit": 33,
-        "tier2_specialist_blog": 28, "other": 0}
+BASE = {"tier1_github": 44, "tier1_xda": 42, "tier1_reddit": 39,
+        "tier2_specialist_blog": 34, "tier3_technical_blog": 16, "other": 0}
 FAIL = re.compile(r"\b(?:boot[ -]?loops?|(?:un)?brick(?:ed|ing)?|broke[n]?|wi[ -]?fi|settings|"
                   r"cast(?:ing)?|knox|banking|roll[ -]?back|pm enable|never disable|warnings?|"
                   r"issues?|fix(?:ed|es)?|fail(?:ure|ed)?|crash(?:es|ed)?)\b", re.I)
@@ -95,10 +113,10 @@ def classify(row: Row) -> Tuple[str, str]:
         tier = "tier1_xda"
     elif host == "reddit.com":
         tier = "tier1_reddit"
-    elif matches(host, SPECIAL) or tech.difference({"package", "packages"}) or (
-            failures and re.search(r"boot[ -]?loop|brick|broke|rollback|crash", content, re.I)
-            and re.search(r"android|fire ?tv|google ?tv|xiaomi|samsung|miui|hyperos|one ?ui", context, re.I)):
+    elif matches(host, SPECIAL):
         tier = "tier2_specialist_blog"
+    elif re.search(r"\b(?:pm (?:disable|enable|uninstall)|com\.[a-z][a-z0-9_]*\.[a-z0-9_.]+)\b", context, re.I):
+        tier = "tier3_technical_blog"
     else:
         tier = "other"
 
@@ -129,7 +147,7 @@ def classify(row: Row) -> Tuple[str, str]:
         return "blocked", "shopping"
     if (not path and not matches(host, SPECIAL) and not tech) or tier == "other":
         return tier, "low signal"
-    if tier == "tier1_reddit" and not re.fullmatch(r"/r/[^/]+/comments/[a-z0-9]+", path):
+    if tier == "tier1_reddit" and not re.fullmatch(r"/r/[^/]+/(?:comments/[a-z0-9]+|wiki(?:/.*)?)", path):
         return tier, "non-thread"
     if tier == "tier1_xda" and not (thread or tech.difference({"package", "packages", "selinux"})):
         return tier, "generic XDA"
