@@ -128,6 +128,95 @@ PATTERNS = {v: re.compile(r"\b(?:" + s + r")\b", re.I) for v, s in RULES.items()
 RANK = {v: n for n, v in enumerate(reversed(RULES))}
 LOCK = {"causes_bootloop", "never_touch"}
 
+CORE_PROTECTED_NEVER_TOUCH = {
+    "com.google.android.inputmethod.latin",
+    "com.google.android.tungsten.setupwraith",
+    "com.google.android.partnersetup",
+    "com.android.tv.settings",
+    "com.android.settings",
+    "com.android.systemui",
+    "com.google.android.webview",
+    "com.android.vending",
+    "com.google.android.gms",
+    "com.google.android.gsf",
+}
+CORE_PROTECTED_CAUTION = {
+    "com.google.android.leanbacklauncher",
+    "com.google.android.tvlauncher",
+    "com.google.android.apps.tv.launcherx",
+}
+
+FEATURE_BREAK_PATTERNS = [
+    (r"wi-?fi|network|ethernet|internet", "Wi-Fi / network connectivity"),
+    (r"settings|tv\.settings", "Settings app access"),
+    (r"launcher|home\s*(?:button|screen)", "Home screen / launcher navigation"),
+    (r"cast|chromecast|mediashell", "Chromecast / casting"),
+    (r"remote|voice|alexa|assistant|mic", "Remote control / voice assistant"),
+    (r"hdmi|cec", "HDMI-CEC control"),
+    (r"keyboard|inputmethod|gboard", "On-screen keyboard input"),
+    (r"webview", "In-app web views and sign-in screens"),
+    (r"knox|banking|play integrity|safetynet|wallet", "Banking apps / Knox / Play Integrity"),
+    (r"notification|push|gesture", "Notifications or system gestures"),
+    (r"play store|vending|appstore", "App store / updates"),
+    (r"ota|system update", "System OTA updates"),
+    (r"bluetooth|pairing", "Bluetooth / accessory pairing"),
+]
+
+
+def clean_firmware_token(raw):
+    s = re.sub(r"\s+", " ", str(raw or "")).strip()
+    if not s or "/" in s or len(s) > 32:
+        return None
+    checks = [
+        (r"^android\s*tv\s*(\d+)(?:\.\d+)?$", 9, 15, "Android TV"),
+        (r"^google\s*tv\s*(\d+)(?:\.\d+)?$", 11, 15, "Google TV"),
+        (r"^fire\s*os\s*(\d+)(?:\.\d+)?$", 5, 8, "Fire OS"),
+        (r"^one\s*ui\s*(\d+(?:\.\d+)?)$", 4, 7, "One UI"),
+        (r"^miui\s*(\d+)$", 12, 14, "MIUI"),
+        (r"^hyper\s*os\s*(\d+(?:\.\d+)?)$", 1, 2, "HyperOS"),
+        (r"^android\s*(\d+)$", 10, 16, "Android"),
+    ]
+    for pat, lo, hi, label in checks:
+        m = re.match(pat, s, re.I)
+        if m:
+            ver_str = m.group(1)
+            major = int(ver_str.split(".")[0])
+            if lo <= major <= hi:
+                return f"{label} {ver_str}"
+    return None
+
+
+def summarize_symptom(vote, context):
+    """Synthesize original concise factual summaries — never emit raw copied forum/manual prose."""
+    hits = [label for pat, label in FEATURE_BREAK_PATTERNS if re.search(pat, context, re.I)]
+    if vote == "causes_bootloop":
+        if hits:
+            return f"Bootloop or brick risk reported; also impacts {', '.join(hits[:2])}."
+        return "Bootloop or soft-brick risk reported after disabling."
+    if vote == "never_touch":
+        if hits:
+            return f"Load-bearing system component affecting {', '.join(hits[:2])}; do not disable."
+        return "Marked load-bearing / do-not-disable by community evidence."
+    if vote == "breaks_feature":
+        if hits:
+            return f"Reported breakage: {', '.join(hits[:2])}."
+        return "Reported feature breakage or app crashes after disabling."
+    if vote == "caution":
+        if hits:
+            return f"Caution: may affect {', '.join(hits[:2])} depending on firmware."
+        return "Caution: optional component with firmware-dependent side effects."
+    return ""
+
+
+def summarize_safe_note(action):
+    labels = {
+        "ad_telemetry_removal": "Telemetry or promotional package; reversible via pm enable.",
+        "launcher_replace": "Launcher-related package; ensure an alternate launcher is active first.",
+        "ota_block": "OTA update component; disabling stops automatic firmware updates.",
+        "adb_uninstall_user0": "User-0 removable bloatware; restore via cmd package install-existing.",
+    }
+    return labels.get(action, "Reversible debloat candidate; disable with pm disable-user --user 0.")
+
 
 def verdict(text):
     return next((v for v, regex in PATTERNS.items() if regex.search(text)), None)
@@ -187,25 +276,21 @@ def extract(page, src):
             vote = verdict(context)
             if vote == "safe" and re.search(r"\b(?:not|never|don.t|avoid|cannot|shouldn.t|without|unsure)\b|\?", local, re.I):
                 vote = "caution"
+            # Core-system safety guardrails prevent misclassifying keyboards/launchers/settings/WebView as safe
+            if pkg in CORE_PROTECTED_NEVER_TOUCH and vote in ("safe", "caution"):
+                vote = "never_touch"
+            elif pkg in CORE_PROTECTED_CAUTION and vote == "safe":
+                vote = "caution"
             if not vote or (pkg in best and RANK[best[pkg][0]["verdict"]] >= RANK[vote]):
                 continue
-            symptom = ""
-            if vote != "safe":
-                detail = next((s for s in [local, section, *nearby] if PATTERNS[vote].search(s)), local)
-                symptom = detail.replace(pkg, "").strip(" |#*:-`")[:150]
-            start = max(0, line.index(pkg) - 100)
-            fw = next((matches for h in reversed(headings.values())
-                       if (matches := firmware_mentions(h))), None)
-            fw = fw or page.get("firmware_mentions") or ["unspecified"]
-            excerpt = line[start:start+300]
-            if not PATTERNS[vote].search(line):
-                for j in range(max(0, i-2), min(len(lines), i+3)):
-                    if PATTERNS[vote].search(lines[j]):
-                        snippet = "\n".join(lines[min(i,j):max(i,j)+1])
-                        if len(snippet) <= 300 and snippet in page["markdown"]:
-                            excerpt = snippet
-                            break
-            row = dict(package_id=pkg, verdict=vote, firmware_hint=fw[0], breaks_what=symptom,
+            symptom = summarize_symptom(vote, context) if vote != "safe" else ""
+            raw_fws = next((matches for h in reversed(headings.values())
+                            if (matches := firmware_mentions(h))), None) or page.get("firmware_mentions") or []
+            clean_fws = [cf for f in raw_fws if (cf := clean_firmware_token(f))]
+            fw_hint = clean_fws[0] if clean_fws else "unspecified"
+            # Store original synthesized summary only — never verbatim forum/manual prose
+            excerpt = symptom or summarize_safe_note(method(local + " " + heading))
+            row = dict(package_id=pkg, verdict=vote, firmware_hint=fw_hint, breaks_what=symptom,
                        source_url=src["url"], source_type=src["source_type"], source_date=src["published_date"],
                        excerpt=excerpt)
             best[pkg] = row, method(local + " " + heading)
@@ -244,11 +329,12 @@ def procedures(groups, evidence, sources):
             if action not in ("rollback", "recovery"):
                 cmd = "pm uninstall -k" if action == "adb_uninstall_user0" else "pm disable-user"
                 disable.append(dict(package_id=pkg, category=action, recommended_cmd=f"{cmd} --user 0 {pkg}",
-                                    rollback_cmd=restore, notes=votes[0]["excerpt"]))
+                                    rollback_cmd=restore, notes=summarize_safe_note(action)))
             steps.append(dict(order=len(steps)+1, action="Restore package", command="adb shell " + restore))
+        fw_set = sorted({cf for r in rows if (cf := clean_firmware_token(r["firmware_hint"]))})
         yield dict(slug=f"{platform}-{scope}-{action}".replace("_", "-"), device=rows[0]["device"],
                    platform=platform, device_scope=scope, method=action,
-                   firmware_range=", ".join(sorted({r["firmware_hint"] for r in rows} - {"unspecified"})) or "unspecified",
+                   firmware_range=", ".join(fw_set[:3]) or "unspecified",
                    packages_to_disable=disable, packages_never_to_touch=never, rollback_steps=steps,
                    known_breakages=issues, risk_level="do_not_touch" if never and not disable else "caution",
                    source_links=[dict(url=u, source_type=sources[u]["source_type"], date=sources[u]["published_date"])

@@ -1,21 +1,23 @@
 # Corpus extraction
 
-- Pages kept 252 of 254
+- Pages kept 416 of 418
 - Skipped 2 (duplicate or mirror)
-- Distinct packages 1512
-- Evidence rows 4219
-- Procedures 102
+- Distinct packages 1761
+- Evidence rows 5765
+- Procedures 129
 
 ## Verdicts
 
-- causes_bootloop 104
-- never_touch 171
-- breaks_feature 190
-- caution 198
-- safe 3556
+- causes_bootloop 123
+- never_touch 324
+- breaks_feature 235
+- caution 341
+- safe 4742
 
-## Preliminary conflicts (158)
+## Preliminary conflicts (179)
 
+- android_generic / all / com.google.android.videos — caution, safe
+- android_generic / all / com.tcl.ttvs — caution, safe
 - android_tv / all / com.amazon.amazonvideo.livingroom — causes_bootloop, safe
 - android_tv / all / com.google.android.tv.remote.service — breaks_feature, safe
 - android_tv / all / com.google.android.tvrecommendations — breaks_feature, safe
@@ -23,7 +25,8 @@
 - android_tv / all / com.netflix.ninja — causes_bootloop, safe
 - android_tv / all / com.samsung.android.game.gos — caution, safe
 - android_tv / all / com.samsung.android.samsungpass — caution, safe
-- android_tv / mi_box_s / com.google.android.tvlauncher — caution, safe
+- android_tv / all / com.sony.dtv.interactivetvutil — never_touch, safe
+- android_tv / all / com.sony.dtv.webapi.core — never_touch, safe
 - android_tv / mi_box_s / com.mi.globalminusscreen — caution, safe
 - android_tv / mi_box_s / com.mitv.milinkservice — breaks_feature, safe
 - android_tv / mi_box_s / com.mitv.tvhome.atv — breaks_feature, safe
@@ -36,17 +39,19 @@
 - android_tv / mi_box_s / com.miui.miservice — caution, safe
 - android_tv / mi_box_s / com.miui.msa.global — causes_bootloop, caution, safe
 - android_tv / mi_box_s / com.xiaomi.account — caution, never_touch, safe
+- android_tv / mi_box_s / com.xiaomi.android.tvsetup.partnercustomizer — caution, safe
 - android_tv / mi_box_s / com.xiaomi.mipicks — never_touch, safe
 - android_tv / mi_box_s / com.xm.webcontent — breaks_feature, safe
 - android_tv / nvidia_shield_tv / com.google.android.feedback — breaks_feature, safe
-- android_tv / nvidia_shield_tv / com.google.android.leanbacklauncher — caution, safe
-- android_tv / nvidia_shield_tv / com.google.android.tvlauncher — caution, safe
 - android_tv / nvidia_shield_tv / com.nvidia.feedback — breaks_feature, safe
 - android_tv / nvidia_shield_tv / com.nvidia.nvgamecast — caution, safe
-- android_tv / xiaomi_tv / com.android.vending — never_touch, safe
+- android_tv / xiaomi_tv / com.google.android.katniss — never_touch, safe
+- android_tv / xiaomi_tv / com.mitv.gallery — never_touch, safe
 - android_tv / xiaomi_tv / com.xiaomi.mitv.tvmanager — never_touch, safe
+- android_tv / xiaomi_tv / com.xiaomi.mitv.updateservice — never_touch, safe
 - fire_tv / all / com.amazon.avod — breaks_feature, never_touch, safe
 - fire_tv / all / com.amazon.cardinal — breaks_feature, safe
+- fire_tv / all / com.amazon.ceviche — breaks_feature, safe
 - fire_tv / all / com.amazon.device.messaging — breaks_feature, safe
 - fire_tv / all / com.amazon.device.metrics — never_touch, safe
 - fire_tv / all / com.amazon.device.settings — breaks_feature, safe
@@ -59,6 +64,7 @@
 - fire_tv / all / com.amazon.ssmsys — caution, safe
 - fire_tv / all / com.amazon.tcomm — breaks_feature, caution, safe
 - fire_tv / all / com.amazon.tcomm.client — caution, safe
+- fire_tv / all / com.amazon.tv.acr — breaks_feature, safe
 - fire_tv / all / com.amazon.tv.forcedotaupdater.v2 — caution, safe
 - fire_tv / all / com.amazon.tv.ime — causes_bootloop, caution, never_touch, safe
 - fire_tv / all / com.amazon.tv.launcher — causes_bootloop, never_touch, safe
@@ -66,42 +72,52 @@
 - fire_tv / all / com.amazon.tv.oobe — never_touch, safe
 - fire_tv / all / com.amazon.venezia — never_touch, safe
 - fire_tv / all / com.amazon.vizzini — never_touch, safe
+- fire_tv / all / com.amazon.wifilocker — breaks_feature, safe
 - fire_tv / all / com.android.providers.downloads — causes_bootloop, safe
-- fire_tv / all / com.android.systemui — causes_bootloop, safe
 - fire_tv / all / com.fireos.arcus.proxy — caution, safe
+- fire_tv / fire_tv_cube / com.amazon.adep — causes_bootloop, safe
+- fire_tv / fire_tv_cube / com.amazon.device.software.ota — caution, safe
+- fire_tv / fire_tv_cube / com.amazon.tv.livetv — breaks_feature, safe
+- fire_tv / fire_tv_stick_lite / com.amazon.tv.launcher — caution, safe
+- fire_tv / fire_tv_stick_lite / com.amazon.tv.oobe — never_touch, safe
+- fire_tv / insignia_fire_tv / com.amazon.avod — breaks_feature, safe
 - google_tv / all / com.amazon.amazonvideo.livingroom — causes_bootloop, safe
 - google_tv / all / com.android.htmlviewer — causes_bootloop, safe
 - google_tv / all / com.android.providers.downloads — never_touch, safe
-- google_tv / all / com.google.android.gms — never_touch, safe
-- google_tv / all / com.google.android.gsf — never_touch, safe
 - google_tv / all / com.google.android.music — causes_bootloop, safe
 - google_tv / all / com.google.android.tv.remote.service — breaks_feature, safe
-- google_tv / all / com.google.android.tvlauncher — caution, safe
 - google_tv / all / com.google.android.tvrecommendations — caution, safe
 - google_tv / all / com.google.android.videos — causes_bootloop, caution, safe
 - google_tv / all / com.netflix.ninja — causes_bootloop, safe
+- google_tv / hisense_google_tv / com.google.android.feedback — breaks_feature, safe
 - google_tv / hisense_google_tv / com.vidaa.oemtabcontentprovider — breaks_feature, safe
+- google_tv / hisense_google_tv / com.vt.fte — never_touch, safe
+- google_tv / hisense_google_tv / com.vt.remoteupgrade — breaks_feature, safe
 - google_tv / hisense_google_tv / com.vt.storemode — breaks_feature, safe
-- google_tv / hisense_google_tv / com.vt.tv.aiot — breaks_feature, safe
-- google_tv / hisense_google_tv / com.vt.tv.customerlauncher — breaks_feature, safe
-- google_tv / hisense_google_tv / com.vt.tv.dlna — breaks_feature, safe
+- google_tv / hisense_google_tv / com.vt.tv.aiot — breaks_feature, never_touch, safe
+- google_tv / hisense_google_tv / com.vt.tv.b2b — never_touch, safe
+- google_tv / hisense_google_tv / com.vt.tv.customerlauncher — breaks_feature, never_touch, safe
+- google_tv / hisense_google_tv / com.vt.tv.dlna — breaks_feature, never_touch, safe
 - google_tv / hisense_google_tv / com.vt.tv.evservice — breaks_feature, safe
+- google_tv / hisense_google_tv / com.vt.tv.interactive — never_touch, safe
+- google_tv / hisense_google_tv / com.vt.tv.ota — breaks_feature, safe
 - google_tv / hisense_google_tv / com.vt.tv.protector — breaks_feature, safe
-- google_tv / hisense_google_tv / com.vt.tv.smartsense — breaks_feature, safe
+- google_tv / hisense_google_tv / com.vt.tv.smartsense — breaks_feature, never_touch, safe
 - google_tv / hisense_google_tv / com.vt.tv.smartsense.ui — breaks_feature, safe
-- google_tv / hisense_google_tv / com.vt.tv.smartservice — breaks_feature, safe
-- google_tv / hisense_google_tv / com.vt.udpserver — breaks_feature, safe
+- google_tv / hisense_google_tv / com.vt.tv.smartservice — breaks_feature, never_touch, safe
+- google_tv / hisense_google_tv / com.vt.udpserver — breaks_feature, never_touch, safe
 - google_tv / hisense_google_tv / net.vidaatv.hisense.android.tv — breaks_feature, safe
 - google_tv / hisense_google_tv / tv.mopa.ginga — breaks_feature, safe
-- google_tv / onn_google_tv / com.google.android.tungsten.setupwraith — breaks_feature, safe
 - google_tv / sony_bravia_google_tv / com.google.android.katniss — never_touch, safe
 - google_tv / sony_bravia_google_tv / com.google.android.tts — never_touch, safe
 - google_tv / sony_bravia_google_tv / com.google.android.tvrecommendations — never_touch, safe
+- google_tv / sony_bravia_google_tv / com.sony.dtv.interactivetvutil — never_touch, safe
+- google_tv / sony_bravia_google_tv / com.sony.dtv.irbservice — never_touch, safe
+- google_tv / sony_bravia_google_tv / com.sony.dtv.privacypolicy — never_touch, safe
 - google_tv / sony_bravia_google_tv / com.sony.dtv.system.crashlog — breaks_feature, safe
-- google_tv / tcl_google_tv / com.google.android.tungsten.setupwraith — breaks_feature, safe
+- google_tv / sony_bravia_google_tv / com.sony.dtv.webapi.core — never_touch, safe
 - google_tv / tcl_google_tv / com.tcl.waterfall.overseas — causes_bootloop, safe
 - samsung_oneui / all / com.android.chrome — breaks_feature, safe
-- samsung_oneui / all / com.android.vending — never_touch, safe
 - samsung_oneui / all / com.google.android.apps.restore — breaks_feature, safe
 - samsung_oneui / all / com.google.android.apps.tachyon — breaks_feature, caution, safe
 - samsung_oneui / all / com.google.android.setupwizard — causes_bootloop, safe
@@ -130,8 +146,7 @@
 - samsung_oneui / all / com.sec.android.app.samsungapps — caution, safe
 - samsung_oneui / all / com.sec.android.app.sbrowser — breaks_feature, safe
 - samsung_oneui / samsung_galaxy_tab / com.android.dynsystem — causes_bootloop, safe
-- samsung_oneui / samsung_galaxy_tab / com.google.android.gms — never_touch, safe
-- samsung_oneui / samsung_galaxy_tab / com.google.android.gsf — never_touch, safe
+- samsung_oneui / samsung_galaxy_tab / com.google.android.gm — caution, safe
 - samsung_oneui / samsung_galaxy_tab / com.samsung.android.kgclient — never_touch, safe
 - xiaomi_hyperos / all / com.android.chrome — caution, safe
 - xiaomi_hyperos / all / com.android.provision — causes_bootloop, safe
@@ -144,22 +159,28 @@
 - xiaomi_hyperos / all / com.facebook.system — caution, safe
 - xiaomi_hyperos / all / com.google.android.apps.youtube.music — caution, safe
 - xiaomi_hyperos / all / com.google.android.gms.location.history — never_touch, safe
-- xiaomi_hyperos / all / com.google.android.partnersetup — causes_bootloop, safe
 - xiaomi_hyperos / all / com.google.android.setupwizard — causes_bootloop, safe
+- xiaomi_hyperos / all / com.mi.android.globallauncher — caution, safe
+- xiaomi_hyperos / all / com.mi.android.globalminusscreen — breaks_feature, safe
 - xiaomi_hyperos / all / com.mi.globalbrowser — caution, safe
 - xiaomi_hyperos / all / com.mi.globalminusscreen — caution, safe
 - xiaomi_hyperos / all / com.miui.analytics — caution, safe
+- xiaomi_hyperos / all / com.miui.audiomonitor — caution, safe
 - xiaomi_hyperos / all / com.miui.bugreport — caution, safe
+- xiaomi_hyperos / all / com.miui.cleanmaster — caution, safe
 - xiaomi_hyperos / all / com.miui.daemon — caution, safe
+- xiaomi_hyperos / all / com.miui.gallery — breaks_feature, caution, safe
 - xiaomi_hyperos / all / com.miui.global.packageinstaller — causes_bootloop, safe
 - xiaomi_hyperos / all / com.miui.micloudsync — never_touch, safe
 - xiaomi_hyperos / all / com.miui.miservice — caution, safe
 - xiaomi_hyperos / all / com.miui.msa.global — caution, safe
+- xiaomi_hyperos / all / com.miui.notes — caution, safe
 - xiaomi_hyperos / all / com.miui.player — caution, safe
 - xiaomi_hyperos / all / com.miui.securityadd — causes_bootloop, never_touch, safe
 - xiaomi_hyperos / all / com.miui.securitycenter — causes_bootloop, safe
 - xiaomi_hyperos / all / com.miui.securitycore — causes_bootloop, safe
 - xiaomi_hyperos / all / com.miui.videoplayer — caution, safe
+- xiaomi_hyperos / all / com.miui.voicetrigger — caution, safe
 - xiaomi_hyperos / all / com.miui.yellowpage — caution, safe
 - xiaomi_hyperos / all / com.netflix.partner.activation — caution, safe
 - xiaomi_hyperos / all / com.tencent.soter.soterserver — caution, safe

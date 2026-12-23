@@ -1,10 +1,10 @@
 import type { DatabaseSync } from "node:sqlite";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { verifyApiKey } from "./auth.js";
 import {
   type AuditedPackage,
   type ConsensusRow,
+  CORE_PROTECTED_PACKAGES,
   lookupPackageAudit,
   recomputeAffectedProcedures,
   recomputePackageConsensus,
@@ -32,35 +32,24 @@ function jsonResult(data: Record<string, unknown>, isError = false) {
   };
 }
 
-function unpaidError(tool: string, reason?: string) {
-  return jsonResult(
-    {
-      error: "api_key_required",
-      tool,
-      message: reason || "Paid API key required for this tool.",
-      free_alternatives: [
-        "identify_device",
-        "check_debloat_list",
-        "get_safe_basics",
-        "report_outcome",
-      ],
-    },
-    true,
-  );
-}
-
 export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSync): void {
   // ==========================================================================
-  // 1. FREE: identify_device
+  // 1. identify_device
   // ==========================================================================
   server.registerTool(
     "identify_device",
     {
       title: "Identify Device & Coverage",
       description:
-        "Free. Resolves a TV or phone model/brand/OS string into grabb's canonical device_scope, platform, known pitfalls, and verified coverage/conflict counts.",
+        "Resolves a TV or phone model/brand/OS string into grabb's canonical device_scope, platform, known pitfalls, and verified coverage/conflict counts.",
       inputSchema: {
-        query: z.string().min(2).max(160).describe("Model, brand, or OS string (e.g. 'TCL QM8 Google TV 14', 'Fire TV Stick 4K Max', 'Galaxy S24 One UI 7')."),
+        query: z
+          .string()
+          .min(2)
+          .max(160)
+          .describe(
+            "Model, brand, or OS string (e.g. 'TCL Google TV 14', 'Fire TV Stick 4K Max', 'Galaxy S24 One UI 7').",
+          ),
       },
     },
     async ({ query }) => {
@@ -118,17 +107,21 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
   );
 
   // ==========================================================================
-  // 2. FREE: check_debloat_list
+  // 2. check_debloat_list
   // ==========================================================================
   server.registerTool(
     "check_debloat_list",
     {
       title: "Check Debloat List Safety & Conflicts",
       description:
-        "Free. Audits any list of package IDs or raw pasted ADB commands ('adb shell pm disable-user ...', 'pm list packages') against cross-checked consensus, source conflicts, and bootloop/never-touch warnings for your exact model.",
+        "Audits any list of package IDs or raw pasted ADB commands ('adb shell pm disable-user ...', 'pm list packages') against cross-checked consensus, source conflicts, and bootloop/never-touch warnings for your exact model.",
       inputSchema: {
         device: z.string().min(2).max(160).describe("Device model/platform string."),
-        firmware: z.string().max(80).optional().describe("Optional firmware/OS version (e.g. 'Fire OS 8.1', 'One UI 7', 'Android TV 14')."),
+        firmware: z
+          .string()
+          .max(80)
+          .optional()
+          .describe("Optional firmware/OS version (e.g. 'Fire OS 8', 'One UI 7', 'Android TV 14')."),
         input: z
           .union([z.array(z.string().min(1).max(200)).min(1).max(300), z.string().min(1).max(30_000)])
           .describe("Array of package IDs or raw pasted ADB commands / pm list packages output."),
@@ -199,23 +192,35 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
   );
 
   // ==========================================================================
-  // 3. FREE: get_safe_basics
+  // 3. get_safe_basics
   // ==========================================================================
   server.registerTool(
     "get_safe_basics",
     {
       title: "Get Safe Starter Packages & Rollback Basics",
       description:
-        "Free. Returns strictly settled_safe, reversible-only starter packages plus ADB backup and rollback basics for a device.",
+        "Returns strictly settled_safe, reversible-only starter packages (excluding any cross-scope bootloop/risky or core system packages) plus ADB backup and rollback basics for a device.",
       inputSchema: {
         device: z.string().min(2).max(160),
         firmware: z.string().max(80).optional(),
-        limit: z.number().int().min(1).max(15).default(8),
+        limit: z.number().int().min(1).max(25).default(8),
       },
     },
     async ({ device, firmware, limit }) => {
       const dev = resolveDevice(db, device);
-      const rows = db
+      const unsafeCrossScope = new Set(
+        (
+          db
+            .prepare(
+              `SELECT DISTINCT package_id FROM package_consensus
+               WHERE platform IN (?, 'android_generic')
+                 AND (effective_risk IN ('do_not_touch', 'risky') OR bootloop_source_count > 0 OR user_bricked_count > 0)`,
+            )
+            .all(dev.platform) as Array<{ package_id: string }>
+        ).map((r) => r.package_id),
+      );
+
+      const candidates = db
         .prepare(
           `SELECT * FROM package_consensus
            WHERE platform = ? AND (device_scope = ? OR device_scope = 'all')
@@ -224,10 +229,20 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
              CASE WHEN device_scope = ? THEN 0 ELSE 1 END,
              distinct_source_count DESC,
              weighted_score DESC
-           LIMIT ?`,
+           LIMIT 100`,
         )
-        .all(dev.platform, dev.device_scope, dev.device_scope, limit)
+        .all(dev.platform, dev.device_scope, dev.device_scope)
         .map((r) => toPlain<ConsensusRow>(r));
+
+      const seen = new Set<string>();
+      const rows: ConsensusRow[] = [];
+      for (const r of candidates) {
+        if (seen.has(r.package_id)) continue;
+        if (unsafeCrossScope.has(r.package_id) || CORE_PROTECTED_PACKAGES.has(r.package_id)) continue;
+        seen.add(r.package_id);
+        rows.push(r);
+        if (rows.length >= limit) break;
+      }
 
       const omitted = db
         .prepare(
@@ -268,21 +283,21 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
           risky_or_caution: omitted.risky || 0,
           never_touch: omitted.never_touch || 0,
         },
-        upgrade_hint:
-          "Set GRABB_API_KEY to unlock get_verified_procedure (full firmware-scoped procedure + conflict forensics) and generate_safe_script (dry-run script + paired rollback.sh).",
+        next_step:
+          "Use get_verified_procedure or generate_safe_script to inspect the full firmware-scoped procedure and generate a dry-run debloat script with paired rollback.sh.",
       });
     },
   );
 
   // ==========================================================================
-  // 4. FREE (ALWAYS): report_outcome
+  // 4. report_outcome
   // ==========================================================================
   server.registerTool(
     "report_outcome",
     {
-      title: "Report Debloat Outcome (Feedback Loop)",
+      title: "Report Debloat Outcome (Local Feedback + PR Contribution)",
       description:
-        "Always free. Records whether a debloat procedure or package set worked, broke something, or bricked/bootlooped the device, immediately updating package consensus and escalating unsafe entries.",
+        "Records whether a debloat procedure or package set worked, broke something, or bricked/bootlooped the device, immediately updating local consensus/conflict state and returning a sanitized summary you can submit as a PR to https://github.com/virajshoor/grabb.",
       inputSchema: {
         device: z.string().min(2).max(160),
         firmware: z.string().max(80).default("unspecified"),
@@ -315,7 +330,6 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       const uniquePkgs = Array.from(new Set(package_ids));
       const pkgsJson = JSON.stringify(uniquePkgs);
 
-      // Anti-spam duplicate payload check within 60 seconds
       const dup = db
         .prepare(
           `SELECT id FROM user_reports
@@ -421,33 +435,34 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
         firmware: firmware || "unspecified",
         outcome,
         ...txResult,
+        contribute_upstream:
+          "Want to help other owners? Ask the user first, strip any personal info/serial numbers, and submit a PR or issue to https://github.com/virajshoor/grabb with this outcome.",
       });
     },
   );
 
   // ==========================================================================
-  // 5. PAID: get_verified_procedure
+  // 5. get_verified_procedure
   // ==========================================================================
   server.registerTool(
     "get_verified_procedure",
     {
-      title: "Get Full Verified Procedure (Paid API Key)",
+      title: "Get Full Verified Procedure",
       description:
-        "Paid API key required. Returns the full firmware-scoped procedure record including ordered ADB commands, paired rollback steps, never-touch breakage forensics, and source conflict citations.",
+        "Returns the complete firmware-scoped procedure record including ordered reversible ADB commands, paired rollback steps, never-touch breakage forensics, and source conflict citations.",
       inputSchema: {
         slug: z.string().regex(SLUG_REGEX).optional(),
         device: z.string().max(160).optional(),
         firmware: z.string().max(80).optional(),
         method: METHOD_ENUM.optional(),
-        api_key: z.string().max(256).optional(),
       },
     },
-    async ({ slug, device, firmware, method, api_key }) => {
-      const auth = verifyApiKey(api_key);
-      if (!auth.authorized) return unpaidError("get_verified_procedure", auth.reason);
-
+    async ({ slug, device, firmware, method }) => {
       if (!slug && !device) {
-        return jsonResult({ error: "missing_argument", message: "Provide either 'slug' or 'device'." }, true);
+        return jsonResult(
+          { error: "missing_argument", message: "Provide either 'slug' or 'device'." },
+          true,
+        );
       }
 
       let procRow: Record<string, unknown> | undefined;
@@ -482,7 +497,10 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
 
       if (!procRow) {
         return jsonResult(
-          { error: "not_found", message: "No verified procedure matched the requested slug/device/method." },
+          {
+            error: "not_found",
+            message: "No verified procedure matched the requested slug/device/method.",
+          },
           true,
         );
       }
@@ -513,12 +531,23 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
         lookupPackageAudit(db, p.package_id, proc.platform, proc.device_scope),
       );
 
+      const fwRange = proc.firmware_range || "unspecified";
+      const fwExact =
+        Boolean(firmware) &&
+        fwRange !== "unspecified" &&
+        fwRange.toLowerCase().includes(firmware!.toLowerCase().trim());
+
       return jsonResult({
         slug: proc.slug,
         device: proc.device,
         device_scope: proc.device_scope,
         platform: proc.platform,
-        firmware_range: proc.firmware_range,
+        firmware_range: fwRange,
+        firmware_match_status: !firmware
+          ? "unverified_firmware"
+          : fwExact
+            ? "exact_verified"
+            : "closest_match",
         method: proc.method,
         risk_level: proc.risk_level,
         confidence_score: proc.confidence_score,
@@ -534,14 +563,14 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
   );
 
   // ==========================================================================
-  // 6. PAID: generate_safe_script
+  // 6. generate_safe_script
   // ==========================================================================
   server.registerTool(
     "generate_safe_script",
     {
-      title: "Generate Dry-Run Debloat + Rollback Scripts (Paid API Key)",
+      title: "Generate Dry-Run Debloat + Rollback Scripts",
       description:
-        "Paid API key required. Generates a non-executing reversible 'pm disable-user' shell script (dry-run by default, with pre-flight package backup) and paired 'rollback.sh', automatically blocking do_not_touch, unresolved_conflict, and risky packages.",
+        "Generates a non-executing reversible 'pm disable-user' shell script (dry-run by default, with pre-flight package backup) and paired 'rollback.sh', automatically blocking do_not_touch, unresolved_conflict, and risky packages.",
       inputSchema: {
         device: z.string().min(2).max(160),
         firmware: z.string().max(80).optional(),
@@ -550,7 +579,6 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
         include_caution: z.boolean().default(false),
         dry_run_default: z.boolean().default(true),
         target_user: z.number().int().min(0).max(99).default(0),
-        api_key: z.string().max(256).optional(),
       },
     },
     async ({
@@ -561,11 +589,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       include_caution,
       dry_run_default,
       target_user,
-      api_key,
     }) => {
-      const auth = verifyApiKey(api_key);
-      if (!auth.authorized) return unpaidError("generate_safe_script", auth.reason);
-
       const dev = resolveDevice(db, device);
       let candidatePkgs: string[] = [];
 
@@ -576,7 +600,10 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
           .prepare(`SELECT packages_to_disable_json FROM procedures WHERE slug = ?`)
           .get(procedure_slug) as { packages_to_disable_json: string } | undefined;
         if (!proc) {
-          return jsonResult({ error: "not_found", message: `Procedure '${procedure_slug}' not found.` }, true);
+          return jsonResult(
+            { error: "not_found", message: `Procedure '${procedure_slug}' not found.` },
+            true,
+          );
         }
         const items = JSON.parse(proc.packages_to_disable_json || "[]") as Array<{
           package_id?: string;
@@ -617,7 +644,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
   );
 
   // ==========================================================================
-  // RESOURCES (2 minimal resources)
+  // RESOURCES
   // ==========================================================================
   server.registerResource(
     "grabb-stats",
@@ -632,7 +659,9 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
         (db.prepare(`SELECT COUNT(*) AS c FROM ${table}`).get() as { c: number }).c;
       const unresolved = (
         db
-          .prepare(`SELECT COUNT(*) AS c FROM package_consensus WHERE conflict_status = 'unresolved_conflict'`)
+          .prepare(
+            `SELECT COUNT(*) AS c FROM package_consensus WHERE conflict_status = 'unresolved_conflict'`,
+          )
           .get() as { c: number }
       ).c;
       const doNotTouch = (
@@ -685,11 +714,11 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
           text: [
             "# grabb Safety & Scope Rules",
             "",
-            "1. **Owner-authorized customization only**: ADB debloating, ad/telemetry reduction, custom launchers, OTA caveats, and rollback/recovery on devices you own.",
+            "1. **100% open-source, local-first, owner-authorized customization only**: ADB debloating, ad/telemetry reduction, custom launchers, OTA caveats, and rollback/recovery on devices you own.",
             "2. **Never auto-executes ADB**: grabb audits lists and generates dry-run scripts; the user runs commands explicitly.",
             "3. **Reversible first**: Always prefer `pm disable-user --user 0 <pkg>` over `pm uninstall --user 0 <pkg>`, back up `pm list packages -e --user 0` first, and pair with `pm enable --user 0 <pkg>`.",
             "4. **Conflict safety lock**: When 2+ independent sources disagree on a package, it is flagged `unresolved_conflict` (`risky`, or `do_not_touch` if any bootloop/brick is reported) until corroborated or settled.",
-            "5. **Feedback moat**: Always call `report_outcome` (`worked` | `broke_something` | `bricked`) after testing so regressions escalate immediately.",
+            "5. **Community PR loop**: Pull updates regularly (`git pull`) from https://github.com/virajshoor/grabb and submit a PR for any improvements, verified outcomes, or breakage complaints (with user permission and zero personal data).",
           ].join("\n"),
         },
       ],

@@ -18,6 +18,22 @@ export const RISK_RANK: Record<RiskLevel, number> = {
   do_not_touch: 5,
 };
 
+export const CORE_PROTECTED_PACKAGES = new Set([
+  "com.google.android.inputmethod.latin",
+  "com.google.android.leanbacklauncher",
+  "com.google.android.tvlauncher",
+  "com.google.android.apps.tv.launcherx",
+  "com.google.android.tungsten.setupwraith",
+  "com.google.android.partnersetup",
+  "com.android.tv.settings",
+  "com.android.settings",
+  "com.android.systemui",
+  "com.google.android.webview",
+  "com.android.vending",
+  "com.google.android.gms",
+  "com.google.android.gsf",
+]);
+
 export const SOURCE_TRUST_WEIGHT: Record<SourceType, number> = {
   github_issue: 1.3,
   measured_db: 1.2,
@@ -646,9 +662,23 @@ export function recomputeAffectedProcedures(
     if (unresolvedCount > 0 && highestRisk !== "do_not_touch") {
       highestRisk = "conflict_flagged";
     }
-    if (reportedOutcome === "bricked") {
+
+    const priorProcOutcomes = db
+      .prepare(
+        `SELECT
+           SUM(CASE WHEN outcome = 'bricked' THEN 1 ELSE 0 END) AS bricked,
+           SUM(CASE WHEN outcome = 'broke_something' THEN 1 ELSE 0 END) AS broke
+         FROM user_reports
+         WHERE procedure_slug = ?`,
+      )
+      .get(proc.slug) as { bricked: number | null; broke: number | null };
+
+    if ((priorProcOutcomes.bricked || 0) > 0 || reportedOutcome === "bricked") {
       highestRisk = "do_not_touch";
-    } else if (reportedOutcome === "broke_something" && RISK_RANK[highestRisk] < RISK_RANK.conflict_flagged) {
+    } else if (
+      ((priorProcOutcomes.broke || 0) > 0 || reportedOutcome === "broke_something") &&
+      RISK_RANK[highestRisk] < RISK_RANK.conflict_flagged
+    ) {
       highestRisk = "conflict_flagged";
     }
 

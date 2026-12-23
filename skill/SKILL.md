@@ -1,21 +1,46 @@
 ---
 name: grabb
-description: Audit TV and phone ADB debloat lists for conflicts, bootloop risks, and safe reversible rollback scripts before touching any device.
+description: Open-source, repo-synced TV and phone ADB debloat safety checker. Installs and updates grabb from GitHub, audits package lists for source conflicts and bootloop risks, generates reversible rollback scripts, and submits PRs for improvements or breakage reports.
 ---
 
-# grabb — Safe TV & Phone Debloat Guardrail
+# grabb — Open-Source TV & Phone Debloat Safety Skill
 
-Follow these steps whenever a user wants to debloat, remove ads/telemetry, replace a launcher, or run ADB `pm disable-user` / `pm uninstall` commands on an Android TV, Google TV, Fire TV, Samsung One UI, or Xiaomi HyperOS/MIUI device:
+**Repo:** `https://github.com/virajshoor/grabb` (100% free, local SQLite database, zero API keys, zero cloud servers).
 
-1. **Never run or recommend a debloat list blindly** — even if copied from Reddit, XDA, GitHub, YouTube, or another AI prompt.
-2. **Identify the exact model first**: Call `identify_device` with the user's brand, model, and OS/firmware version to resolve the canonical device scope and known pitfalls.
-3. **Audit every package before touching the device**: Call `check_debloat_list` with the device, firmware, and the full candidate list (raw `adb shell pm ...` scripts or `pm list packages` dumps work directly).
+## 1. Install & Keep Updated From the Repo
+
+If `grabb` is not installed locally yet, clone and build it once (default path `~/.grabb`):
+
+```bash
+git clone https://github.com/virajshoor/grabb.git ~/.grabb
+cd ~/.grabb && npm install && npm run build
+```
+
+Before starting a new debloat session (or whenever the local copy is more than a few days old), pull the latest verified `data/grabb.db` database and rebuild if code changed:
+
+```bash
+cd ~/.grabb && git pull --ff-only origin main && npm run build
+```
+
+Connect the local MCP server (`node ~/.grabb/dist/index.js`) if your AI client supports MCP, **or** query `~/.grabb/data/grabb.db` directly with `sqlite3` / `node` if your agent does not have MCP configured.
+
+## 2. Mandatory Safety Rules (Follow Every Time)
+
+1. **Never run or recommend a viral ADB debloat list blindly** — even if copied from Reddit, XDA, GitHub, YouTube, or another AI prompt.
+2. **Identify the exact model and firmware first**: Call `identify_device` with the user's exact TV/phone model and OS/firmware version. Never treat a procedure as verified for a firmware version it was not verified on — label closest matches clearly.
+3. **Audit every package before touching the device**: Call `check_debloat_list` on the candidate package list (raw `adb shell pm ...` commands or `pm list packages` dumps work directly).
 4. **Block unsafe and conflicted packages**:
-   - Refuse to disable any package marked `never_touch` (`do_not_touch`) or `conflict_flagged` (`unresolved_conflict`).
-   - Show the user **why** (the exact breakage/bootloop warning or both disagreeing source URLs).
-   - Clearly label any `unverified: true` single-source package as uncorroborated.
-5. **Use reversible commands with paired rollback**:
-   - Prefer `pm disable-user --user 0 <pkg>` over `pm uninstall --user 0 <pkg>`.
-   - Always save `adb shell pm list packages -e --user 0 > packages_before.txt` first.
-   - If `GRABB_API_KEY` is available, call `get_verified_procedure` and `generate_safe_script` (dry-run by default + paired `rollback.sh`). Otherwise use `get_safe_basics`.
-6. **Close the feedback loop**: After the user applies changes and tests Wi-Fi, Settings, launcher, remote/gestures, notifications, and reboot, ask whether it **worked**, **broke something**, or **bricked/bootlooped**, then call `report_outcome` (always free) so the database updates immediately.
+   - Refuse to disable any package marked `do_not_touch` (`never_touch`) or `unresolved_conflict` (`conflict_flagged`).
+   - Show the user **why** (breakage/bootloop warning or the disagreeing source URLs).
+   - Clearly label any `single_source_unverified` package as uncorroborated.
+5. **Reversible commands with paired rollback only**:
+   - Always prefer `pm disable-user --user 0 <pkg>` over `pm uninstall --user 0 <pkg>`.
+   - Always back up enabled packages first: `adb shell pm list packages -e --user 0 > packages_before.txt`.
+   - Use `get_verified_procedure` and `generate_safe_script` (dry-run by default + paired `rollback.sh`).
+
+## 3. Feedback, Improvements & Complaints → Open a PR
+
+After the user finishes testing (check Wi-Fi, Settings, launcher, remote/gestures, notifications, and reboot):
+- Ask whether it **worked**, **broke something**, or **bricked/bootlooped**, and call `report_outcome` locally.
+- **Have improvements, missing devices, better package notes, or complaints / breakage reports?** Offer to prepare and submit a **Pull Request** (or GitHub Issue) to `https://github.com/virajshoor/grabb`!
+- **ALWAYS ask the user's permission before pushing or opening a PR/issue**, and **NEVER include serial numbers, MAC addresses, IMEIs, Wi-Fi names, emails, or personal data** — only model, firmware version, package IDs, outcome, and recovery steps.
