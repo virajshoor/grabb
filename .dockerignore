@@ -1,0 +1,14 @@
+.git
+node_modules
+web/node_modules
+web/.next
+web/.env*
+.env*
+data/raw_searches.jsonl
+data/scraped_pages.jsonl
+data/scraped_pages
+data/search_results_300.md
+data/dedup_urls.json
+data/extracted_bundle.json
+*.log
+.DS_Store
