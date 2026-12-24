@@ -5,7 +5,7 @@
 - **Brand:** oppo
 - **Aliases:** OPPO, ColorOS, OPPO Find, OPPO Reno
 - **Firmware families:** Android
-- **Summary counts:** 66 settled-safe · 19 conflict-flagged · 39 do-not-touch · 14 procedures
+- **Summary counts:** 64 settled-safe · 19 conflict-flagged · 39 do-not-touch · 14 procedures
 - **Manual & recovery guide:** [OPPO ColorOS (Find / Reno) manual](../manuals/oppo.md) · [Official doc](https://s3.ap-southeast-1.amazonaws.com/sgp-sow-cms-oppo-com/cms/userManual/manual/6c5039c8-9bf0-4dc6-9325-74d3a8a4350c/ColorOS_13_User_Manual_en-US_20221114.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (66)
+## Settled-Safe Packages (64)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -57,10 +57,10 @@
 | `com.coloros.smartsidebar` | 2 | `adb shell pm disable-user --user 0 com.coloros.smartsidebar` | `adb shell pm enable --user 0 com.coloros.smartsidebar` |
 | `com.facebook.services` | 2 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
-| `com.google.ar.core` | 2 | `adb shell pm disable-user --user 0 com.google.ar.core` | `adb shell pm enable --user 0 com.google.ar.core` |
 | `com.heytap.pictorial` | 2 | `adb shell pm disable-user --user 0 com.heytap.pictorial` | `adb shell pm enable --user 0 com.heytap.pictorial` |
+| `com.mobiletools.systemhelper` | 2 | `adb shell pm disable-user --user 0 com.mobiletools.systemhelper` | `adb shell pm enable --user 0 com.mobiletools.systemhelper` |
 
-_Showing top 40 of 66. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 64. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (19)
 
@@ -131,9 +131,9 @@ _Showing top 40 of 66. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `android-generic-oppo-coloros-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 15, ColorOS 16 | `safe` | 6 | 3 | 2026-12-24 |
-| `android-generic-oppo-coloros-adb-disable` | `adb_disable` | Android 10, Android 15, ColorOS 12 | `caution` | 174 | 24 | 2026-12-24 |
+| `android-generic-oppo-coloros-adb-disable` | `adb_disable` | Android 10, Android 15, ColorOS 12 | `caution` | 173 | 25 | 2026-12-24 |
 | `android-generic-oppo-coloros-launcher-replace` | `launcher_replace` | Android 10 | `caution` | 0 | 0 | 2026-12-24 |
-| `android-generic-oppo-coloros-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10, ColorOS 16 | `conflict_flagged` | 42 | 4 | 2026-12-24 |
+| `android-generic-oppo-coloros-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10, ColorOS 16 | `conflict_flagged` | 41 | 5 | 2026-12-24 |
 | `android-generic-oppo-coloros-ota-block` | `ota_block` | ColorOS 13 | `do_not_touch` | 0 | 1 | 2026-12-24 |
 | `android-generic-oppo-coloros-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 2 | 2026-12-24 |
 | `android-generic-oppo-coloros-rollback` | `rollback` | ColorOS 15 | `do_not_touch` | 0 | 1 | 2026-12-24 |

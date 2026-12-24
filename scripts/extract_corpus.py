@@ -17,7 +17,12 @@ WEIGHTS = dict(github_issue=1.3, measured_db=1.2, github_list=1.1, xda_thread=1.
 FAMILIES = dict(android_tv=["Android TV"], google_tv=["Google TV", "Android TV"],
                 samsung_oneui=["One UI"], fire_tv=["Fire OS"],
                 xiaomi_hyperos=["HyperOS", "MIUI"], android_generic=["Android"],
-                ios=["iOS"])
+                ios=["iOS"], webos=["webOS"], tizen=["Tizen"],
+                roku=["Roku OS"], vidaa=["VIDAA U"], smartcast=["SmartCast"], tvos=["tvOS"],
+                fire_tablet=["Fire OS 7", "Fire OS 8"], wear_os=["Wear OS 4", "Wear OS 5"],
+                quest_os=["Meta Horizon OS"])
+ADB_PLATFORMS = {"android_tv", "google_tv", "fire_tv", "samsung_oneui", "xiaomi_hyperos",
+                 "android_generic", "fire_tablet", "wear_os", "quest_os"}
 MODELS = {
     "android_tv": ["Google:Android TV:ATV", "Xiaomi:Xiaomi TV:Mi TV",
                    "Nvidia:Nvidia Shield TV:Shield TV", "Xiaomi:Mi Box S:Xiaomi Box S"],
@@ -29,6 +34,12 @@ MODELS = {
                 "Amazon:Fire TV Cube:Fire Cube", "Amazon:Fire TV Stick Lite:Firestick Lite",
                 "Insignia:Insignia Fire TV:Insignia TV", "Toshiba:Toshiba Fire TV:Toshiba TV",
                 "Amazon:Fire OS 7:FireOS 7", "Amazon:Fire OS 8:FireOS 8"],
+    "webos": ["LG:LG webOS TV:LG TV:webOS"],
+    "tizen": ["Samsung:Samsung Tizen TV:Tizen TV:Samsung Smart TV"],
+    "roku": ["Roku:Roku TV:Roku OS:Roku Streaming Stick"],
+    "smartcast": ["Vizio:Vizio SmartCast TV:Vizio TV:SmartCast"],
+    "vidaa": ["Hisense:Hisense VIDAA TV:VIDAA TV:VIDAA"],
+    "tvos": ["Apple:Apple TV 4K:Apple TV:tvOS"],
     "samsung_oneui": [f"Samsung:Samsung Galaxy {m}:Galaxy {m}:{m}" for m in
                       ("S24", "S25", "S23", "A55", "A35", "M35", "Z Fold", "Z Flip", "Tab")] +
                      [f"Samsung:Samsung One UI {v}:One UI {v}:OneUI {v}" for v in (6, 7)],
@@ -51,7 +62,14 @@ MODELS = {
         "Vivo:Vivo Funtouch OS:Vivo:iQOO:Funtouch OS:OriginOS",
         "Honor:Honor MagicOS:Honor:MagicOS",
         "ASUS:ASUS Phone:ASUS:Zenfone:ROG Phone",
+        "Huawei:Huawei Phone:Huawei:EMUI:HarmonyOS",
+        "Nubia:Nubia RedMagic:RedMagic:Nubia:RedMagic 9:RedMagic 10",
+        "Fairphone:Fairphone:Fairphone 5:Fairphone 4",
+        "Lenovo:Android Tablet:Lenovo Tab:Xiaomi Pad:Android Tablets",
     ],
+    "fire_tablet": ["Amazon:Amazon Fire Tablet:Fire Tablet:Fire HD 10:Fire HD 8:Fire Max 11:Fire Toolbox"],
+    "wear_os": ["WearOS:Wear OS Smartwatch:Wear OS:Galaxy Watch:Galaxy Watch 6:Galaxy Watch 7:Pixel Watch"],
+    "quest_os": ["Meta:Meta Quest:Meta Quest 3:Meta Quest 2:Quest 3:Quest 2:Oculus Quest"],
     "ios": ["Apple:Apple iPhone:iPhone:iOS 18"],
 }
 
@@ -111,7 +129,9 @@ def source(page):
         "support.google.com", "support.tcl.com", "sony.com", "helpguide.sony.net",
         "samsung.com", "mi.com", "po.co", "amazon.com", "oneplus.com", "motorola.com",
         "nothing.tech", "oppo.com", "realme.com", "vivo.com", "iqoo.com",
-        "honor.com", "asus.com", "support.apple.com",
+        "honor.com", "asus.com", "support.apple.com", "roku.com", "vizio.com",
+        "hisense.com", "hisense-usa.com", "vidaa.com", "lg.com", "lge.com",
+        "meta.com", "fairphone.com", "huawei.com", "lenovo.com", "nubia.com", "redmagic.gg",
     ) or "oem" in tier:
         kind = "oem_doc"
     else:
@@ -212,6 +232,10 @@ def clean_firmware_token(raw):
         (r"^origin\s*os\s*(\d+(?:\.\d+)?)$", 3, 6, "OriginOS"),
         (r"^magic\s*os\s*(\d+(?:\.\d+)?)$", 7, 10, "MagicOS"),
         (r"^hello\s*ui\s*(\d+(?:\.\d+)?)$", 1, 16, "Hello UI"),
+        (r"^emui\s*(\d+(?:\.\d+)?)$", 9, 16, "EMUI"),
+        (r"^harmony\s*os\s*(\d+(?:\.\d+)?)$", 2, 6, "HarmonyOS"),
+        (r"^wear\s*os\s*(\d+(?:\.\d+)?)$", 2, 6, "Wear OS"),
+        (r"^horizon\s*os\s*(\d+(?:\.\d+)?)$", 50, 99, "Horizon OS"),
         (r"^ios\s*(\d+(?:\.\d+)?)$", 15, 20, "iOS"),
         (r"^android\s*(\d+)$", 10, 16, "Android"),
     ]
@@ -427,6 +451,8 @@ def run(path):
         src.update(body_sha256=key, syndication_group=key)
         sources[url] = src
         for platform, scope in scopes(page, devices):
+            if platform not in ADB_PLATFORMS:
+                continue
             for pkg, (row, action) in extracted.items():
                 record = dict(row, platform=platform, device_scope=scope,
                               device="All" if scope == "all" else devices[scope]["display_name"])
@@ -640,6 +666,53 @@ PHONE_TROUBLE_SPECS = [
             "On Vivo/Honor, leave core security/system launcher services enabled and disable only ad stores (V-Appstore/Hot Apps/App Market).",
         ],
         [],
+    ),
+    (
+        "tablet-amazon-fire-toolbox-ota-launcher",
+        "Amazon Fire Tablet Fire OS 7/8 bootloop, OTA re-enabling ads, or launcher reset",
+        "tablet_fireos",
+        ["amazon"],
+        ["fire_tablet"],
+        r"fire tablet|fire toolbox|fire hd|fire max 11|lockscreen ads",
+        "Custom launcher reverts to Amazon Fire Launcher, lockscreen ads reappear after OTA, or tablet loops after disabling core Fire OS packages.",
+        "Fire OS 7.3.2.2+ and Fire OS 8 restrict disabling `com.amazon.firelauncher` and OTA updater packages without root; disabling core WebView/account services breaks setup.",
+        [
+            "Use `adb shell pm enable --user 0 <pkg>` to restore any broken Fire OS system component.",
+            "On Fire OS 7.3.2.2+ / Fire OS 8, use a launcher reroute workaround rather than force-disabling `com.amazon.firelauncher`.",
+            "Back up enabled packages before applying Fire Toolbox presets.",
+        ],
+        ["com.amazon.firelauncher", "com.amazon.device.software.ota"],
+    ),
+    (
+        "wearos-galaxy-pixel-watch-health-wallet-adb",
+        "Wear OS smartwatch battery drain, broken Samsung Health, Google Wallet, or pairing after ADB debloat",
+        "wearable_wearos",
+        ["samsung", "google", "wearos"],
+        ["wear_os"],
+        r"wear\s*os|galaxy watch|pixel watch|shealth|watch.*debloat",
+        "Samsung Health sensors, Google Wallet tap-to-pay, watch faces, or phone pairing stop working after Wi-Fi ADB debloating.",
+        "Wearable companion services, Play Services wear bridge, or Samsung Health/Pay packages were disabled over wireless ADB.",
+        [
+            "Reconnect over Wi-Fi ADB (`adb connect <watch-ip>:<port>`) and re-enable disabled watch packages with `adb shell pm enable --user 0 <pkg>`.",
+            "Never disable `com.google.android.gms`, `com.google.android.wearable.app`, or system UI/watchface host packages.",
+            "Turn off ADB & Wireless Debugging immediately after finishing so the watch battery does not drain.",
+        ],
+        ["com.google.android.gms", "com.google.android.wearable.app"],
+    ),
+    (
+        "xr-meta-quest-telemetry-horizon-os",
+        "Meta Quest 2/3 Horizon OS store, Guardian, or system menu broken after ADB debloat",
+        "xr_quest",
+        ["meta"],
+        ["quest_os"],
+        r"meta quest|oculus quest|horizon os|quest.*debloat|com\.oculus",
+        "Meta Quest home menu hangs, Guardian boundary fails, or Store/OS updates break after disabling `com.oculus.*` / `com.meta.*` packages.",
+        "Core Oculus/Meta Horizon shell, Guardian, or entitlement services were disabled via ADB.",
+        [
+            "Reconnect USB ADB and run `adb shell pm enable --user 0 <pkg>` on disabled `com.oculus.*` / `com.meta.*` packages.",
+            "If stuck in a black screen, hold Power + Volume Down to open the USB Update / Bootloader menu and reboot or factory reset.",
+        ],
+        ["com.oculus.vrshell", "com.oculus.systemdriver"],
     ),
 ]
 

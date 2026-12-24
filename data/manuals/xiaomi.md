@@ -202,8 +202,8 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - [Redmi Note 14 User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/lv/redmi-note-14/)
 - [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
+- [FAQs-Theme Studio](https://developer.huawei.com/consumer/en/doc/Tools-Guides/faq-0000001050147125)
 - [Xiaomi Redmi Note 14 & 14 Pro User Manual](https://manuals.plus/asin/B0FH757XBK.pdf)
-- [Xiaomi O7N Redmi Note 14 User Guide - Manuals+](https://manuals.plus/m/b4cac038681887da2e87f2453ca59d46bd83054e4f09509431a7d161f44f7dd2_optim.pdf)
 
 ## Xiaomi 14
 

@@ -5,7 +5,7 @@
 - **Brand:** benq
 - **Aliases:** BenQ QS01, BenQ QS02, BenQ Projector, 2 GB, Amlogic S905Y2, Amlogic S905Y4, BenQGP01, BenQ_GV01, DVB96BQ, GTVU64BQ, MediaTek m7332, MediaTek m7632, benq e55 735, benq e55 750, benq e55 760, benq e65 730, benq gp520, benq gv32
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 155 settled-safe · 75 conflict-flagged · 67 do-not-touch · 7 procedures · 8 tested CleanYourTV models
+- **Summary counts:** 152 settled-safe · 75 conflict-flagged · 67 do-not-touch · 7 procedures · 8 tested CleanYourTV models
 - **Manual & recovery guide:** [BenQ Projector (QS01/QS02) manual](../manuals/benq.md) · [Official doc](https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/QS01/QS01_UM_EN_200804163336.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (155)
+## Settled-Safe Packages (152)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.amazon.avod.thirdpartyclient` | 3 | `adb shell pm disable-user --user 0 com.amazon.avod.thirdpartyclient` | `adb shell pm enable --user 0 com.amazon.avod.thirdpartyclient` |
 | `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
 
-_Showing top 40 of 155. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 152. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (75)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 155. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

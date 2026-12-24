@@ -12,7 +12,14 @@ export type PlatformId =
   | "android_generic"
   | "webos"
   | "tizen"
-  | "ios";
+  | "ios"
+  | "roku"
+  | "vidaa"
+  | "smartcast"
+  | "tvos"
+  | "fire_tablet"
+  | "wear_os"
+  | "quest_os";
 
 export type RiskLevel =
   | "safe"

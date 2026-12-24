@@ -5,7 +5,7 @@
 - **Brand:** samsung
 - **Aliases:** One UI 7, OneUI 7
 - **Firmware families:** One UI 7
-- **Summary counts:** 41 settled-safe · 33 conflict-flagged · 29 do-not-touch · 11 procedures
+- **Summary counts:** 40 settled-safe · 33 conflict-flagged · 29 do-not-touch · 11 procedures
 
 ## Safety Rules
 
@@ -14,7 +14,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (41)
+## Settled-Safe Packages (40)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -22,7 +22,6 @@
 | `com.android.emergency` | 2 | `adb shell pm disable-user --user 0 com.android.emergency` | `adb shell pm enable --user 0 com.android.emergency` |
 | `com.facebook.services` | 2 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
-| `com.google.android.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
 | `com.google.android.printservice.recommendation` | 2 | `adb shell pm disable-user --user 0 com.google.android.printservice.recommendation` | `adb shell pm enable --user 0 com.google.android.printservice.recommendation` |
 | `com.google.vr.vrcore` | 2 | `adb shell pm disable-user --user 0 com.google.vr.vrcore` | `adb shell pm enable --user 0 com.google.vr.vrcore` |
 | `com.samsung.android.app.camera.sticker.facearavatar.preload` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.app.camera.sticker.facearavatar.preload` | `adb shell pm enable --user 0 com.samsung.android.app.camera.sticker.facearavatar.preload` |
@@ -58,8 +57,7 @@
 | `com.mi.globalbrowser` | 2 | `adb shell pm disable-user --user 0 com.mi.globalbrowser` | `adb shell pm enable --user 0 com.mi.globalbrowser` |
 | `com.miui.miservice` | 2 | `adb shell pm disable-user --user 0 com.miui.miservice` | `adb shell pm enable --user 0 com.miui.miservice` |
 | `com.redteamobile.roaming` | 2 | `adb shell pm disable-user --user 0 com.redteamobile.roaming` | `adb shell pm enable --user 0 com.redteamobile.roaming` |
-
-_Showing top 40 of 41. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+| `com.sec.android.soagent` | 2 | `adb shell pm disable-user --user 0 com.sec.android.soagent` | `adb shell pm enable --user 0 com.sec.android.soagent` |
 
 ## Conflict-Flagged Packages — Sources Disagree (33)
 
@@ -137,8 +135,8 @@ _Showing top 40 of 41. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `samsung-oneui-samsung-one-ui-7-launcher-replace` | `launcher_replace` | One UI 4 | `safe` | 3 | 1 | 2026-12-24 |
 | `samsung-oneui-samsung-one-ui-7-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-24 |
 | `samsung-oneui-samsung-one-ui-7-rollback` | `rollback` | unspecified | `caution` | 0 | 0 | 2026-12-24 |
-| `samsung-oneui-samsung-one-ui-7-adb-uninstall-user0` | `adb_uninstall_user0` | Android 13 | `conflict_flagged` | 113 | 11 | 2026-12-24 |
-| `samsung-oneui-samsung-one-ui-7-adb-disable` | `adb_disable` | Android 13, One UI 4 | `conflict_flagged` | 123 | 13 | 2026-12-24 |
+| `samsung-oneui-samsung-one-ui-7-adb-uninstall-user0` | `adb_uninstall_user0` | Android 13 | `conflict_flagged` | 111 | 13 | 2026-12-24 |
+| `samsung-oneui-samsung-one-ui-7-adb-disable` | `adb_disable` | Android 13, One UI 4 | `conflict_flagged` | 121 | 15 | 2026-12-24 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-adb-disable` | `adb_disable` | One UI 8 | `conflict_flagged` | 2 | 3 | 2026-12-24 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |

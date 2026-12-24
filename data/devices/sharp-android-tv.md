@@ -5,7 +5,7 @@
 - **Brand:** sharp
 - **Aliases:** Sharp AQUOS, AQUOS Android TV, AQUOS-TVE21F, AQUOS-TVE23A, AQUOS-TVJ21-2, AQUOS-TVX18, AQUOS-TVX19B, MediaTek MT5891, MediaTek MT9676, MediaTek MTK9612, MediaTek mt5867, MediaTek mt5889, sharp 2k eu, sharp 2t c32gh3000i, sharp 2t c43gh3000x, sharp 32gf3265e, sharp 4t c43dl1, sharp 55gp6260e
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 162 settled-safe · 74 conflict-flagged · 67 do-not-touch · 7 procedures · 12 tested CleanYourTV models
+- **Summary counts:** 159 settled-safe · 74 conflict-flagged · 67 do-not-touch · 7 procedures · 12 tested CleanYourTV models
 - **Manual & recovery guide:** [Sharp AQUOS Android TV manual](../manuals/sharp.md) · [Official doc](https://global.sharp/restricted/support/aquos/emanual/asia/pdf/hl/android14/eng/hl_eng.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (162)
+## Settled-Safe Packages (159)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.cvte.wonder.cloud.service` | 4 | `adb shell pm disable-user --user 0 com.cvte.wonder.cloud.service` | `adb shell pm enable --user 0 com.cvte.wonder.cloud.service` |
 | `com.google.android.backuptransport` | 4 | `adb shell pm disable-user --user 0 com.google.android.backuptransport` | `adb shell pm enable --user 0 com.google.android.backuptransport` |
 
-_Showing top 40 of 162. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 159. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (74)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 162. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

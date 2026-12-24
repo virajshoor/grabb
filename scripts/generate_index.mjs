@@ -50,8 +50,14 @@ function scopeToSlug(scope) {
   return scope.toLowerCase().replace(/_/g, "-");
 }
 
-function platformCategory(platform) {
-  return ["android_tv", "google_tv", "fire_tv", "webos", "tizen"].includes(platform) ? "TV" : "Phone";
+function platformCategory(platform, scope = "") {
+  if (["android_tv", "google_tv", "fire_tv", "webos", "tizen", "roku", "smartcast", "vidaa", "tvos"].includes(platform)) {
+    return "TV";
+  }
+  if (["fire_tablet", "wear_os", "quest_os"].includes(platform) || ["android_tablet", "samsung_galaxy_tab"].includes(scope)) {
+    return "Tablet / Wearable / XR";
+  }
+  return "Phone";
 }
 
 function extractUrls(summaryJson) {
@@ -257,7 +263,8 @@ if (hasTable("troubleshooting")) {
       cmds.forEach((c) => tLines.push(c));
       tLines.push("```");
     }
-    tLines.push(`- **Source:** [CleanYourTV docs](${t.source_url})`);
+    const srcLabel = String(t.source_url || "").includes("cleanyourtv") ? "CleanYourTV docs" : "source reference";
+    tLines.push(`- **Source:** [${srcLabel}](${t.source_url})`);
     tLines.push("");
   }
   fs.writeFileSync(TROUBLE_PATH, tLines.join("\n"), "utf8");
@@ -275,10 +282,11 @@ for (const f of fs.readdirSync(DEVICES_DIR)) {
 
 const tvRows = [];
 const phoneRows = [];
+const otherRows = [];
 
 for (const dev of devices) {
   const slug = scopeToSlug(dev.device_scope);
-  const cat = platformCategory(dev.platform);
+  const cat = platformCategory(dev.platform, dev.device_scope);
   const aliases = JSON.parse(dev.aliases_json || "[]");
   const fws = JSON.parse(dev.firmware_families_json || "[]");
   const manual = manualByScope.get(dev.device_scope);
@@ -424,7 +432,8 @@ for (const dev of devices) {
   const manualCell = manual ? `[manual](data/manuals/${scopeToSlug(manual.brand)}.md)` : "—";
   const row = `| [${dev.display_name}](data/devices/${slug}.md) | \`${dev.platform}\` | ${fws.slice(0, 3).join(", ") || "Unspecified"} | ${safePkgs.length} | ${conflictPkgs.length} | ${neverTouchPkgs.length} | ${procs.length} | ${manualCell} |`;
   if (cat === "TV") tvRows.push(row);
-  else phoneRows.push(row);
+  else if (cat === "Phone") phoneRows.push(row);
+  else otherRows.push(row);
 }
 
 // 5. Master index.md
@@ -461,11 +470,11 @@ const indexLines = [
   "- **Troubleshooting & Recovery Guide:** [data/troubleshooting.md](data/troubleshooting.md)",
   "- **Database Schema (SQLite + FTS5 + Triggers):** [scripts/schema.sql](scripts/schema.sql)",
   "- **Corpus Extraction & Conflict Summary (TV + Core):** [data/extraction_report.md](data/extraction_report.md)",
-  "- **Phone Expansion Extraction & Conflict Summary:** [data/phone_extraction_report.md](data/phone_extraction_report.md)",
-  "- **URL Curation Reports:** [data/curation_report.md](data/curation_report.md) | [data/phone_curation_report.md](data/phone_curation_report.md)",
-  "- **Compiled 300-Query Search Indexes:** [data/search_results_300.md](data/search_results_300.md) | [data/phone_search_results_300.md](data/phone_search_results_300.md)",
-  "- **Curated URLs JSON:** [data/curated_urls.json](data/curated_urls.json) | [data/phone_curated_urls.json](data/phone_curated_urls.json)",
-  "- **Deduplicated Search URLs JSON:** [data/dedup_urls.json](data/dedup_urls.json) | [data/phone_dedup_urls.json](data/phone_dedup_urls.json)",
+  "- **Phone & Expansion Extraction Reports:** [data/phone_extraction_report.md](data/phone_extraction_report.md) | [data/bonus_extraction_report.md](data/bonus_extraction_report.md)",
+  "- **URL Curation Reports:** [data/curation_report.md](data/curation_report.md) | [data/phone_curation_report.md](data/phone_curation_report.md) | [data/bonus_curation_report.md](data/bonus_curation_report.md)",
+  "- **Compiled Search Indexes:** [data/search_results_300.md](data/search_results_300.md) | [data/phone_search_results_300.md](data/phone_search_results_300.md) | [data/bonus_search_results_22.md](data/bonus_search_results_22.md)",
+  "- **Curated URLs JSON:** [data/curated_urls.json](data/curated_urls.json) | [data/phone_curated_urls.json](data/phone_curated_urls.json) | [data/bonus_curated_urls.json](data/bonus_curated_urls.json)",
+  "- **Deduplicated Search URLs JSON:** [data/dedup_urls.json](data/dedup_urls.json) | [data/phone_dedup_urls.json](data/phone_dedup_urls.json) | [data/bonus_dedup_urls.json](data/bonus_dedup_urls.json)",
   "",
   "## TV Devices (`data/devices/`)",
   "",
@@ -473,11 +482,17 @@ const indexLines = [
   "|---|---|---|---:|---:|---:|---:|---|",
   ...tvRows,
   "",
-  "## Phone & Tablet Devices (`data/devices/`)",
+  "## Phone Devices (`data/devices/`)",
   "",
   "| Device | Platform | Firmware Families | Settled Safe | Conflicts | Never Touch | Procedures | Manual |",
   "|---|---|---|---:|---:|---:|---:|---|",
   ...phoneRows,
+  "",
+  "## Tablets, Wearables & XR Headsets (`data/devices/`)",
+  "",
+  "| Device | Platform | Firmware Families | Settled Safe | Conflicts | Never Touch | Procedures | Manual |",
+  "|---|---|---|---:|---:|---:|---:|---|",
+  ...otherRows,
   "",
   "## MCP Server Source (`src/`)",
   "",
@@ -493,6 +508,7 @@ const indexLines = [
   "- [scripts/schema.sql](scripts/schema.sql) — Canonical 9-table + FTS5 + trigram DDL",
   "- [scripts/queries_300.json](scripts/queries_300.json) — 300 curated TV/phone debloat & failure search queries",
   "- [scripts/phone_queries_300.json](scripts/phone_queries_300.json) — 300 curated cross-brand phone debloat, breakage & official manual queries",
+  "- [scripts/bonus_queries_22.json](scripts/bonus_queries_22.json) — 22 targeted TV, phone, tablet, Wear OS & Meta Quest queries",
   "- [scripts/run_searches.py](scripts/run_searches.py) — Rate-limited Context.dev search collector",
   "- [scripts/clean_urls.py](scripts/clean_urls.py) — Deduplicator & SEO/AI content-farm filter",
   "- [scripts/scrape_curated.py](scripts/scrape_curated.py) — Rate-limited page scraper with firmware detection",

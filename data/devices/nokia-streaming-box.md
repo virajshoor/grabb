@@ -5,7 +5,7 @@
 - **Brand:** nokia
 - **Aliases:** Nokia 8000, Nokia 8010, Nokia ATV, Realtek RTD285O, SCBC R2, SEI600NK4, SEI804NK, nokia atv r2, nokia r4, nokia streaming box 8000, nokia streaming box 8010
 - **Firmware families:** Android TV 11, Android TV 12, Android TV 14
-- **Summary counts:** 149 settled-safe · 72 conflict-flagged · 58 do-not-touch · 7 procedures · 4 tested CleanYourTV models
+- **Summary counts:** 146 settled-safe · 72 conflict-flagged · 58 do-not-touch · 7 procedures · 4 tested CleanYourTV models
 - **Manual & recovery guide:** [Nokia Streaming Box 8000/8010 manual](../manuals/nokia.md) · [Official doc](https://streamview.com/wp-content/uploads/2026/03/nokia_um_streaming_box_8000_en_04102023.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (149)
+## Settled-Safe Packages (146)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
 | `com.apowersoft.mirror.tv` | 3 | `adb shell pm disable-user --user 0 com.apowersoft.mirror.tv` | `adb shell pm enable --user 0 com.apowersoft.mirror.tv` |
 
-_Showing top 40 of 149. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 146. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (72)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 149. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

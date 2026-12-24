@@ -5,7 +5,7 @@
 - **Brand:** nothing
 - **Aliases:** Nothing, Nothing OS, CMF Phone, Nothing Phone 2, Nothing Phone 2a, Nothing Phone 3a
 - **Firmware families:** Android, Android 14, Android 15
-- **Summary counts:** 45 settled-safe · 1 conflict-flagged · 36 do-not-touch · 10 procedures
+- **Summary counts:** 38 settled-safe · 1 conflict-flagged · 36 do-not-touch · 10 procedures
 - **Manual & recovery guide:** [Nothing Phone (2 / 2a / 3a) manual](../manuals/nothing.md) · [Official doc](http://nothing.wiki/download/phone_2a_user_guide.pdf)
 
 ## Safety Rules
@@ -15,18 +15,14 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (45)
+## Settled-Safe Packages (38)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.android.chrome` | 4 | `adb shell pm disable-user --user 0 com.android.chrome` | `adb shell pm enable --user 0 com.android.chrome` |
 | `com.android.wallpaper.livepicker` | 3 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.google.android.apps.maps` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
-| `com.google.android.music` | 3 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
 | `com.google.android.printservice.recommendation` | 3 | `adb shell pm disable-user --user 0 com.google.android.printservice.recommendation` | `adb shell pm enable --user 0 com.google.android.printservice.recommendation` |
-| `com.google.android.setupwizard` | 3 | `adb shell pm disable-user --user 0 com.google.android.setupwizard` | `adb shell pm enable --user 0 com.google.android.setupwizard` |
 | `com.google.android.tts` | 3 | `adb shell pm disable-user --user 0 com.google.android.tts` | `adb shell pm enable --user 0 com.google.android.tts` |
-| `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `cn.oneplus.oem` | 2 | `adb shell pm disable-user --user 0 cn.oneplus.oem` | `adb shell pm enable --user 0 cn.oneplus.oem` |
 | `com.android.bookmarkprovider` | 2 | `adb shell pm disable-user --user 0 com.android.bookmarkprovider` | `adb shell pm enable --user 0 com.android.bookmarkprovider` |
 | `com.android.dreams.basic` | 2 | `adb shell pm disable-user --user 0 com.android.dreams.basic` | `adb shell pm enable --user 0 com.android.dreams.basic` |
@@ -38,10 +34,7 @@
 | `com.facebook.services` | 2 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.fingerprints.fingerprintsensortest` | 2 | `adb shell pm disable-user --user 0 com.fingerprints.fingerprintsensortest` | `adb shell pm enable --user 0 com.fingerprints.fingerprintsensortest` |
-| `com.google.android.apps.docs` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
-| `com.google.android.apps.photos` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
 | `com.google.android.calendar` | 2 | `adb shell pm disable-user --user 0 com.google.android.calendar` | `adb shell pm enable --user 0 com.google.android.calendar` |
-| `com.google.android.marvin.talkback` | 2 | `adb shell pm disable-user --user 0 com.google.android.marvin.talkback` | `adb shell pm enable --user 0 com.google.android.marvin.talkback` |
 | `com.google.android.projection.gearhead` | 2 | `adb shell pm disable-user --user 0 com.google.android.projection.gearhead` | `adb shell pm enable --user 0 com.google.android.projection.gearhead` |
 | `com.oem.autotest` | 2 | `adb shell pm disable-user --user 0 com.oem.autotest` | `adb shell pm enable --user 0 com.oem.autotest` |
 | `com.oem.logkitsdservice` | 2 | `adb shell pm disable-user --user 0 com.oem.logkitsdservice` | `adb shell pm enable --user 0 com.oem.logkitsdservice` |
@@ -59,8 +52,11 @@
 | `net.oneplus.commonlogtool` | 2 | `adb shell pm disable-user --user 0 net.oneplus.commonlogtool` | `adb shell pm enable --user 0 net.oneplus.commonlogtool` |
 | `com.baidu.input` | 2 | `adb shell pm disable-user --user 0 com.baidu.input` | `adb shell pm enable --user 0 com.baidu.input` |
 | `com.coloros.assistantscreen` | 2 | `adb shell pm disable-user --user 0 com.coloros.assistantscreen` | `adb shell pm enable --user 0 com.coloros.assistantscreen` |
-
-_Showing top 40 of 45. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+| `com.coloros.codebook` | 2 | `adb shell pm disable-user --user 0 com.coloros.codebook` | `adb shell pm enable --user 0 com.coloros.codebook` |
+| `com.coloros.video` | 2 | `adb shell pm disable-user --user 0 com.coloros.video` | `adb shell pm enable --user 0 com.coloros.video` |
+| `com.heytap.browser` | 2 | `adb shell pm disable-user --user 0 com.heytap.browser` | `adb shell pm enable --user 0 com.heytap.browser` |
+| `com.heytap.pictorial` | 2 | `adb shell pm disable-user --user 0 com.heytap.pictorial` | `adb shell pm enable --user 0 com.heytap.pictorial` |
+| `com.oplus.appdetail` | 2 | `adb shell pm disable-user --user 0 com.oplus.appdetail` | `adb shell pm enable --user 0 com.oplus.appdetail` |
 
 ## Conflict-Flagged Packages — Sources Disagree (1)
 
@@ -112,7 +108,7 @@ _Showing top 40 of 45. Query `data/grabb.db` or use MCP tool `get_verified_proce
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `android-generic-nothing-phone-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10, Android 11, Android TV 10 | `conflict_flagged` | 223 | 24 | 2026-12-24 |
+| `android-generic-nothing-phone-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10, Android 11, Android TV 10 | `caution` | 219 | 28 | 2026-12-24 |
 | `android-generic-nothing-phone-launcher-replace` | `launcher_replace` | Android 11, Android TV 10 | `risky` | 7 | 5 | 2026-12-24 |
 | `android-generic-nothing-phone-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 1 | 0 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |

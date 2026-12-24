@@ -3,8 +3,8 @@
 > Back to [index.md](../../index.md) | Platform: `tizen` | Category: **TV** | Scope: `samsung_tizen_tv`
 
 - **Brand:** samsung
-- **Aliases:** Samsung Smart TV, Samsung QLED, Tizen TV, The Frame
-- **Firmware families:** Tizen 6.5, Tizen 7, Tizen 8
+- **Aliases:** Tizen TV, Samsung Smart TV, Samsung QLED, The Frame
+- **Firmware families:** Tizen, Tizen 6.5, Tizen 7, Tizen 8
 - **Summary counts:** 0 settled-safe · 0 conflict-flagged · 0 do-not-touch · 0 procedures
 - **Manual & recovery guide:** [Samsung Tizen TV manual](../manuals/samsung.md) · [Official doc](https://www.samsung.com/us/support/downloads/)
 

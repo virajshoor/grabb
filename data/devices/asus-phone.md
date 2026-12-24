@@ -5,7 +5,7 @@
 - **Brand:** asus
 - **Aliases:** ASUS, Zenfone, ROG Phone
 - **Firmware families:** Android
-- **Summary counts:** 9 settled-safe · 4 conflict-flagged · 36 do-not-touch · 8 procedures
+- **Summary counts:** 8 settled-safe · 4 conflict-flagged · 36 do-not-touch · 8 procedures
 - **Manual & recovery guide:** [ASUS Zenfone / ROG Phone manual](../manuals/asus.md) · [Official doc](https://dlcdnet.asus.com/pub/ASUS/ZenFone/A500CG/e9470_zenui_v2.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (9)
+## Settled-Safe Packages (8)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -24,7 +24,6 @@
 | `com.coloros.assistantscreen` | 2 | `adb shell pm disable-user --user 0 com.coloros.assistantscreen` | `adb shell pm enable --user 0 com.coloros.assistantscreen` |
 | `com.coloros.codebook` | 2 | `adb shell pm disable-user --user 0 com.coloros.codebook` | `adb shell pm enable --user 0 com.coloros.codebook` |
 | `com.coloros.video` | 2 | `adb shell pm disable-user --user 0 com.coloros.video` | `adb shell pm enable --user 0 com.coloros.video` |
-| `com.google.android.apps.docs` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
 | `com.heytap.browser` | 2 | `adb shell pm disable-user --user 0 com.heytap.browser` | `adb shell pm enable --user 0 com.heytap.browser` |
 | `com.heytap.pictorial` | 2 | `adb shell pm disable-user --user 0 com.heytap.pictorial` | `adb shell pm enable --user 0 com.heytap.pictorial` |
 | `com.oplus.appdetail` | 2 | `adb shell pm disable-user --user 0 com.oplus.appdetail` | `adb shell pm enable --user 0 com.oplus.appdetail` |
@@ -82,7 +81,7 @@
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `android-generic-asus-phone-adb-disable` | `adb_disable` | Android 11 | `safe` | 1 | 0 | 2026-12-24 |
+| `android-generic-asus-phone-adb-disable` | `adb_disable` | Android 12 | `safe` | 1 | 0 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |
 | `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 14, ColorOS 16, HyperOS 3 | `safe` | 3 | 0 | 2026-12-24 |
 | `android-generic-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10, Android 13, Android 14 | `safe` | 50 | 1 | 2026-12-24 |

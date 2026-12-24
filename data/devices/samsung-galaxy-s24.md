@@ -5,7 +5,7 @@
 - **Brand:** samsung
 - **Aliases:** Galaxy S24, S24
 - **Firmware families:** One UI
-- **Summary counts:** 46 settled-safe · 7 conflict-flagged · 25 do-not-touch · 10 procedures
+- **Summary counts:** 43 settled-safe · 7 conflict-flagged · 25 do-not-touch · 10 procedures
 - **Manual & recovery guide:** [Samsung Galaxy S24 manual](../manuals/samsung.md) · [Official doc](https://www.samsung.com/us/support/answer/ANS10001611/)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (46)
+## Settled-Safe Packages (43)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -31,12 +31,9 @@
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.adservices.api` | 2 | `adb shell pm disable-user --user 0 com.google.android.adservices.api` | `adb shell pm enable --user 0 com.google.android.adservices.api` |
 | `com.google.android.apps.aiwallpapers` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.aiwallpapers` | `adb shell pm enable --user 0 com.google.android.apps.aiwallpapers` |
-| `com.google.android.as` | 2 | `adb shell pm disable-user --user 0 com.google.android.as` | `adb shell pm enable --user 0 com.google.android.as` |
 | `com.google.android.as.oss` | 2 | `adb shell pm disable-user --user 0 com.google.android.as.oss` | `adb shell pm enable --user 0 com.google.android.as.oss` |
-| `com.google.android.health.connect.backuprestore` | 2 | `adb shell pm disable-user --user 0 com.google.android.health.connect.backuprestore` | `adb shell pm enable --user 0 com.google.android.health.connect.backuprestore` |
 | `com.google.android.projection.gearhead` | 2 | `adb shell pm disable-user --user 0 com.google.android.projection.gearhead` | `adb shell pm enable --user 0 com.google.android.projection.gearhead` |
 | `com.google.android.syncadapters.calendar` | 2 | `adb shell pm disable-user --user 0 com.google.android.syncadapters.calendar` | `adb shell pm enable --user 0 com.google.android.syncadapters.calendar` |
-| `com.google.android.youtube` | 2 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.samsung.android.app.camera.sticker.facearavatar.preload` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.app.camera.sticker.facearavatar.preload` | `adb shell pm enable --user 0 com.samsung.android.app.camera.sticker.facearavatar.preload` |
 | `com.samsung.android.app.interpreter` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.app.interpreter` | `adb shell pm enable --user 0 com.samsung.android.app.interpreter` |
 | `com.samsung.android.app.parentalcare` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.app.parentalcare` | `adb shell pm enable --user 0 com.samsung.android.app.parentalcare` |
@@ -59,8 +56,11 @@
 | `com.sec.android.app.billing` | 2 | `adb shell pm disable-user --user 0 com.sec.android.app.billing` | `adb shell pm enable --user 0 com.sec.android.app.billing` |
 | `com.sec.android.app.quicktool` | 2 | `adb shell pm disable-user --user 0 com.sec.android.app.quicktool` | `adb shell pm enable --user 0 com.sec.android.app.quicktool` |
 | `com.sec.android.daemonapp` | 2 | `adb shell pm disable-user --user 0 com.sec.android.daemonapp` | `adb shell pm enable --user 0 com.sec.android.daemonapp` |
+| `com.xiaomi.mipicks` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mipicks` | `adb shell pm enable --user 0 com.xiaomi.mipicks` |
+| `com.heytap.cloud` | 2 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |
+| `com.heytap.usercenter` | 2 | `adb shell pm disable-user --user 0 com.heytap.usercenter` | `adb shell pm enable --user 0 com.heytap.usercenter` |
 
-_Showing top 40 of 46. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 43. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (7)
 
@@ -109,8 +109,8 @@ _Showing top 40 of 46. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `samsung-oneui-samsung-galaxy-s24-launcher-replace` | `launcher_replace` | Android 14 | `safe` | 3 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-s24-adb-disable` | `adb_disable` | Android 14, One UI 7 | `conflict_flagged` | 76 | 5 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-s24-adb-uninstall-user0` | `adb_uninstall_user0` | Android 14 | `conflict_flagged` | 456 | 30 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-s24-adb-disable` | `adb_disable` | Android 14, One UI 7 | `conflict_flagged` | 70 | 11 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-s24-adb-uninstall-user0` | `adb_uninstall_user0` | Android 14 | `conflict_flagged` | 448 | 38 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-s24-ota-block` | `ota_block` | Android 14 | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-adb-disable` | `adb_disable` | One UI 8 | `conflict_flagged` | 2 | 3 | 2026-12-24 |

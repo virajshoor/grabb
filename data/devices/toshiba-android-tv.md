@@ -5,7 +5,7 @@
 - **Brand:** toshiba
 - **Aliases:** Toshiba Google TV, Toshiba ATV, MediaTek m7332, Vestel Cosmos170, toshiba 65ua2363dg, toshiba cosmos android tv, toshiba shandao atv11
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 148 settled-safe · 73 conflict-flagged · 66 do-not-touch · 7 procedures · 3 tested CleanYourTV models
+- **Summary counts:** 145 settled-safe · 73 conflict-flagged · 66 do-not-touch · 7 procedures · 3 tested CleanYourTV models
 
 ## Safety Rules
 
@@ -14,7 +14,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (148)
+## Settled-Safe Packages (145)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -59,7 +59,7 @@
 | `com.htc.screensaver` | 3 | `adb shell pm disable-user --user 0 com.htc.screensaver` | `adb shell pm enable --user 0 com.htc.screensaver` |
 | `com.ionitech.airscreen` | 3 | `adb shell pm disable-user --user 0 com.ionitech.airscreen` | `adb shell pm enable --user 0 com.ionitech.airscreen` |
 
-_Showing top 40 of 148. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 145. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (73)
 
@@ -144,6 +144,6 @@ _Showing top 40 of 148. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

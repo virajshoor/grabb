@@ -27,6 +27,8 @@ OEM_HOSTS = (
     "homatics.com", "mecool.com", "streamview.com", "strong-eu.com", "tivo.com",
     "vutvs.com", "insigniaproducts.com",
     "oppo.com", "realme.com", "vivo.com", "iqoo.com", "honor.com", "asus.com",
+    "roku.com", "vizio.com", "vidaa.com", "meta.com", "fairphone.com",
+    "huawei.com", "lenovo.com", "nubia.com", "redmagic.gg", "webosbrew.org",
 )
 MODEL_NUM_RE = re.compile(
     r"\b(?:SM-[A-Z]\d{3}[A-Z0-9]*|AFT[A-Z0-9]{3,8}|OLED\d{2}[A-Z0-9]+|QN\d{2}[A-Z0-9]+|"
@@ -89,6 +91,41 @@ BASE_DEV_STEPS: Dict[str, List[str]] = {
         "For legitimate developer testing, open Settings > Privacy & Security > Developer Mode (appears after pairing with Xcode/Apple developer tools).",
         "Use Finder (macOS) or Apple Devices (Windows) for backups, diagnostics, and IPSW recovery/restore.",
     ],
+    "roku": [
+        "Roku TVs/players do not use Android ADB; they expose Developer Mode via remote keypresses and secret diagnostic menus.",
+        "Secret menu access varies by Roku OS build (e.g., Home x5 + directional codes) and can reset or change system settings — proceed carefully.",
+        "To limit ad tracking, open Settings > Privacy > Advertising and Smart TV Experience > Disable Use info from TV inputs (ACR).",
+    ],
+    "smartcast": [
+        "Vizio SmartCast TVs do not expose Android ADB.",
+        "Disable Viewing Data (ACR) under Menu > System > Reset & Admin > Viewing Data (turn Off).",
+        "For network-level ad/telemetry blocking, use DNS filtering (Pi-hole / NextDNS) on your router rather than modifying TV firmware.",
+    ],
+    "vidaa": [
+        "Hisense VIDAA TVs run Linux/VIDAA U (not Android TV) and do not support Android ADB.",
+        "Disable ACR / Enhanced Viewing and ad personalization under Settings > System / Support > Privacy & Terms.",
+        "Use router-level DNS blocking for ad/telemetry domains if desired; avoid modifying service menu calibration values.",
+    ],
+    "tvos": [
+        "Apple TV (tvOS) does not use Android ADB.",
+        "Disable analytics & personalized ads under Settings > General > Privacy & Security > Analytics & Improvements and Apple Advertising.",
+        "Developer pairing uses Xcode over the local network; no sideloading/debloat ADB scripts apply.",
+    ],
+    "fire_tablet": [
+        "Open Settings > Device Options > About Fire Tablet and tap Serial Number 7 times to unlock Developer Options.",
+        "Open Settings > Device Options > Developer Options and enable USB Debugging.",
+        "Connect via USB-C/Micro-USB, authorize the RSA fingerprint prompt, and disable USB Debugging when done.",
+    ],
+    "wear_os": [
+        "On the watch, open Settings > About watch > Software information and tap Software version / Build number 7 times.",
+        "Open Settings > Developer options and enable ADB debugging + Wireless debugging (pair with `adb pair <ip>:<pair-port>` then `adb connect <ip>:<port>`).",
+        "Always disable ADB & Wireless debugging immediately afterward to prevent severe watch battery drain.",
+    ],
+    "quest_os": [
+        "Enable Developer Mode in the Meta Horizon mobile app under Menu > Devices > Headset Settings > Developer Mode (requires a registered Meta developer org).",
+        "Connect the headset to your computer via USB-C and accept the 'Allow USB debugging' prompt inside the headset.",
+        "Always keep a backup of enabled packages before disabling any `com.oculus.*` or `com.meta.*` service.",
+    ],
 }
 
 BASE_RESET_STEPS: Dict[str, List[str]] = {
@@ -127,6 +164,32 @@ BASE_RESET_STEPS: Dict[str, List[str]] = {
         "Software reset: Settings > General > Transfer or Reset iPhone > Erase All Content and Settings.",
         "Make an encrypted local backup or iCloud backup first.",
     ],
+    "roku": [
+        "Software reset: Settings > System > Advanced system settings > Factory reset.",
+        "Hardware reset: hold the recessed physical Reset button on the back/side of the Roku TV/player for ~10 seconds.",
+    ],
+    "smartcast": [
+        "Software reset: Menu > System > Reset & Admin > Reset to Factory Settings.",
+        "Hardware reset (many Vizio sets): hold Input + Volume Down on the TV chassis for 10–15 seconds, then hold Input for 5 seconds.",
+    ],
+    "vidaa": [
+        "Software reset: Settings > Support > Reset to Factory Default (default PIN is usually 0000).",
+    ],
+    "tvos": [
+        "Software reset: Settings > System > Reset > Reset (or Reset and Update).",
+    ],
+    "fire_tablet": [
+        "Software reset: Settings > Device Options > Reset to Factory Defaults.",
+        "Back up local files and note your Amazon account details beforehand.",
+    ],
+    "wear_os": [
+        "Software reset: Settings > General (or System) > Reset / Disconnect & reset.",
+        "Back up watch settings in the Galaxy Wearable / Watch companion app before resetting.",
+    ],
+    "quest_os": [
+        "Software reset: Meta Horizon phone app > Devices > Headset Settings > Advanced Settings > Factory Reset.",
+        "Cloud-saved games sync automatically, but local recordings/sideloaded files are erased.",
+    ],
 }
 
 BASE_RECOVERY_STEPS: Dict[str, List[str]] = {
@@ -164,6 +227,28 @@ BASE_RECOVERY_STEPS: Dict[str, List[str]] = {
         "Force restart (Face ID models): press Volume Up, press Volume Down, then hold Side button until the Apple logo appears.",
         "Recovery mode: connect to Mac/PC, run the force-restart sequence and keep holding Side until the Restore screen appears.",
     ],
+    "roku": [
+        "Unplug AC power for 60 seconds, or hold the physical Reset pinhole for 10+ seconds to enter Recovery / Factory Reset.",
+    ],
+    "smartcast": [
+        "Unplug power, hold the TV's physical Power button for 10 seconds to drain capacitors, then reconnect power.",
+    ],
+    "vidaa": [
+        "Unplug AC power for 60 seconds for cold boot; firmware recovery uses an official Hisense USB image per model serial.",
+    ],
+    "tvos": [
+        "Apple TV 4K models have no USB-C port for user DFU restore; hold Back + TV/Control Center on Siri Remote to restart, or use Settings > System > Reset.",
+    ],
+    "fire_tablet": [
+        "Power off completely, then hold Volume Down + Power (or Volume Up + Power on older HD generations) until the Amazon System Recovery menu appears.",
+    ],
+    "wear_os": [
+        "Galaxy Watch: hold both Home (Power) + Back buttons until 'Rebooting' appears, then quickly press Home repeatedly to open the Reboot Mode menu and choose Recovery.",
+        "Pixel Watch: hold Crown + Side button to reach Fastboot, then select Recovery mode.",
+    ],
+    "quest_os": [
+        "Power off completely, then hold Power + Volume Down until the USB Update Mode boot menu appears; use Volume keys to select Factory Reset or Boot Device.",
+    ],
 }
 
 BRAND_LABELS = {
@@ -178,6 +263,8 @@ BRAND_LABELS = {
     "vu": "Vu", "lg": "LG", "samsung": "Samsung", "nothing": "Nothing",
     "motorola": "Motorola", "apple": "Apple",
     "oppo": "OPPO", "realme": "Realme", "vivo": "Vivo / iQOO", "honor": "Honor", "asus": "ASUS",
+    "roku": "Roku", "vizio": "Vizio", "meta": "Meta", "wearos": "Wear OS",
+    "huawei": "Huawei", "nubia": "Nubia / RedMagic", "fairphone": "Fairphone", "lenovo": "Lenovo / Xiaomi",
 }
 
 DEVICE_NAMES = {
@@ -246,7 +333,18 @@ DEVICE_NAMES = {
     "vivo_funtouch_os": "Vivo / iQOO (Funtouch OS)",
     "honor_magicos": "Honor MagicOS",
     "asus_phone": "ASUS Zenfone / ROG Phone",
+    "huawei_phone": "Huawei (EMUI / HarmonyOS)",
+    "nubia_redmagic": "Nubia RedMagic (9 / 10 Series)",
+    "fairphone": "Fairphone (4 / 5)",
     "apple_iphone": "Apple iPhone",
+    "roku_tv": "Roku TV / Roku OS",
+    "vizio_smartcast_tv": "Vizio SmartCast TV",
+    "hisense_vidaa_tv": "Hisense VIDAA TV",
+    "apple_tv_4k": "Apple TV 4K (tvOS)",
+    "amazon_fire_tablet": "Amazon Fire Tablet (HD 8 / HD 10 / Max 11)",
+    "wear_os_smartwatch": "Wear OS Smartwatch (Galaxy Watch / Pixel Watch)",
+    "android_tablet": "Android Tablets (Lenovo Tab / Xiaomi Pad)",
+    "meta_quest": "Meta Quest (2 / 3 / Horizon OS)",
 }
 
 
@@ -315,8 +413,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--searches", type=Path, default=Path("data/manual_searches.jsonl"))
     parser.add_argument("--scraped", type=Path, default=Path("data/scraped_manuals.jsonl"))
-    parser.add_argument("--extra-searches", type=Path, default=None, help="Optional extra phone searches JSONL to merge manual/OEM links from")
-    parser.add_argument("--extra-scraped", type=Path, default=None, help="Optional extra phone scraped JSONL to enrich quirks/model numbers")
+    parser.add_argument("--extra-searches", type=Path, action="append", default=[], help="Optional extra searches JSONL(s) to merge manual/OEM links from")
+    parser.add_argument("--extra-scraped", type=Path, action="append", default=[], help="Optional extra scraped JSONL(s) to enrich quirks/model numbers")
     parser.add_argument("--cytv-bundle", type=Path, default=Path("data/cleanyourtv_bundle.json"))
     parser.add_argument("--out", type=Path, default=Path("data/manuals_bundle.json"))
     args = parser.parse_args()
@@ -330,59 +428,73 @@ def main() -> int:
         except Exception:
             cytv_hints = {}
 
-    # Index primary searches by device_scope so extra phone searches can enrich or add brand/model manuals
+    # Index primary searches by device_scope so extra searches can enrich or add brand/model manuals
     by_scope: Dict[str, dict] = {}
     for srec in searches:
         sc = str(srec.get("device_scope") or "")
         if sc:
             by_scope[sc] = dict(srec, results=list(srec.get("results") or []))
 
-    PHONE_DEVICE_META: Dict[str, Tuple[str, str, str]] = {
-        "Samsung Galaxy S25": ("samsung_galaxy_s25", "samsung_oneui", "samsung"),
-        "Samsung Galaxy S24": ("samsung_galaxy_s24", "samsung_oneui", "samsung"),
-        "Samsung Galaxy S23": ("samsung_galaxy_s23", "samsung_oneui", "samsung"),
-        "Samsung Galaxy A55": ("samsung_galaxy_a55", "samsung_oneui", "samsung"),
-        "Samsung Galaxy A35": ("samsung_galaxy_a35", "samsung_oneui", "samsung"),
-        "Samsung Galaxy M35": ("samsung_galaxy_m35", "samsung_oneui", "samsung"),
-        "Samsung Galaxy Z Fold": ("samsung_galaxy_z_fold", "samsung_oneui", "samsung"),
-        "Samsung Galaxy Z Flip": ("samsung_galaxy_z_flip", "samsung_oneui", "samsung"),
-        "Samsung Galaxy Tab": ("samsung_galaxy_tab", "samsung_oneui", "samsung"),
-        "Xiaomi 15": ("xiaomi_15", "xiaomi_hyperos", "xiaomi"),
-        "Xiaomi 14": ("xiaomi_14", "xiaomi_hyperos", "xiaomi"),
-        "Redmi Note 14": ("redmi_note_14", "xiaomi_hyperos", "xiaomi"),
-        "Redmi Note 13": ("redmi_note_13", "xiaomi_hyperos", "xiaomi"),
-        "Redmi 13C": ("redmi_13c", "xiaomi_hyperos", "xiaomi"),
-        "POCO X7": ("poco_x7", "xiaomi_hyperos", "xiaomi"),
-        "POCO X6": ("poco_x6", "xiaomi_hyperos", "xiaomi"),
-        "POCO F6": ("poco_f6", "xiaomi_hyperos", "xiaomi"),
-        "Google Pixel": ("google_pixel", "android_generic", "google"),
-        "OnePlus Phone": ("oneplus_phone", "android_generic", "oneplus"),
-        "Motorola Phone": ("motorola_phone", "android_generic", "motorola"),
-        "Nothing Phone": ("nothing_phone", "android_generic", "nothing"),
-        "Sony Xperia": ("sony_xperia", "android_generic", "sony"),
-        "OPPO ColorOS": ("oppo_coloros", "android_generic", "oppo"),
-        "Realme UI": ("realme_ui", "android_generic", "realme"),
-        "Vivo Funtouch OS": ("vivo_funtouch_os", "android_generic", "vivo"),
-        "Honor MagicOS": ("honor_magicos", "android_generic", "honor"),
-        "ASUS Phone": ("asus_phone", "android_generic", "asus"),
-        "Apple iPhone": ("apple_iphone", "ios", "apple"),
+    EXTRA_DEVICE_META: Dict[str, Tuple[str, str, str, str]] = {
+        "Samsung Galaxy S25": ("samsung_galaxy_s25", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy S24": ("samsung_galaxy_s24", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy S23": ("samsung_galaxy_s23", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy A55": ("samsung_galaxy_a55", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy A35": ("samsung_galaxy_a35", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy M35": ("samsung_galaxy_m35", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy Z Fold": ("samsung_galaxy_z_fold", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy Z Flip": ("samsung_galaxy_z_flip", "samsung_oneui", "samsung", "phone"),
+        "Samsung Galaxy Tab": ("samsung_galaxy_tab", "samsung_oneui", "samsung", "tablet"),
+        "Xiaomi 15": ("xiaomi_15", "xiaomi_hyperos", "xiaomi", "phone"),
+        "Xiaomi 14": ("xiaomi_14", "xiaomi_hyperos", "xiaomi", "phone"),
+        "Redmi Note 14": ("redmi_note_14", "xiaomi_hyperos", "xiaomi", "phone"),
+        "Redmi Note 13": ("redmi_note_13", "xiaomi_hyperos", "xiaomi", "phone"),
+        "Redmi 13C": ("redmi_13c", "xiaomi_hyperos", "xiaomi", "phone"),
+        "POCO X7": ("poco_x7", "xiaomi_hyperos", "xiaomi", "phone"),
+        "POCO X6": ("poco_x6", "xiaomi_hyperos", "xiaomi", "phone"),
+        "POCO F6": ("poco_f6", "xiaomi_hyperos", "xiaomi", "phone"),
+        "Google Pixel": ("google_pixel", "android_generic", "google", "phone"),
+        "OnePlus Phone": ("oneplus_phone", "android_generic", "oneplus", "phone"),
+        "Motorola Phone": ("motorola_phone", "android_generic", "motorola", "phone"),
+        "Nothing Phone": ("nothing_phone", "android_generic", "nothing", "phone"),
+        "Sony Xperia": ("sony_xperia", "android_generic", "sony", "phone"),
+        "OPPO ColorOS": ("oppo_coloros", "android_generic", "oppo", "phone"),
+        "Realme UI": ("realme_ui", "android_generic", "realme", "phone"),
+        "Vivo Funtouch OS": ("vivo_funtouch_os", "android_generic", "vivo", "phone"),
+        "Honor MagicOS": ("honor_magicos", "android_generic", "honor", "phone"),
+        "ASUS Phone": ("asus_phone", "android_generic", "asus", "phone"),
+        "Huawei Phone": ("huawei_phone", "android_generic", "huawei", "phone"),
+        "Nubia RedMagic": ("nubia_redmagic", "android_generic", "nubia", "phone"),
+        "Fairphone": ("fairphone", "android_generic", "fairphone", "phone"),
+        "Apple iPhone": ("apple_iphone", "ios", "apple", "phone"),
+        "Roku TV": ("roku_tv", "roku", "roku", "tv"),
+        "Vizio SmartCast TV": ("vizio_smartcast_tv", "smartcast", "vizio", "tv"),
+        "Hisense VIDAA TV": ("hisense_vidaa_tv", "vidaa", "hisense", "tv"),
+        "Apple TV 4K": ("apple_tv_4k", "tvos", "apple", "tv"),
+        "LG webOS TV": ("lg_webos_tv", "webos", "lg", "tv"),
+        "Samsung Tizen TV": ("samsung_tizen_tv", "tizen", "samsung", "tv"),
+        "Amazon Fire Tablet": ("amazon_fire_tablet", "fire_tablet", "amazon", "tablet"),
+        "Wear OS Smartwatch": ("wear_os_smartwatch", "wear_os", "wearos", "wearable"),
+        "Android Tablet": ("android_tablet", "android_generic", "lenovo", "tablet"),
+        "Meta Quest": ("meta_quest", "quest_os", "meta", "vr_handheld"),
     }
 
-    if args.extra_searches and args.extra_searches.exists():
-        for rec in load_jsonl(args.extra_searches):
+    for extra_path in args.extra_searches:
+        if not extra_path or not extra_path.exists():
+            continue
+        for rec in load_jsonl(extra_path):
             dev = str(rec.get("device") or "")
             qtxt = str(rec.get("query") or "")
-            if dev not in PHONE_DEVICE_META:
+            if dev not in EXTRA_DEVICE_META:
                 continue
-            # Only merge manual / recovery / official support queries or OEM-hosted hits
-            is_manual_q = bool(re.search(r"manual|user guide|help guide|recovery mode|factory reset|developer options|usb debugging|support\.", qtxt, re.I))
-            scope, plat, brand = PHONE_DEVICE_META[dev]
+            is_manual_q = bool(re.search(r"manual|user guide|help guide|recovery mode|factory reset|developer options|developer mode|usb debugging|adb debugging|support\.|secret menus|acr", qtxt, re.I))
+            scope, plat, brand, cat = EXTRA_DEVICE_META[dev]
             if scope not in by_scope:
                 by_scope[scope] = {
                     "device_scope": scope,
                     "platform": plat,
                     "brand": brand,
-                    "category": "phone",
+                    "category": cat,
                     "results": [],
                 }
             for r in rec.get("results") or []:
@@ -395,13 +507,15 @@ def main() -> int:
         if rec.get("markdown") and not rec.get("error"):
             scraped_by_scope[str(rec.get("device_scope") or "")].append(rec)
 
-    if args.extra_scraped and args.extra_scraped.exists():
-        for rec in load_jsonl(args.extra_scraped):
+    for extra_sc_path in args.extra_scraped:
+        if not extra_sc_path or not extra_sc_path.exists():
+            continue
+        for rec in load_jsonl(extra_sc_path):
             if not rec.get("markdown"):
                 continue
             for dev in rec.get("devices") or []:
-                if dev in PHONE_DEVICE_META:
-                    scope = PHONE_DEVICE_META[dev][0]
+                if dev in EXTRA_DEVICE_META:
+                    scope = EXTRA_DEVICE_META[dev][0]
                     if is_oem_host(str(rec.get("canonical_url") or rec.get("url") or "")) or len(scraped_by_scope[scope]) < 6:
                         scraped_by_scope[scope].append(rec)
 
@@ -477,8 +591,8 @@ def main() -> int:
             f"Standard TCP ADB port is 5555 (alternate port(s) observed on some firmware: {', '.join(adb_ports)})."
             if adb_ports
             else (
-                "No Android ADB on this platform — see Developer Mode steps above."
-                if platform in ("webos", "tizen", "ios")
+                "No Android ADB on this platform — see Developer Mode / Privacy steps above."
+                if platform in ("webos", "tizen", "ios", "roku", "smartcast", "vidaa", "tvos")
                 else "Standard TCP/USB ADB port is 5555 once Developer options are enabled."
             )
         )

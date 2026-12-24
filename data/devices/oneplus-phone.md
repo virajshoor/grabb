@@ -5,7 +5,7 @@
 - **Brand:** oneplus
 - **Aliases:** OnePlus, OxygenOS, OnePlus 12, OnePlus 13, OnePlus Nord, OnePlus 12R
 - **Firmware families:** Android, Android 14, Android 15
-- **Summary counts:** 52 settled-safe · 10 conflict-flagged · 36 do-not-touch · 11 procedures
+- **Summary counts:** 43 settled-safe · 10 conflict-flagged · 36 do-not-touch · 11 procedures
 - **Manual & recovery guide:** [OnePlus (12 / 13 Series) manual](../manuals/oneplus.md) · [Official doc](https://service.oneplus.com/content/dam/support/user-manuals/common/OnePlus_7T_User_Manual_EN.pdf)
 
 ## Safety Rules
@@ -15,19 +15,16 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (52)
+## Settled-Safe Packages (43)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.google.android.apps.wellbeing` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.wellbeing` | `adb shell pm enable --user 0 com.google.android.apps.wellbeing` |
 | `com.oneplus.membership` | 4 | `adb shell pm disable-user --user 0 com.oneplus.membership` | `adb shell pm enable --user 0 com.oneplus.membership` |
-| `com.android.chrome` | 3 | `adb shell pm disable-user --user 0 com.android.chrome` | `adb shell pm enable --user 0 com.android.chrome` |
 | `com.facebook.services` | 3 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 3 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.apps.subscriptions.red` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.subscriptions.red` | `adb shell pm enable --user 0 com.google.android.apps.subscriptions.red` |
-| `com.google.android.apps.walletnfcrel` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.walletnfcrel` | `adb shell pm enable --user 0 com.google.android.apps.walletnfcrel` |
 | `com.google.android.gms.location.history` | 3 | `adb shell pm disable-user --user 0 com.google.android.gms.location.history` | `adb shell pm enable --user 0 com.google.android.gms.location.history` |
-| `com.google.android.marvin.talkback` | 3 | `adb shell pm disable-user --user 0 com.google.android.marvin.talkback` | `adb shell pm enable --user 0 com.google.android.marvin.talkback` |
 | `com.heytap.cloud` | 3 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |
 | `com.oplus.cosa` | 3 | `adb shell pm disable-user --user 0 com.oplus.cosa` | `adb shell pm enable --user 0 com.oplus.cosa` |
 | `com.android.apps.tag` | 2 | `adb shell pm disable-user --user 0 com.android.apps.tag` | `adb shell pm enable --user 0 com.android.apps.tag` |
@@ -42,15 +39,9 @@
 | `com.android.stk` | 2 | `adb shell pm disable-user --user 0 com.android.stk` | `adb shell pm enable --user 0 com.android.stk` |
 | `com.google.android.apps.googleassistant` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.googleassistant` | `adb shell pm enable --user 0 com.google.android.apps.googleassistant` |
 | `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
-| `com.google.android.apps.photos` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
-| `com.google.android.as` | 2 | `adb shell pm disable-user --user 0 com.google.android.as` | `adb shell pm enable --user 0 com.google.android.as` |
 | `com.google.android.calendar` | 2 | `adb shell pm disable-user --user 0 com.google.android.calendar` | `adb shell pm enable --user 0 com.google.android.calendar` |
 | `com.google.android.printservice.recommendation` | 2 | `adb shell pm disable-user --user 0 com.google.android.printservice.recommendation` | `adb shell pm enable --user 0 com.google.android.printservice.recommendation` |
 | `com.google.android.projection.gearhead` | 2 | `adb shell pm disable-user --user 0 com.google.android.projection.gearhead` | `adb shell pm enable --user 0 com.google.android.projection.gearhead` |
-| `com.google.android.setupwizard` | 2 | `adb shell pm disable-user --user 0 com.google.android.setupwizard` | `adb shell pm enable --user 0 com.google.android.setupwizard` |
-| `com.google.android.youtube` | 2 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
-| `com.google.ar.core` | 2 | `adb shell pm disable-user --user 0 com.google.ar.core` | `adb shell pm enable --user 0 com.google.ar.core` |
-| `com.google.ar.lens` | 2 | `adb shell pm disable-user --user 0 com.google.ar.lens` | `adb shell pm enable --user 0 com.google.ar.lens` |
 | `com.heytap.accessory` | 2 | `adb shell pm disable-user --user 0 com.heytap.accessory` | `adb shell pm enable --user 0 com.heytap.accessory` |
 | `com.oneplus.account` | 2 | `adb shell pm disable-user --user 0 com.oneplus.account` | `adb shell pm enable --user 0 com.oneplus.account` |
 | `com.oneplus.filemanager` | 2 | `adb shell pm disable-user --user 0 com.oneplus.filemanager` | `adb shell pm enable --user 0 com.oneplus.filemanager` |
@@ -59,8 +50,17 @@
 | `com.oplus.games` | 2 | `adb shell pm disable-user --user 0 com.oplus.games` | `adb shell pm enable --user 0 com.oplus.games` |
 | `com.oplus.healthservice` | 2 | `adb shell pm disable-user --user 0 com.oplus.healthservice` | `adb shell pm enable --user 0 com.oplus.healthservice` |
 | `com.oplus.omoji` | 2 | `adb shell pm disable-user --user 0 com.oplus.omoji` | `adb shell pm enable --user 0 com.oplus.omoji` |
+| `com.oplus.sau` | 2 | `adb shell pm disable-user --user 0 com.oplus.sau` | `adb shell pm enable --user 0 com.oplus.sau` |
+| `com.oplus.securitypermission` | 2 | `adb shell pm disable-user --user 0 com.oplus.securitypermission` | `adb shell pm enable --user 0 com.oplus.securitypermission` |
+| `com.oplus.sos` | 2 | `adb shell pm disable-user --user 0 com.oplus.sos` | `adb shell pm enable --user 0 com.oplus.sos` |
+| `com.oplus.synergy` | 2 | `adb shell pm disable-user --user 0 com.oplus.synergy` | `adb shell pm enable --user 0 com.oplus.synergy` |
+| `com.oplus.trafficmonitor` | 2 | `adb shell pm disable-user --user 0 com.oplus.trafficmonitor` | `adb shell pm enable --user 0 com.oplus.trafficmonitor` |
+| `com.quicinc.voice.activation` | 2 | `adb shell pm disable-user --user 0 com.quicinc.voice.activation` | `adb shell pm enable --user 0 com.quicinc.voice.activation` |
+| `org.codeaurora.gps.gpslogsave` | 2 | `adb shell pm disable-user --user 0 org.codeaurora.gps.gpslogsave` | `adb shell pm enable --user 0 org.codeaurora.gps.gpslogsave` |
+| `com.baidu.input` | 2 | `adb shell pm disable-user --user 0 com.baidu.input` | `adb shell pm enable --user 0 com.baidu.input` |
+| `com.coloros.codebook` | 2 | `adb shell pm disable-user --user 0 com.coloros.codebook` | `adb shell pm enable --user 0 com.coloros.codebook` |
 
-_Showing top 40 of 52. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 43. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (10)
 
@@ -123,7 +123,7 @@ _Showing top 40 of 52. Query `data/grabb.db` or use MCP tool `get_verified_proce
 |---|---|---|---|---:|---:|---|
 | `android-generic-oneplus-phone-adb-disable` | `adb_disable` | Android 12, OxygenOS 15 | `safe` | 5 | 2 | 2026-12-24 |
 | `android-generic-oneplus-phone-ad-telemetry-removal` | `ad_telemetry_removal` | Android 14 | `conflict_flagged` | 5 | 0 | 2026-12-24 |
-| `android-generic-oneplus-phone-adb-uninstall-user0` | `adb_uninstall_user0` | Android 12, Android 15, Android 16 | `conflict_flagged` | 214 | 27 | 2026-12-24 |
+| `android-generic-oneplus-phone-adb-uninstall-user0` | `adb_uninstall_user0` | Android 12, Android 15, Android 16 | `conflict_flagged` | 209 | 32 | 2026-12-24 |
 | `android-generic-oneplus-phone-ota-block` | `ota_block` | Android 14, Android 16 | `do_not_touch` | 0 | 1 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |
 | `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 14, ColorOS 16, HyperOS 3 | `safe` | 3 | 0 | 2026-12-24 |

@@ -3,8 +3,8 @@
 > Back to [index.md](../../index.md) | Platform: `webos` | Category: **TV** | Scope: `lg_webos_tv`
 
 - **Brand:** lg
-- **Aliases:** LG OLED, LG C3, LG C4, LG G4, webOS
-- **Firmware families:** webOS 22, webOS 23, webOS 24, webOS 25
+- **Aliases:** LG TV, webOS, LG OLED, LG C3, LG C4, LG G4
+- **Firmware families:** webOS, webOS 22, webOS 23, webOS 24, webOS 25
 - **Summary counts:** 0 settled-safe · 0 conflict-flagged · 0 do-not-touch · 0 procedures
 - **Manual & recovery guide:** [LG webOS TV manual](../manuals/lg.md) · [Official doc](https://developer.lge.com/main/Intro.dev)
 

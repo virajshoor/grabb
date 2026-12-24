@@ -5,7 +5,7 @@
 - **Brand:** coocaa
 - **Aliases:** Coocaa Smart TV, 1 GB, 1.9 GB, 2 GB, 24LP6000G, 32-bit, 8R145_P3DM, MediaTek MT9638, MediaTek mt5862, Novatek NT72671, Realtek RTD2885N, Realtek rtd285x, coocaa k3 pro 90p3d max, coocaa p9 projector, device SW6H, motorola swtv 24ae fhd, nt72671_a32, prismplus p4ka sw6h
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 170 settled-safe · 89 conflict-flagged · 69 do-not-touch · 7 procedures · 9 tested CleanYourTV models
+- **Summary counts:** 167 settled-safe · 89 conflict-flagged · 69 do-not-touch · 7 procedures · 9 tested CleanYourTV models
 
 ## Safety Rules
 
@@ -14,7 +14,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (170)
+## Settled-Safe Packages (167)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -59,7 +59,7 @@
 | `com.vestel.smartlogger` | 5 | `adb shell pm disable-user --user 0 com.vestel.smartlogger` | `adb shell pm enable --user 0 com.vestel.smartlogger` |
 | `com.android.browser` | 4 | `adb shell pm disable-user --user 0 com.android.browser` | `adb shell pm enable --user 0 com.android.browser` |
 
-_Showing top 40 of 170. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 167. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (89)
 
@@ -144,6 +144,6 @@ _Showing top 40 of 170. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

@@ -31,7 +31,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ### Sources
 
 - [HONOR Android 16 Beta / HONOR Developers](https://developer.honor.com/en/tg/android16)
+- [hdc-Guides and API references-Guides-System-Debugging Tools-Debugging Commands-hdc](https://developer.huawei.com/consumer/en/doc/doccenter-capabilities/hdc)
 - [How to Reset HONOR Phone / HONOR Official Site (Global)](https://www.honor.com/global/blog/how-to-reset-honor-phone/) (2018-10-31)
 - [MagicOS 10 - Magic Portal - AI Screen Suggestions - HONOR](https://www.honor.com/global/magic-os/)
 - [No Alerts for Received Messages on Phones or Tablets - honor.com](https://www.honor.com/global/support/content/en-us00407070/)
-- [Unable to receive notifications from third-party apps - HONOR](https://www.honor.com/global/support/content/en-us00685514/)

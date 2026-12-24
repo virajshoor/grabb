@@ -5,7 +5,7 @@
 - **Brand:** xiaomi
 - **Aliases:** Mi TV
 - **Firmware families:** Android TV
-- **Summary counts:** 205 settled-safe · 95 conflict-flagged · 84 do-not-touch · 10 procedures · 43 tested CleanYourTV models
+- **Summary counts:** 202 settled-safe · 95 conflict-flagged · 84 do-not-touch · 10 procedures · 43 tested CleanYourTV models
 - **Manual & recovery guide:** [Xiaomi TV manual](../manuals/xiaomi.md) · [Official doc](https://www.mi.com/global/support/article/KA-12918/)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (205)
+## Settled-Safe Packages (202)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.android.ext.adservices.api` | 3 | `adb shell pm disable-user --user 0 com.android.ext.adservices.api` | `adb shell pm enable --user 0 com.android.ext.adservices.api` |
 | `com.android.providers.calendar` | 3 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
 
-_Showing top 40 of 205. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 202. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (95)
 
@@ -148,6 +148,6 @@ _Showing top 40 of 205. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

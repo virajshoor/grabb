@@ -19,7 +19,8 @@ ENDPOINT = "https://api.context.dev/v1/web/scrape"
 VERSION = r"\d{1,2}(?:\.(?:\d+|x))*"
 FIRMWARE = re.compile(
     rf"\b(?:(?:Android(?:\s+TV)?|Fire\s*OS|One\s*UI|MIUI|Hyper\s*OS|"
-    rf"Oxygen\s*OS|Nothing\s*OS|Color\s*OS|Realme\s*UI|Funtouch\s*OS|Origin\s*OS|Magic\s*OS|Hello\s*UI|iOS)"
+    rf"Oxygen\s*OS|Nothing\s*OS|Color\s*OS|Realme\s*UI|Funtouch\s*OS|Origin\s*OS|Magic\s*OS|Hello\s*UI|"
+    rf"EMUI|Harmony\s*OS|Wear\s*OS|Horizon\s*OS|webOS|Tizen|Roku\s*OS|VIDAA|tvOS|iOS)"
     rf"\s*v?{VERSION}(?:\s*/\s*{VERSION})*|Google\s+TV(?:\s*{VERSION})?|"
     r"(?:UTT1|PS7|RS8)[A-Z0-9]*(?:[.\-/][A-Z0-9]+)*)\b", re.I)
 FIELDS = ("url", "canonical_url", "source_tier", "devices", "sections", "query_numbers",

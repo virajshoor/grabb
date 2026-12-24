@@ -5,7 +5,7 @@
 - **Brand:** jvc
 - **Aliases:** JVC Smart TV, JVC Google TV, KTC_JVC_2K_25GV1, KTC_JVC_4K_24GV1, KTC_JVC_4K_ISDB_22GV1, MTCMSD6886UK, MediaTek MSD6886, MediaTek m7322, MediaTek m7632, MediaTek mt5867, UK 4K Android TV, jvc 4k isdb ktc hongkong, jvc 4k smart tv elliniko, jvc android tv menlo, jvc lt 39vah3055, jvc lt 43km348, jvc lt 43km4584, jvc lt55mb508
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 156 settled-safe · 80 conflict-flagged · 64 do-not-touch · 7 procedures · 9 tested CleanYourTV models
+- **Summary counts:** 153 settled-safe · 80 conflict-flagged · 64 do-not-touch · 7 procedures · 9 tested CleanYourTV models
 - **Manual & recovery guide:** [JVC Android TV manual](../manuals/jvc.md) · [Official doc](https://support.google.com/googletv/answer/12360626?hl=en)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (156)
+## Settled-Safe Packages (153)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.amazon.avod.thirdpartyclient` | 3 | `adb shell pm disable-user --user 0 com.amazon.avod.thirdpartyclient` | `adb shell pm enable --user 0 com.amazon.avod.thirdpartyclient` |
 | `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
 
-_Showing top 40 of 156. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 153. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (80)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 156. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

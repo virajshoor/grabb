@@ -5,7 +5,7 @@
 - **Brand:** vu
 - **Aliases:** Vu Smart TV, Vu Vibe TV, Vu 4K, Smart 2K ATV4, vu 4k lushan, vu premium fhd 43 hamamatsucho, vu vibe tv
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 152 settled-safe · 75 conflict-flagged · 73 do-not-touch · 7 procedures · 3 tested CleanYourTV models
+- **Summary counts:** 149 settled-safe · 75 conflict-flagged · 73 do-not-touch · 7 procedures · 3 tested CleanYourTV models
 - **Manual & recovery guide:** [Vu Smart TV manual](../manuals/vu.md) · [Official doc](https://support.google.com/googletv/answer/12360626?hl=en)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (152)
+## Settled-Safe Packages (149)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.cvte.gaia.ad.service` | 3 | `adb shell pm disable-user --user 0 com.cvte.gaia.ad.service` | `adb shell pm enable --user 0 com.cvte.gaia.ad.service` |
 | `com.facebook.services` | 3 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 
-_Showing top 40 of 152. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 149. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (75)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 152. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

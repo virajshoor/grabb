@@ -5,7 +5,7 @@
 - **Brand:** google
 - **Aliases:** ATV
 - **Firmware families:** Android TV
-- **Summary counts:** 153 settled-safe · 76 conflict-flagged · 65 do-not-touch · 6 procedures
+- **Summary counts:** 150 settled-safe · 76 conflict-flagged · 65 do-not-touch · 6 procedures
 - **Manual & recovery guide:** [Android TV (Platform Guide) manual](../manuals/google.md) · [Official doc](https://anexplorer.io/devmode/android/tv)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (153)
+## Settled-Safe Packages (150)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.apps.function.gdpr` | 3 | `adb shell pm disable-user --user 0 com.apps.function.gdpr` | `adb shell pm enable --user 0 com.apps.function.gdpr` |
 | `com.cvte.gaia.ad.service` | 3 | `adb shell pm disable-user --user 0 com.cvte.gaia.ad.service` | `adb shell pm enable --user 0 com.cvte.gaia.ad.service` |
 
-_Showing top 40 of 153. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 150. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (76)
 
@@ -144,6 +144,6 @@ _Showing top 40 of 153. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

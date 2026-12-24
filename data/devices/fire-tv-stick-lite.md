@@ -65,9 +65,9 @@
 | `fire-tv-fire-tv-stick-lite-adb-uninstall-user0` | `adb_uninstall_user0` | Fire OS 8 | `caution` | 1 | 0 | 2026-12-23 |
 | `fire-tv-fire-tv-stick-lite-adb-disable` | `adb_disable` | Android 11, Android 16 | `conflict_flagged` | 107 | 35 | 2026-12-23 |
 | `fire-tv-fire-tv-stick-lite-ota-block` | `ota_block` | Android 16, Fire OS 8 | `do_not_touch` | 0 | 3 | 2026-12-23 |
-| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 6 | 6 | 2026-12-23 |
+| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 5 | 7 | 2026-12-23 |
 | `fire-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, Fire OS 7 | `safe` | 4 | 0 | 2026-12-23 |
-| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 134 | 45 | 2026-12-23 |
+| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 133 | 46 | 2026-12-23 |
 | `fire-tv-all-rollback` | `rollback` | Fire OS 6 | `caution` | 0 | 0 | 2026-12-23 |
 | `fire-tv-all-ota-block` | `ota_block` | Android 11, Fire OS 6 | `do_not_touch` | 0 | 5 | 2026-12-23 |
 | `fire-tv-all-recovery` | `recovery` | Fire OS 5 | `do_not_touch` | 0 | 1 | 2026-12-23 |

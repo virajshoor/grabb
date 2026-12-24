@@ -5,7 +5,7 @@
 - **Brand:** changhong
 - **Aliases:** Changhong, AI PONT, CHiQ, Changhong GTVU65, DVB64; Changhong build, DVB86BL, DVB93CQ, DVB93KO, DVB99CQ, G4FFDVB87, GTVU64IP, H-LED50QBU7500, ISDB86AW, MediaTek mt5867, MediaTek mt5889, MediaTek mt5896, aipro2k, aipro4k
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 164 settled-safe · 80 conflict-flagged · 68 do-not-touch · 7 procedures · 21 tested CleanYourTV models
+- **Summary counts:** 161 settled-safe · 80 conflict-flagged · 68 do-not-touch · 7 procedures · 21 tested CleanYourTV models
 - **Manual & recovery guide:** [Changhong / CHiQ AI PONT TV manual](../manuals/changhong.md) · [Official doc](https://changhong.manymanuals.com/)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (164)
+## Settled-Safe Packages (161)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.google.android.backuptransport` | 4 | `adb shell pm disable-user --user 0 com.google.android.backuptransport` | `adb shell pm enable --user 0 com.google.android.backuptransport` |
 | `com.htc.hyk_test` | 4 | `adb shell pm disable-user --user 0 com.htc.hyk_test` | `adb shell pm enable --user 0 com.htc.hyk_test` |
 
-_Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 161. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (80)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

@@ -103,9 +103,9 @@
 | `fire-tv-fire-tv-stick-4k-max-adb-disable` | `adb_disable` | Fire OS 7 | `caution` | 0 | 0 | 2026-12-23 |
 | `fire-tv-fire-tv-stick-4k-max-launcher-replace` | `launcher_replace` | Fire OS 7 | `caution` | 0 | 0 | 2026-12-23 |
 | `fire-tv-fire-tv-stick-4k-max-rollback` | `rollback` | Fire OS 7 | `do_not_touch` | 0 | 1 | 2026-12-23 |
-| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 6 | 6 | 2026-12-23 |
+| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 5 | 7 | 2026-12-23 |
 | `fire-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, Fire OS 7 | `safe` | 4 | 0 | 2026-12-23 |
-| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 134 | 45 | 2026-12-23 |
+| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 133 | 46 | 2026-12-23 |
 | `fire-tv-all-rollback` | `rollback` | Fire OS 6 | `caution` | 0 | 0 | 2026-12-23 |
 | `fire-tv-all-ota-block` | `ota_block` | Android 11, Fire OS 6 | `do_not_touch` | 0 | 5 | 2026-12-23 |
 | `fire-tv-all-recovery` | `recovery` | Fire OS 5 | `do_not_touch` | 0 | 1 | 2026-12-23 |

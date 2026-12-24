@@ -4,6 +4,39 @@
 
 Concise synthesized checklists + direct links to official OEM manuals and support documentation. No copyrighted manual prose is copied.
 
+## Amazon Fire Tablet (HD 8 / HD 10 / Max 11)
+
+- **Category:** TABLET | **Platform:** `fire_tablet` | **Scope:** `amazon_fire_tablet`
+- **Official Manual / Guide:** [Factory Reset Your Fire Tablet from Recovery Mode](https://digprjsurvey.amazon.com/csad/help/node/GBMYCY5F7P7XFMWH)
+- **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
+
+### Developer Options & Debugging
+
+1. Open Settings > Device Options > About Fire Tablet and tap Serial Number 7 times to unlock Developer Options.
+2. Open Settings > Device Options > Developer Options and enable USB Debugging.
+3. Connect via USB-C/Micro-USB, authorize the RSA fingerprint prompt, and disable USB Debugging when done.
+
+### Factory Reset
+
+1. Software reset: Settings > Device Options > Reset to Factory Defaults.
+2. Back up local files and note your Amazon account details beforehand.
+
+### Recovery / Fastboot / Hardware Reset
+
+1. Power off completely, then hold Volume Down + Power (or Volume Up + Power on older HD generations) until the Amazon System Recovery menu appears.
+
+### Known Quirks
+
+- Standard 7-tap build/OS version Developer Options unlock confirmed.
+
+### Sources
+
+- [Factory Reset Your Fire Tablet from Recovery Mode](https://digprjsurvey.amazon.com/csad/help/node/GBMYCY5F7P7XFMWH)
+- [Factory Reset Your Fire Tablet - digprjsurvey.amazon.com](https://digprjsurvey.amazon.com/csad/help/node/GVKBNMH3RD5LS22D)
+- [How to Fix a Freezing Tablet - Amazon Customer Service](https://www.amazon.com/gp/help/customer/display.html?nodeId=GBMYCY5F7P7XFMWH)
+- [Reset Fire Tablet, Fire TV, Kindle, and Echo - Amazon ...](https://www.amazon.com/gp/help/customer/display.html?nodeId=GCY6UVMHJ9M2X2A6)
+- [Find Support For Your Amazon Fire Tablet - Amazon Customer ...](https://www.amazon.com/gp/help/customer/display.html?nodeId=GJDXXK9NZ6FMB8PJ)
+
 ## Fire TV Cube
 
 - **Category:** TV | **Platform:** `fire_tv` | **Scope:** `fire_tv_cube`

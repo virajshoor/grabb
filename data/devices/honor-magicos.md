@@ -5,7 +5,7 @@
 - **Brand:** honor
 - **Aliases:** Honor, MagicOS
 - **Firmware families:** Android
-- **Summary counts:** 13 settled-safe · 4 conflict-flagged · 73 do-not-touch · 11 procedures
+- **Summary counts:** 10 settled-safe · 4 conflict-flagged · 73 do-not-touch · 11 procedures
 - **Manual & recovery guide:** [Honor MagicOS manual](../manuals/honor.md) · [Official doc](https://files.phonecompass.com/2026/03/honor-magic-v2-manual.pdf)
 
 ## Safety Rules
@@ -15,14 +15,11 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (13)
+## Settled-Safe Packages (10)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.facebook.orca` | 2 | `adb shell pm disable-user --user 0 com.facebook.orca` | `adb shell pm enable --user 0 com.facebook.orca` |
-| `com.google.android.apps.docs` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
-| `com.google.android.apps.photos` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
-| `com.google.android.youtube` | 2 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.hihonor.magazine` | 2 | `adb shell pm disable-user --user 0 com.hihonor.magazine` | `adb shell pm enable --user 0 com.hihonor.magazine` |
 | `com.instagram.android` | 2 | `adb shell pm disable-user --user 0 com.instagram.android` | `adb shell pm enable --user 0 com.instagram.android` |
 | `com.twitter.android` | 2 | `adb shell pm disable-user --user 0 com.twitter.android` | `adb shell pm enable --user 0 com.twitter.android` |
@@ -87,7 +84,7 @@
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `android-generic-honor-magicos-launcher-replace` | `launcher_replace` | Android 16, MagicOS 8 | `safe` | 2 | 1 | 2026-12-24 |
-| `android-generic-honor-magicos-adb-disable` | `adb_disable` | Android 16, MagicOS 8 | `risky` | 135 | 63 | 2026-12-24 |
+| `android-generic-honor-magicos-adb-disable` | `adb_disable` | Android 16, MagicOS 8 | `risky` | 132 | 66 | 2026-12-24 |
 | `android-generic-honor-magicos-ota-block` | `ota_block` | Android 16, MagicOS 8 | `safe` | 1 | 1 | 2026-12-24 |
 | `android-generic-honor-magicos-adb-uninstall-user0` | `adb_uninstall_user0` | Android 15 | `safe` | 1 | 0 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |

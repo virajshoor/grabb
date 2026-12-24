@@ -66,6 +66,6 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - [OnePlus User Manual](https://service.oneplus.com/global/user-manual-choose-site)
 - [how do i reset developer options to default? - OnePlus Community](https://community.oneplus.com/thread/489923)
-- [Hard Reset OnePlus TV TV 55 Q1 Pro - manualzz](https://manualzz.com/doc/59621957/hard-reset-oneplus-tv-tv-55-q1-pro)
 - [Using Developer Options-Tools-Development tool-DevEco Studio (Windows/macOS Edition)-Coding and Debugging-Debugging Your](https://developer.huawei.com/consumer/en/doc/doccenter-deveco-studio/ide-developer-mode)
 - [Using Developer Options-Developer Mode-Debugging Your App-Coding and Debugging-DevEco Studio (Windows/macOS Edition)](https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-developer-mode)
+- [Hard Reset OnePlus TV TV 55 Q1 Pro - manualzz](https://manualzz.com/doc/59621957/hard-reset-oneplus-tv-tv-55-q1-pro)

@@ -5,7 +5,7 @@
 - **Brand:** samsung
 - **Aliases:** Galaxy Z Fold, Z Fold
 - **Firmware families:** One UI
-- **Summary counts:** 13 settled-safe · 26 conflict-flagged · 30 do-not-touch · 8 procedures
+- **Summary counts:** 12 settled-safe · 26 conflict-flagged · 30 do-not-touch · 8 procedures
 - **Manual & recovery guide:** [Samsung Galaxy Z Fold manual](../manuals/samsung.md) · [Official doc](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_Flip6_Fold6_UG_EN.pdf)
 
 ## Safety Rules
@@ -15,14 +15,13 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (13)
+## Settled-Safe Packages (12)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.samsung.android.rubin.app` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.rubin.app` | `adb shell pm enable --user 0 com.samsung.android.rubin.app` |
 | `com.facebook.services` | 6 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 4 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
-| `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.samsung.android.bixby.service` | 3 | `adb shell pm disable-user --user 0 com.samsung.android.bixby.service` | `adb shell pm enable --user 0 com.samsung.android.bixby.service` |
 | `com.xiaomi.mipicks` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mipicks` | `adb shell pm enable --user 0 com.xiaomi.mipicks` |
 | `com.heytap.cloud` | 2 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |

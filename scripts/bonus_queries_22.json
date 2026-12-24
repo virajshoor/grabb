@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "section": "More TVs",
+    "device": "Roku TV",
+    "query": "Roku TV secret menus disable ads telemetry official user guide"
+  },
+  {
+    "id": 2,
+    "section": "More TVs",
+    "device": "Vizio SmartCast TV",
+    "query": "Vizio SmartCast TV disable ACR viewing data ads official manual"
+  },
+  {
+    "id": 3,
+    "section": "More TVs",
+    "device": "Hisense VIDAA TV",
+    "query": "Hisense VIDAA TV disable ads ACR telemetry service menu official manual"
+  },
+  {
+    "id": 4,
+    "section": "More TVs",
+    "device": "Apple TV 4K",
+    "query": "Apple TV 4K tvOS privacy disable tracking recovery official user guide support.apple.com"
+  },
+  {
+    "id": 5,
+    "section": "More TVs",
+    "device": "LG webOS TV",
+    "query": "LG webOS TV remove ads telemetry Homebrew Channel root debloat guide"
+  },
+  {
+    "id": 6,
+    "section": "More TVs",
+    "device": "Samsung Tizen TV",
+    "query": "Samsung Tizen TV disable ads telemetry TizenBrew developer mode guide"
+  },
+  {
+    "id": 7,
+    "section": "More Phones",
+    "device": "ASUS Phone",
+    "query": "ASUS Zenfone ROG Phone debloat ADB safe packages list XDA github"
+  },
+  {
+    "id": 8,
+    "section": "More Phones",
+    "device": "Samsung Galaxy S25",
+    "query": "Samsung Galaxy S25 Ultra One UI 7 debloat safe packages list XDA"
+  },
+  {
+    "id": 9,
+    "section": "More Phones",
+    "device": "Xiaomi 15",
+    "query": "Xiaomi 15 Ultra HyperOS 2 debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 10,
+    "section": "More Phones",
+    "device": "Huawei Phone",
+    "query": "Huawei EMUI HarmonyOS debloat ADB safe packages list XDA bootloop warning"
+  },
+  {
+    "id": 11,
+    "section": "More Phones",
+    "device": "Nubia RedMagic",
+    "query": "Nubia RedMagic 9 10 Pro debloat ADB safe packages list XDA"
+  },
+  {
+    "id": 12,
+    "section": "More Phones",
+    "device": "Fairphone",
+    "query": "Fairphone 5 4 debloat ADB safe packages list forum XDA"
+  },
+  {
+    "id": 13,
+    "section": "More Phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 9 Android 15 16 debloat safe ADB packages github list"
+  },
+  {
+    "id": 14,
+    "section": "Tablets, Wearables & XR",
+    "device": "Amazon Fire Tablet",
+    "query": "Amazon Fire Tablet HD 10 Max 11 Fire Toolbox ADB safe debloat packages XDA"
+  },
+  {
+    "id": 15,
+    "section": "Tablets, Wearables & XR",
+    "device": "Amazon Fire Tablet",
+    "query": "Amazon Fire Tablet debloat bootloop OTA disable lockscreen ads packages warning"
+  },
+  {
+    "id": 16,
+    "section": "Tablets, Wearables & XR",
+    "device": "Amazon Fire Tablet",
+    "query": "Amazon Fire Tablet official user guide factory reset recovery mode amazon.com"
+  },
+  {
+    "id": 17,
+    "section": "Tablets, Wearables & XR",
+    "device": "Wear OS Smartwatch",
+    "query": "Wear OS Samsung Galaxy Watch 6 7 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 18,
+    "section": "Tablets, Wearables & XR",
+    "device": "Wear OS Smartwatch",
+    "query": "Wear OS Pixel Watch Galaxy Watch debloat bootloop broke health wallet warning"
+  },
+  {
+    "id": 19,
+    "section": "Tablets, Wearables & XR",
+    "device": "Wear OS Smartwatch",
+    "query": "Samsung Galaxy Watch Wear OS enable ADB debugging official manual recovery"
+  },
+  {
+    "id": 20,
+    "section": "Tablets, Wearables & XR",
+    "device": "Android Tablet",
+    "query": "Lenovo Tab Xiaomi Pad Android tablet debloat ADB safe packages list XDA"
+  },
+  {
+    "id": 21,
+    "section": "Tablets, Wearables & XR",
+    "device": "Meta Quest",
+    "query": "Meta Quest 3 2 ADB debloat disable telemetry bloatware packages warning reddit XDA"
+  },
+  {
+    "id": 22,
+    "section": "Tablets, Wearables & XR",
+    "device": "Meta Quest",
+    "query": "Meta Quest 3 official user guide developer mode factory reset meta.com"
+  }
+]

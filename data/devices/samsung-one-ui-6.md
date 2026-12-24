@@ -5,7 +5,7 @@
 - **Brand:** samsung
 - **Aliases:** One UI 6, OneUI 6
 - **Firmware families:** One UI 6
-- **Summary counts:** 12 settled-safe · 27 conflict-flagged · 28 do-not-touch · 7 procedures
+- **Summary counts:** 11 settled-safe · 27 conflict-flagged · 28 do-not-touch · 7 procedures
 
 ## Safety Rules
 
@@ -14,13 +14,12 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (12)
+## Settled-Safe Packages (11)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.facebook.services` | 6 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 4 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
-| `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.samsung.android.bixby.service` | 3 | `adb shell pm disable-user --user 0 com.samsung.android.bixby.service` | `adb shell pm enable --user 0 com.samsung.android.bixby.service` |
 | `com.xiaomi.mipicks` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mipicks` | `adb shell pm enable --user 0 com.xiaomi.mipicks` |
 | `com.heytap.cloud` | 2 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |

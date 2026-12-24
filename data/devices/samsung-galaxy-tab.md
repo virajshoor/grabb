@@ -1,11 +1,11 @@
 # Samsung Galaxy Tab
 
-> Back to [index.md](../../index.md) | Platform: `samsung_oneui` | Category: **Phone** | Scope: `samsung_galaxy_tab`
+> Back to [index.md](../../index.md) | Platform: `samsung_oneui` | Category: **Tablet / Wearable / XR** | Scope: `samsung_galaxy_tab`
 
 - **Brand:** samsung
 - **Aliases:** Galaxy Tab, Tab
 - **Firmware families:** One UI
-- **Summary counts:** 40 settled-safe · 5 conflict-flagged · 25 do-not-touch · 10 procedures
+- **Summary counts:** 38 settled-safe · 5 conflict-flagged · 25 do-not-touch · 10 procedures
 - **Manual & recovery guide:** [Samsung Galaxy Tab manual](../manuals/samsung.md) · [Official doc](https://s7.vzw.com/is/content/VerizonWireless/Catalog%20Assets/Devices/Samsung/Galaxy-Tab-S10-plus/user-manual/samsung-galaxy-tab-s10-plus-smx828uzaa-en-ug-os14-091324-final.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (40)
+## Settled-Safe Packages (38)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -26,11 +26,9 @@
 | `com.facebook.services` | 2 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
-| `com.google.android.as` | 2 | `adb shell pm disable-user --user 0 com.google.android.as` | `adb shell pm enable --user 0 com.google.android.as` |
 | `com.google.android.onetimeinitializer` | 2 | `adb shell pm disable-user --user 0 com.google.android.onetimeinitializer` | `adb shell pm enable --user 0 com.google.android.onetimeinitializer` |
 | `com.google.android.projection.gearhead` | 2 | `adb shell pm disable-user --user 0 com.google.android.projection.gearhead` | `adb shell pm enable --user 0 com.google.android.projection.gearhead` |
 | `com.google.android.syncadapters.calendar` | 2 | `adb shell pm disable-user --user 0 com.google.android.syncadapters.calendar` | `adb shell pm enable --user 0 com.google.android.syncadapters.calendar` |
-| `com.google.android.youtube` | 2 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.knox.vpn.proxyhandler` | 2 | `adb shell pm disable-user --user 0 com.knox.vpn.proxyhandler` | `adb shell pm enable --user 0 com.knox.vpn.proxyhandler` |
 | `com.samsung.android.accessibility.talkback` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.accessibility.talkback` | `adb shell pm enable --user 0 com.samsung.android.accessibility.talkback` |
 | `com.samsung.android.app.camera.sticker.facearavatar.preload` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.app.camera.sticker.facearavatar.preload` | `adb shell pm enable --user 0 com.samsung.android.app.camera.sticker.facearavatar.preload` |
@@ -107,7 +105,7 @@
 | `samsung-oneui-samsung-galaxy-tab-adb-disable` | `adb_disable` | Android 10, Android 11, Android 12 | `safe` | 1 | 5 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-tab-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 0 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-tab-launcher-replace` | `launcher_replace` | Android 10 | `safe` | 2 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-tab-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 287 | 45 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-tab-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 281 | 51 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-adb-disable` | `adb_disable` | One UI 8 | `conflict_flagged` | 2 | 3 | 2026-12-24 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |

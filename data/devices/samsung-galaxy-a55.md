@@ -77,7 +77,7 @@
 |---|---|---|---|---:|---:|---|
 | `samsung-oneui-samsung-galaxy-a55-launcher-replace` | `launcher_replace` | unspecified | `safe` | 1 | 1 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-a55-ad-telemetry-removal` | `ad_telemetry_removal` | unspecified | `safe` | 1 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-a55-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 353 | 58 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-a55-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 346 | 65 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-adb-disable` | `adb_disable` | One UI 8 | `conflict_flagged` | 2 | 3 | 2026-12-24 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |

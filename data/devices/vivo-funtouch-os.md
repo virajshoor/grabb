@@ -5,7 +5,7 @@
 - **Brand:** vivo
 - **Aliases:** Vivo, iQOO, Funtouch OS, OriginOS
 - **Firmware families:** Android
-- **Summary counts:** 34 settled-safe · 17 conflict-flagged · 44 do-not-touch · 11 procedures
+- **Summary counts:** 29 settled-safe · 17 conflict-flagged · 44 do-not-touch · 11 procedures
 - **Manual & recovery guide:** [Vivo / iQOO (Funtouch OS) manual](../manuals/vivo.md) · [Official doc](https://www.vivo.com/en/support)
 
 ## Safety Rules
@@ -15,16 +15,13 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (34)
+## Settled-Safe Packages (29)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.android.bbklog` | 3 | `adb shell pm disable-user --user 0 com.android.bbklog` | `adb shell pm enable --user 0 com.android.bbklog` |
 | `com.android.bbkmusic` | 3 | `adb shell pm disable-user --user 0 com.android.bbkmusic` | `adb shell pm enable --user 0 com.android.bbkmusic` |
 | `com.facebook.system` | 3 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
-| `com.google.android.apps.docs` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
-| `com.google.android.apps.photos` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
-| `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.vivo.easyshare` | 3 | `adb shell pm disable-user --user 0 com.vivo.easyshare` | `adb shell pm enable --user 0 com.vivo.easyshare` |
 | `com.vivo.vivokaraoke` | 3 | `adb shell pm disable-user --user 0 com.vivo.vivokaraoke` | `adb shell pm enable --user 0 com.vivo.vivokaraoke` |
 | `com.baidu.map.location` | 2 | `adb shell pm disable-user --user 0 com.baidu.map.location` | `adb shell pm enable --user 0 com.baidu.map.location` |
@@ -33,8 +30,6 @@
 | `com.facebook.services` | 2 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
 | `com.google.android.apps.youtube.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.youtube.music` | `adb shell pm enable --user 0 com.google.android.apps.youtube.music` |
-| `com.google.android.marvin.talkback` | 2 | `adb shell pm disable-user --user 0 com.google.android.marvin.talkback` | `adb shell pm enable --user 0 com.google.android.marvin.talkback` |
-| `com.google.android.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
 | `com.google.android.printservice.recommendation` | 2 | `adb shell pm disable-user --user 0 com.google.android.printservice.recommendation` | `adb shell pm enable --user 0 com.google.android.printservice.recommendation` |
 | `com.google.android.syncadapters.contacts` | 2 | `adb shell pm disable-user --user 0 com.google.android.syncadapters.contacts` | `adb shell pm enable --user 0 com.google.android.syncadapters.contacts` |
 | `com.iqoo.secure` | 2 | `adb shell pm disable-user --user 0 com.iqoo.secure` | `adb shell pm enable --user 0 com.iqoo.secure` |
@@ -120,9 +115,9 @@
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
+| `android-generic-vivo-funtouch-os-adb-disable` | `adb_disable` | Android 11, Android 13, Android 14 | `caution` | 82 | 27 | 2026-12-24 |
 | `android-generic-vivo-funtouch-os-launcher-replace` | `launcher_replace` | Android 11, OriginOS 3 | `safe` | 1 | 1 | 2026-12-24 |
-| `android-generic-vivo-funtouch-os-adb-disable` | `adb_disable` | Android 11, Android 13, Android 14 | `conflict_flagged` | 85 | 24 | 2026-12-24 |
-| `android-generic-vivo-funtouch-os-adb-uninstall-user0` | `adb_uninstall_user0` | Android 11 | `conflict_flagged` | 112 | 34 | 2026-12-24 |
+| `android-generic-vivo-funtouch-os-adb-uninstall-user0` | `adb_uninstall_user0` | Android 11 | `conflict_flagged` | 109 | 37 | 2026-12-24 |
 | `android-generic-vivo-funtouch-os-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `do_not_touch` | 0 | 1 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |
 | `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 14, ColorOS 16, HyperOS 3 | `safe` | 3 | 0 | 2026-12-24 |

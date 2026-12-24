@@ -17,7 +17,9 @@ CREATE TABLE IF NOT EXISTS devices (
   platform               TEXT    NOT NULL CHECK (platform IN (
                            'android_tv', 'google_tv', 'fire_tv',
                            'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
-                           'webos', 'tizen', 'ios'
+                           'webos', 'tizen', 'ios',
+                           'roku', 'vidaa', 'smartcast', 'tvos',
+                           'fire_tablet', 'wear_os', 'quest_os'
                          )),
   aliases_json           TEXT    NOT NULL DEFAULT '[]'
                          CHECK (json_valid(aliases_json) AND json_type(aliases_json) = 'array'),
@@ -53,7 +55,8 @@ CREATE TABLE IF NOT EXISTS procedures (
   device_scope                 TEXT    NOT NULL DEFAULT 'all',
   platform                     TEXT    NOT NULL CHECK (platform IN (
                                  'android_tv', 'google_tv', 'fire_tv',
-                                 'samsung_oneui', 'xiaomi_hyperos', 'android_generic'
+                                 'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
+                                 'fire_tablet', 'wear_os', 'quest_os'
                                )),
   firmware_range               TEXT    NOT NULL DEFAULT 'unspecified',
   method                       TEXT    NOT NULL CHECK (method IN (
@@ -87,7 +90,8 @@ CREATE TABLE IF NOT EXISTS package_evidence (
   device_scope  TEXT    NOT NULL DEFAULT 'all',
   platform      TEXT    NOT NULL CHECK (platform IN (
                   'android_tv', 'google_tv', 'fire_tv',
-                  'samsung_oneui', 'xiaomi_hyperos', 'android_generic'
+                  'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
+                  'fire_tablet', 'wear_os', 'quest_os'
                 )),
   firmware_hint TEXT    NOT NULL DEFAULT 'unspecified',
   verdict       TEXT    NOT NULL CHECK (verdict IN (
@@ -110,7 +114,8 @@ CREATE TABLE IF NOT EXISTS package_consensus (
   package_id            TEXT    NOT NULL,
   platform              TEXT    NOT NULL CHECK (platform IN (
                           'android_tv', 'google_tv', 'fire_tv',
-                          'samsung_oneui', 'xiaomi_hyperos', 'android_generic'
+                          'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
+                          'fire_tablet', 'wear_os', 'quest_os'
                         )),
   device_scope          TEXT    NOT NULL DEFAULT 'all',
   conflict_status       TEXT    NOT NULL CHECK (conflict_status IN (
@@ -266,7 +271,9 @@ CREATE TABLE IF NOT EXISTS tested_models (
   platform       TEXT    NOT NULL CHECK (platform IN (
                    'android_tv', 'google_tv', 'fire_tv',
                    'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
-                   'webos', 'tizen', 'ios'
+                   'webos', 'tizen', 'ios',
+                   'roku', 'vidaa', 'smartcast', 'tvos',
+                   'fire_tablet', 'wear_os', 'quest_os'
                  )),
   os_version     TEXT    NOT NULL DEFAULT '',
   build_hint     TEXT    NOT NULL DEFAULT '',
@@ -285,11 +292,13 @@ CREATE TABLE IF NOT EXISTS manuals (
   device_scope                 TEXT    NOT NULL DEFAULT 'all',
   device_name                  TEXT    NOT NULL,
   brand                        TEXT    NOT NULL,
-  category                     TEXT    NOT NULL CHECK (category IN ('tv', 'phone')),
+  category                     TEXT    NOT NULL CHECK (category IN ('tv', 'phone', 'tablet', 'wearable', 'vr_handheld')),
   platform                     TEXT    NOT NULL CHECK (platform IN (
                                  'android_tv', 'google_tv', 'fire_tv',
                                  'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
-                                 'webos', 'tizen', 'ios'
+                                 'webos', 'tizen', 'ios',
+                                 'roku', 'vidaa', 'smartcast', 'tvos',
+                                 'fire_tablet', 'wear_os', 'quest_os'
                                )),
   model_numbers_json           TEXT    NOT NULL DEFAULT '[]'
                                CHECK (json_valid(model_numbers_json) AND json_type(model_numbers_json) = 'array'),

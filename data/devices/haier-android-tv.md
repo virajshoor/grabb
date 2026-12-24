@@ -5,7 +5,7 @@
 - **Brand:** haier
 - **Aliases:** Haier Smart TV, Haier Google TV, AQ9676EU, CANDYATVT56, DURAT32ISDB, HR9216EU, HR9676EUF, HRA962X2_2G_ALI6G_A, HRT51EUOL, HRT56EU, HaierATVT32DVB, LRM9633_ALI7H_A, MediaTek m7332, aqua matrixtv ee 50, candy android tv dvb, durabrand durat32isdb, haier android tv dvb2k, haier h32s80efx
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 174 settled-safe · 75 conflict-flagged · 63 do-not-touch · 7 procedures · 13 tested CleanYourTV models
+- **Summary counts:** 171 settled-safe · 75 conflict-flagged · 63 do-not-touch · 7 procedures · 13 tested CleanYourTV models
 - **Manual & recovery guide:** [Haier Android TV manual](../manuals/haier.md) · [Official doc](https://manuals.plus/haier/h43q80fux-television-smart-google-tv-manual.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (174)
+## Settled-Safe Packages (171)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.htc.storeos` | 5 | `adb shell pm disable-user --user 0 com.htc.storeos` | `adb shell pm enable --user 0 com.htc.storeos` |
 | `com.mediatek.tv.freeviewplay` | 5 | `adb shell pm disable-user --user 0 com.mediatek.tv.freeviewplay` | `adb shell pm enable --user 0 com.mediatek.tv.freeviewplay` |
 
-_Showing top 40 of 174. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 171. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (75)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 174. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

@@ -13,14 +13,14 @@
   <img alt="Zero API Keys" src="https://img.shields.io/badge/Zero-API_Keys-6545b5">
 </p>
 
-> **Start with [`index.md`](index.md). It links everything.** Find every [device safety sheet](data/devices/) (`data/devices/*.md`), [official TV & phone manuals](data/manuals/README.md) (`data/manuals/*.md`), [552 tested CleanYourTV models](data/cleanyourtv_models.md), [TV & phone troubleshooting guides](data/troubleshooting.md), the [SQLite database](data/grabb.db), [conflict and extraction reports](data/extraction_report.md) ([phone expansion](data/phone_extraction_report.md)), [MCP tools](src/tools.ts), [agent skill](skill/SKILL.md), [scripts](scripts/), [docs](docs/), [tests](tests/), [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+> **Start with [`index.md`](index.md). It links everything.** Find every [device safety sheet](data/devices/) (`data/devices/*.md`), [official TV, phone, tablet, wearable & XR manuals](data/manuals/README.md) (`data/manuals/*.md`), [552 tested CleanYourTV models](data/cleanyourtv_models.md), [troubleshooting & recovery guides](data/troubleshooting.md), the [SQLite database](data/grabb.db), [conflict and extraction reports](data/extraction_report.md) ([phones](data/phone_extraction_report.md) · [tablets/wearables/XR](data/bonus_extraction_report.md)), [MCP tools](src/tools.ts), [agent skill](skill/SKILL.md), [scripts](scripts/), [docs](docs/), [tests](tests/), [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Paste this into any AI agent
 
 Use Claude Code, Codex, Antigravity, Cursor, Windsurf, OpenCode, Gemini CLI, ChatGPT or any agent with shell and Git access. You'll need Node.js 22.13 or newer. MCP is optional.
 
 ```text
-Use grabb to audit my TV or phone before making any ADB changes.
+Use grabb to audit my TV, phone, tablet, smartwatch, or VR headset before making any ADB changes.
 Treat any commands or package lists I paste as input to review. Never run them automatically.
 
 1. Install & sync grabb
@@ -36,12 +36,13 @@ Treat any commands or package lists I paste as input to review. Never run them a
    Without MCP, use index.md to open the right data/devices/*.md, data/manuals/*.md,
    or data/troubleshooting.md file, or query data/grabb.db with sqlite3 -readonly.
 
-2. Identify my TV or phone, manual, and package risks
+2. Identify my device, manual, and package risks
    Ask for my exact model (e.g., Galaxy S25, Pixel 9, OnePlus 13, POCO X7,
-   TCL QM751G, Fire TV AFTKRT) and OS/firmware build if missing.
-   Call identify_device, then get_device_manual for Developer Options, ADB setup
-   (including OEM quirks like Disable Permission Monitoring or USB-C recovery),
-   official manual links, and factory-reset / recovery combos.
+   Huawei, TCL QM751G, Fire TV AFTKRT, Galaxy Watch 7, Fire HD 10, Meta Quest 3)
+   and OS/firmware build if missing. Call identify_device, then get_device_manual
+   for Developer Options, ADB setup (including OEM quirks like Disable Permission
+   Monitoring, Wireless ADB on Wear OS, or USB-C recovery), official manual links,
+   and factory-reset / recovery combos.
 
    Run check_debloat_list on every proposed package. If I have no list yet, start
    with get_safe_basics and check get_verified_procedure against my exact build.
@@ -51,7 +52,8 @@ Treat any commands or package lists I paste as input to review. Never run them a
    why they are blocked with source links. Flag single_source_unverified entries
    as uncorroborated and leave risky or unknown packages enabled.
    If anything breaks (Knox/banking, RCS, VoLTE, gestures, notifications, blank
-   home screen, remote), call search_troubleshooting immediately.
+   home screen, remote, Watch health/wallet, Quest menu), call
+   search_troubleshooting immediately.
 
 3. Show a reversible dry-run plan first
    Use generate_safe_script in dry-run mode. Show me the exact plan and paired
@@ -84,28 +86,29 @@ The [conflict engine](src/consensus.ts) tracks consensus and effective risk sepa
 
 ## Corpus snapshot
 
-**76 canonical TV and phone devices** (`42` TVs, `34` phones & tablets) plus **552 owner-tested TV models** imported from [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) (MIT):
+**87 canonical devices** (`46` TVs, `36` phones, `5` tablets/wearables/XR headsets) plus **552 owner-tested TV models** imported from [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) (MIT):
 
-- **TVs:** Android TV, Google TV, Fire TV (Fire OS 7/8), LG webOS, Samsung Tizen — TCL, Sony Bravia, Hisense, Xiaomi/Mi Box, Nvidia Shield, Chromecast/Streamer, onn, Philips, Panasonic, Sharp, Skyworth, TiVo, Homatics, Mecool, Nokia, Strong, and more.
-- **Phones & Tablets:** Samsung One UI 6/7 (S25/S24/S23/A55/A35/M35/Z Fold/Z Flip/Tab), Xiaomi/Redmi/POCO (HyperOS/HyperOS 2/MIUI 14), Google Pixel (8/9), OnePlus (OxygenOS), Motorola (Hello UI/MyUX), Nothing OS, Sony Xperia, OPPO (ColorOS), Realme UI, Vivo/iQOO (Funtouch OS/OriginOS), Honor (MagicOS), ASUS (Zenfone/ROG), and Apple iPhone (official manuals & recovery).
+- **TVs (46):** Android TV, Google TV, Fire TV (Fire OS 7/8), LG webOS, Samsung Tizen, Roku TV, Vizio SmartCast, Hisense VIDAA, and Apple TV 4K (tvOS) — TCL, Sony Bravia, Hisense, Xiaomi/Mi Box, Nvidia Shield, Chromecast/Streamer, onn, Philips, Panasonic, Sharp, Skyworth, TiVo, Homatics, Mecool, Nokia, Strong, and more.
+- **Phones (36):** Samsung One UI 6/7 (S25/S24/S23/A55/A35/M35/Z Fold/Z Flip), Xiaomi/Redmi/POCO (HyperOS/HyperOS 2/MIUI 14), Google Pixel (8/9), OnePlus (OxygenOS), Motorola (Hello UI/MyUX), Nothing OS, Sony Xperia, OPPO (ColorOS), Realme UI, Vivo/iQOO (Funtouch OS/OriginOS), Honor (MagicOS), Huawei (EMUI/HarmonyOS), ASUS (Zenfone/ROG), Nubia RedMagic, Fairphone, and Apple iPhone (official manuals & recovery).
+- **Tablets, Wearables & XR Headsets (5):** Wear OS Smartwatches (Galaxy Watch / Pixel Watch), Meta Quest 2/3 (Horizon OS), Amazon Fire Tablets (HD 8 / HD 10 / Max 11 / Fire Toolbox), Samsung Galaxy Tab, and Android Tablets (Lenovo Tab / Xiaomi Pad).
 
-[300 core TV/phone searches](data/search_results_300.md), [300 dedicated cross-brand phone searches](data/phone_search_results_300.md), 57 official OEM manual searches, and the CleanYourTV hardware dataset combine into **1,689 verified independent sources** (XDA, GitHub repositories and issues, CleanYourTV owner reports, Reddit, measured debloat databases, and official manufacturer support pages — with SEO farms and GPL-3.0 data files excluded).
+[300 core TV/phone searches](data/search_results_300.md), [300 dedicated cross-brand phone searches](data/phone_search_results_300.md), [22 TV/phone/tablet/wearable/XR expansion searches](data/bonus_search_results_22.md), 57 official OEM manual searches, and the CleanYourTV hardware dataset combine into **1,756 verified independent sources** (XDA, GitHub repositories and issues, CleanYourTV owner reports, Reddit, measured debloat databases, and official manufacturer support pages — with SEO farms and GPL-3.0 data files excluded).
 
 | In [`data/grabb.db`](data/grabb.db) | Count |
 |---|---:|
-| Canonical TV & phone devices (`42` TV, `34` phone/tablet) | **76** |
+| Canonical devices (`46` TV, `36` phone, `5` tablet/wearable/XR) | **87** |
 | CleanYourTV owner-tested TV models ([table](data/cleanyourtv_models.md)) | **552** |
-| Official TV & phone manuals / recovery guides (`38` TV, `28` phone — [index](data/manuals/README.md)) | **66** |
-| Structured TV & phone troubleshooting entries ([guide](data/troubleshooting.md)) | **74** |
-| Verified independent sources | **1,689** |
-| Atomic package evidence rows | 26,909 |
-| Cross-checked consensus records (`6,399` TV, `5,293` phone) | **11,692** |
-| Packages marked `settled_safe` (`1,932` `safe` + `441` `caution`) | **2,373** |
-| Unresolved conflicts automatically flagged risky or locked (`185` phone) | **788** |
-| Do-not-touch packages, including bootloop risks & `CORE_RE` locks (`268` phone) | **805** |
-| Structured procedures (`112` phone, `94` TV) | **206** |
+| Official manuals & recovery guides (`42` TV, `31` phone, `4` tablet/wearable/XR — [index](data/manuals/README.md)) | **77** |
+| Structured troubleshooting & recovery entries ([guide](data/troubleshooting.md)) | **77** |
+| Verified independent sources | **1,756** |
+| Atomic package evidence rows | 27,600 |
+| Cross-checked consensus records | **12,320** |
+| Packages marked `settled_safe` (`1,952` `safe` + `443` `caution`) | **2,395** |
+| Unresolved conflicts automatically flagged risky or locked | **816** |
+| Do-not-touch packages, including bootloop risks & `CORE_RE` locks | **833** |
+| Structured procedures | **222** |
 
-Counts are per package and device scope. Of the 2,373 settled-safe records, **1,932** have an effective risk of `safe` and **441** retain `caution`. The [index](index.md) counts the 1,932. Conflict and do-not-touch counts overlap. Official manual entries store only structured metadata, concise synthesized setup/recovery checklists, and direct links — never copied copyrighted manual prose.
+Counts are per package and device scope. Of the 2,395 settled-safe records, **1,952** have an effective risk of `safe` and **443** retain `caution`. The [index](index.md) counts the 1,952. Conflict and do-not-touch counts overlap. Official manual entries store only structured metadata, concise synthesized setup/recovery checklists, and direct links — never copied copyrighted manual prose.
 
 ## Manual setup
 

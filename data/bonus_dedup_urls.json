@@ -1,0 +1,5286 @@
+{
+  "compiled_at": "2026-12-24T11:24:09Z",
+  "total_queries": 22,
+  "total_raw_results": 220,
+  "unique_url_count": 194,
+  "urls": [
+    {
+      "canonical_url": "https://gist.github.com/itachi-re/6a8751814be39b4cf455dd64efe8d21b",
+      "url": "https://gist.github.com/itachi-re/6a8751814be39b4cf455dd64efe8d21b",
+      "domain": "gist.github.com",
+      "title": "A comprehensive, safety-rated reference for debloating and ...",
+      "description": "The Complete Android Debloating & Cleanup Guide (Android 8–16) A practical, safety-first reference for reclaiming storage, battery, privacy, and performance on non-rooted...",
+      "published_at": "2026-07-13T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone",
+        "Samsung Galaxy S25",
+        "Huawei Phone",
+        "Nubia RedMagic",
+        "Fairphone",
+        "Google Pixel",
+        "Wear OS Smartwatch",
+        "Android Tablet",
+        "Meta Quest"
+      ],
+      "sections": [
+        "More Phones",
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        17,
+        20,
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "2026-07-13T00:00:00.000Z"
+        },
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "2026-07-13T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/PixelCode01/UIBloatwareRegistry",
+      "url": "https://github.com/PixelCode01/UIBloatwareRegistry",
+      "domain": "github.com",
+      "title": "GitHub - PixelCode01/UIBloatwareRegistry: Remove preinstalled ...",
+      "description": "Remove pre-installed apps from an Android phone over ADB, without root. It has curated package lists for 15 brands, marks each package as safe, caution or dangerous, and...",
+      "published_at": "unknown",
+      "devices": [
+        "ASUS Phone",
+        "Huawei Phone",
+        "Nubia RedMagic",
+        "Fairphone",
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7,
+        10,
+        11,
+        12,
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "unknown"
+        },
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "unknown"
+        },
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "unknown"
+        },
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "unknown"
+        },
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://droidrooter.com/blog/android-debloating-guide-2026",
+      "url": "https://www.droidrooter.com/blog/android-debloating-guide-2026",
+      "domain": "droidrooter.com",
+      "title": "Android Debloating Guide 2026 - Droid Rooter",
+      "description": "This guide covers the realistic 2026 picture: ADB vs root debloat, OEM-specific bloat lists by brand (Samsung/Xiaomi/Realme/Oppo), the Universal Android Debloater...",
+      "published_at": "2026-08-16T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone",
+        "Nubia RedMagic",
+        "Fairphone",
+        "Android Tablet"
+      ],
+      "sections": [
+        "More Phones",
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        7,
+        11,
+        12,
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "2026-08-16T00:00:00.000Z"
+        },
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2026-08-16T00:00:00.000Z"
+        },
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "2026-08-16T00:00:00.000Z"
+        },
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "2026-08-16T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xda-developers.com/uninstall-carrier-oem-bloatware-without-root-access",
+      "url": "https://www.xda-developers.com/uninstall-carrier-oem-bloatware-without-root-access/",
+      "domain": "xda-developers.com",
+      "title": "How to uninstall carrier/OEM bloatware without root access",
+      "description": "Install the app, select the app you want to uninstall, and the package name will be listed there. Note the package names of all the apps you want to uninstall.",
+      "published_at": "2024-12-07T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone",
+        "Nubia RedMagic",
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7,
+        11,
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "2024-12-07T00:00:00.000Z"
+        },
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "2024-12-07T00:00:00.000Z"
+        },
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "2024-12-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xda-developers.com/universal-android-debloater-gui-update-new-bloatware-list",
+      "url": "https://www.xda-developers.com/universal-android-debloater-gui-update-new-bloatware-list/",
+      "domain": "xda-developers.com",
+      "title": "Universal Android Debloater gets updated with new bloatware list",
+      "description": "Since it is an open-source project, you can follow its development and contribute to the bloatware database on GitHub. Give it a go and let us know how well it works on...",
+      "published_at": "2022-02-01T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone",
+        "Nubia RedMagic",
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7,
+        11,
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "2022-02-01T00:00:00.000Z"
+        },
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "2022-02-01T00:00:00.000Z"
+        },
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "2022-02-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://adbtoolkit.com/blog/best-android-debloat-package-list-2026",
+      "url": "https://adbtoolkit.com/blog/best-android-debloat-package-list-2026/",
+      "domain": "adbtoolkit.com",
+      "title": "The Ultimate Android Bloatware Safe-to-Remove Package ...",
+      "description": "Comprehensive, verified safe-to-remove bloatware package directory for Samsung Galaxy, Xiaomi HyperOS, OnePlus, Motorola, and Google Pixel devices without root.",
+      "published_at": "2026-08-30T00:00:00.000Z",
+      "devices": [
+        "Google Pixel",
+        "Android Tablet"
+      ],
+      "sections": [
+        "More Phones",
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        13,
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2026-08-30T00:00:00.000Z"
+        },
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "2026-08-30T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://adbtoolkit.com/tools/bloatware-database",
+      "url": "https://adbtoolkit.com/tools/bloatware-database/",
+      "domain": "adbtoolkit.com",
+      "title": "Android Bloatware Database (2026) — Safe Debloat Package List ...",
+      "description": "Search 100+ Android bloatware packages for Samsung One UI, Xiaomi HyperOS, OnePlus, and Motorola. Safe-to-remove ratings, RAM impact, and 1-click ADB commands.",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Galaxy S25",
+        "Android Tablet"
+      ],
+      "sections": [
+        "More Phones",
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        8,
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "unknown"
+        },
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://firetoolbox.net/how-to-debloat-fire-tablet-safely",
+      "url": "https://firetoolbox.net/how-to-debloat-fire-tablet-safely/",
+      "domain": "firetoolbox.net",
+      "title": "How to Debloat a Fire Tablet Safely",
+      "description": "On a Fire tablet, that usually means Amazon apps you never open, plus a few preloaded apps you do not need. Fire Toolbox can hide or disable those apps without deleting...",
+      "published_at": "2026-10-25T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14,
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "2026-10-25T00:00:00.000Z"
+        },
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "2026-10-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Android-Debloat-ADB-List/.github",
+      "url": "https://github.com/Android-Debloat-ADB-List/.github",
+      "domain": "github.com",
+      "title": "GitHub - Android-Debloat-ADB-List/.github: Android Debloat ...",
+      "description": "Android Debloat ADB List is a debloat package list for Android. A maintained list of safe-to-remove packages for stock Android, applied over ADB in one command, with an...",
+      "published_at": "unknown",
+      "devices": [
+        "ASUS Phone",
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7,
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "unknown"
+        },
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/mrhaydendp/Fire-Tools",
+      "url": "https://github.com/mrhaydendp/Fire-Tools",
+      "domain": "github.com",
+      "title": "GitHub - mrhaydendp/Fire-Tools: Tools for debloating and ...",
+      "description": "Fire Tools is a powerful collection of tools that helps debloat and install Google services on your Fire Tablet to make it feel snappier and improve usability....",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14,
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "unknown"
+        },
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/vencut18/wearos-safe-debloat",
+      "url": "https://github.com/vencut18/wearos-safe-debloat",
+      "domain": "github.com",
+      "title": "GitHub - vencut18/wearos-safe-debloat: Safe, reversible ADB ...",
+      "description": "A safe, reversible, zero-uninstall ADB toolkit to audit and declutter Samsung Galaxy Watch / Wear OS smartwatches for better battery life and smoother performance.",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17,
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "unknown"
+        },
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://liliputing.com/hack-your-amazon-fire-tablet-with-fire-toolbox-v10",
+      "url": "https://liliputing.com/hack-your-amazon-fire-tablet-with-fire-toolbox-v10/",
+      "domain": "liliputing.com",
+      "title": "Hack your Amazon Fire tablet with Fire Toolbox (Install ...",
+      "description": "Fire Toolbox provides a way to disable them for free. Note that the Fire Toolbox will also frequently recommend you block automatic updates from Amazon in order to ensure...",
+      "published_at": "2026-05-04T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14,
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "2026-05-04T00:00:00.000Z"
+        },
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "2026-05-04T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://aboutamazon.co.uk/news/devices/amazon-fire-tablet-reset",
+      "url": "https://www.aboutamazon.co.uk/news/devices/amazon-fire-tablet-reset",
+      "domain": "aboutamazon.co.uk",
+      "title": "How to reset your Amazon Fire tablet in 4 easy steps",
+      "description": "When the Recovery Mode options are displayed, use the Volume Up and Volume Down buttons to navigate the screen. Use the power button to select Wipe data/factory reset....",
+      "published_at": "2024-10-08T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "2024-10-08T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://aboutamazon.com/news/devices/reset-fire-tablet",
+      "url": "https://www.aboutamazon.com/news/devices/reset-fire-tablet",
+      "domain": "aboutamazon.com",
+      "title": "How to reset Fire tablet - About Amazon",
+      "description": "Here is a step-by-step guide on how to reset your Fire tablet: 1. First, you’ll want to understand what a factory reset will do to your device and check that there’s...",
+      "published_at": "2023-05-09T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "2023-05-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://adbtoolkit.com/tutorials/how-to-debloat-xiaomi-hyperos",
+      "url": "https://adbtoolkit.com/tutorials/how-to-debloat-xiaomi-hyperos/",
+      "domain": "adbtoolkit.com",
+      "title": "How to Debloat Xiaomi, Redmi & Poco (HyperOS & MIUI): Safe ...",
+      "description": "Xiaomi phones running HyperOS or MIUI are packed with aggressive system advertisements (MSA), background analytics daemons, and duplicate apps that drain battery and...",
+      "published_at": "2026-08-30T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "2026-08-30T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://amazon.com/gp/help/customer/display.html?nodeId=GBMYCY5F7P7XFMWH",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GBMYCY5F7P7XFMWH",
+      "domain": "amazon.com",
+      "title": "How to Fix a Freezing Tablet - Amazon Customer Service",
+      "description": "Learn how to restore your Amazon Fire Tablet to it's original state by performing a hard reset from Recovery Mode.",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://amazon.com/gp/help/customer/display.html?nodeId=GCY6UVMHJ9M2X2A6",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GCY6UVMHJ9M2X2A6",
+      "domain": "amazon.com",
+      "title": "Reset Fire Tablet, Fire TV, Kindle, and Echo - Amazon ...",
+      "description": "Learn the step-by-step process to factory reset your Fire tablets, Fire TV, Kindle e-readers, Alexa and Echo devices. Reset your Amazon product to its default settings to...",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://amazon.com/gp/help/customer/display.html?nodeId=GJDXXK9NZ6FMB8PJ",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GJDXXK9NZ6FMB8PJ",
+      "domain": "amazon.com",
+      "title": "Find Support For Your Amazon Fire Tablet - Amazon Customer ...",
+      "description": "Get comprehensive support with Fire Tablet setup, profiles, apps, accessibility, and troubleshooting. Get help with Amazon Kids, Alexa integration, and device management.",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://amazon.com/gp/help/customer/display.html?nodeId=TxI2Bqf2yTNKFWrMlR",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TxI2Bqf2yTNKFWrMlR",
+      "domain": "amazon.com",
+      "title": "Tablet Isn’t Turning On or Charging - Amazon Customer Service",
+      "description": "If your device turns on but you're still having trouble charging it, try a factory reset. If your device is still powered on, reset it from the Settings menu rather than...",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://androidauthority.com/samsung-galaxy-watch-wear-os-3-5-port-3738708",
+      "url": "https://androidauthority.com/samsung-galaxy-watch-wear-os-3-5-port-3738708",
+      "domain": "androidauthority.com",
+      "title": "Samsung's Tizen-based Galaxy Watch gets an unofficial Wear OS 3.5 port",
+      "description": "A developer has brought Wear OS 3.5 to Samsung's 2018 Galaxy Watch using Pixel Watch software, complete with working health tracking.",
+      "published_at": "2026-11-24T10:04:04.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "2026-11-24T10:04:04.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://androidinfotech.com/stop-your-samsung-tv-from-tracking-you-and-sending-data",
+      "url": "https://androidinfotech.com/stop-your-samsung-tv-from-tracking-you-and-sending-data/",
+      "domain": "androidinfotech.com",
+      "title": "How to Stop Your Samsung TV from Tracking You and Sending ...",
+      "description": "Learn how to stop Samsung TV from Tracking by disabling ACR settings, blocking telemetry domains on your router, and isolating your network.",
+      "published_at": "2026-10-24T00:00:00.000Z",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 6,
+          "date": "2026-10-24T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://androidscroll.com/debloat-xiaomi-hyperos",
+      "url": "https://androidscroll.com/debloat-xiaomi-hyperos/",
+      "domain": "androidscroll.com",
+      "title": "Debloat Xiaomi HyperOS Without Root: Safe ADB Method",
+      "description": "Debloat Xiaomi HyperOS without root with ADB. The exact commands, how to undo them, the packages that break the phone, and why lists go stale.",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2026-11-30T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://anexplorer.io/devmode/android/watch",
+      "url": "https://anexplorer.io/devmode/android/watch",
+      "domain": "anexplorer.io",
+      "title": "How to Enable Developer Options on Wear OS & Galaxy Watch",
+      "description": "Follow this wrist-friendly guide to unlock Developer Options and set up Wireless Debugging on any Wear OS smartwatch:",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "2026-12-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://apple.com/privacy/control",
+      "url": "https://www.apple.com/privacy/control/",
+      "domain": "apple.com",
+      "title": "Privacy - Control - Apple",
+      "description": "Privacy and Security settings help you manage how much information you share across apps. Each data type shows how many apps are accessing that data, making it easier for...",
+      "published_at": "unknown",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://apple.gadgethacks.com/how-to/7-apple-tv-privacy-settings-to-change-and-what-they-limit",
+      "url": "https://apple.gadgethacks.com/how-to/7-apple-tv-privacy-settings-to-change-and-what-they-limit/",
+      "domain": "apple.gadgethacks.com",
+      "title": "7 Apple TV Privacy Settings to Change and What They Limit",
+      "description": "The paths below match Apple's current tvOS 27 documentation for supported Apple TV 4K models. Apple released tvOS 27 on Sept. 14 for Apple TV 4K (2nd generation) and...",
+      "published_at": "2026-09-09T00:00:00.000Z",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 4,
+          "date": "2026-09-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://appleinsider.com/inside/apple-tv-4k/tips/seven-apple-tv-settings-can-limit-tracking-without-breaking-streaming",
+      "url": "https://appleinsider.com/inside/apple-tv-4k/tips/seven-apple-tv-settings-can-limit-tracking-without-breaking-streaming",
+      "domain": "appleinsider.com",
+      "title": "Seven Apple TV settings to limit tracking without breaking ...",
+      "description": "Apple TV 4K is better behaved and better for privacy than every smart TV, which admittedly is a bar buried under the living room floor. Here's what it tracks and which...",
+      "published_at": "2026-09-08T00:00:00.000Z",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 3,
+          "date": "2026-09-08T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://appuals.com/block-ads-roku-tv",
+      "url": "https://appuals.com/block-ads-roku-tv/",
+      "domain": "appuals.com",
+      "title": "How to Block ADs on Roku TV? (4 Methods to Block ADs) - Appuals",
+      "description": "You can disable this functionality by enabling the Limit Ad Tracking option in the settings menu. This will prevent Roku from sharing your viewing data with anyone and...",
+      "published_at": "2025-07-17T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 2,
+          "date": "2025-07-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://asurion.com/connect/tech-tips/how-to-factory-reset-meta-quest-3",
+      "url": "https://www.asurion.com/connect/tech-tips/how-to-factory-reset-meta-quest-3/",
+      "domain": "asurion.com",
+      "title": "How to perform a factory reset on Meta Quest 3 | Asurion",
+      "description": "Discover how to restore your Meta Quest 3 to its factory settings using our comprehensive guide for a smooth reset process.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://bgr.com/2107512/how-to-prevent-apple-tv-spying-activities",
+      "url": "https://bgr.com/2107512/how-to-prevent-apple-tv-spying-activities/",
+      "domain": "bgr.com",
+      "title": "How To Prevent Your Apple TV From Spying On Your Activities",
+      "description": "You can stop your Apple TV from spying on you by disabling app tracking and turning off location and Bluetooth permissions from the Privacy and Security menu.",
+      "published_at": "2026-02-24T00:00:00.000Z",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 5,
+          "date": "2026-02-24T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://cleanyourtv.tools/tutorials/hisense-vidaa",
+      "url": "https://cleanyourtv.tools/tutorials/hisense-vidaa/",
+      "domain": "cleanyourtv.tools",
+      "title": "Clean Your TV Hisense: Turn Off ACR on VIDAA and Limit Ads",
+      "description": "Clean Your TV Hisense owners: check your system first. Google TV sets can be debloated. On VIDAA you can turn off ACR on VIDAA and personalized ads.",
+      "published_at": "2026-10-31T00:00:00.000Z",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 8,
+          "date": "2026-10-31T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://cloudspress.com/debloat-remove-bloatware-from-huawei-via-adb-no-root",
+      "url": "https://www.cloudspress.com/debloat-remove-bloatware-from-huawei-via-adb-no-root/",
+      "domain": "cloudspress.com",
+      "title": "Debloat Huawei via ADB Without Root: Safe Commands and ...",
+      "description": "Remove or disable Huawei Android bloatware with ADB without root. Set up USB debugging, find package IDs, use pm commands, fix errors, and restore apps.",
+      "published_at": "2026-11-22T00:00:00.000Z",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2026-11-22T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://codeberg.org/maydo/debloat_xiaomi_android",
+      "url": "https://codeberg.org/maydo/debloat_xiaomi_android",
+      "domain": "codeberg.org",
+      "title": "maydo/debloat_xiaomi_android: ADB-based script to safely ...",
+      "description": "A simple, no-bullshit shell script to debloat MIUI-based Hyper OS-based Xiaomi devices via ADB. Removes spyware, adware, and system bloat safely — without root. Download...",
+      "published_at": "unknown",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://cybernews.com/security/chris-titus-releases-lg-webos-tv-debloat-tool",
+      "url": "https://cybernews.com/security/chris-titus-releases-lg-webos-tv-debloat-tool/",
+      "domain": "cybernews.com",
+      "title": "LG TV debloat tool removes ads, but needs risky rooting ...",
+      "description": "The script targets several built-in apps, such as LG Ads, LG Brand Shop, Store Demo, and Sync Demo, disables supported promotion settings, and prevents certain apps from...",
+      "published_at": "2026-11-18T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 7,
+          "date": "2026-11-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://debloattv.com/samsung-tv-debloat",
+      "url": "https://debloattv.com/samsung-tv-debloat/",
+      "domain": "debloattv.com",
+      "title": "Samsung TV Debloat (Tizen): Remove Ads & Bloatware",
+      "description": "Short answer: delete the apps Samsung lets you delete, turn off Viewing Information Services and the ad settings, block ad servers with DNS, and optionally add an ad-free...",
+      "published_at": "2026-11-02T00:00:00.000Z",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 4,
+          "date": "2026-11-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://dev.to/digital-abetka/debloating-miui-hyperos-without-root-a-practical-adb-guide-2o2b",
+      "url": "https://dev.to/digital-abetka/debloating-miui-hyperos-without-root-a-practical-adb-guide-2o2b",
+      "domain": "dev.to",
+      "title": "Debloating MIUI / HyperOS Without Root: A Practical ADB Guide.",
+      "description": "ADB-based debloating is the most rational and safe optimization method for Xiaomi devices in 2026. No warranty loss, no SafetyNet breakage, no week-long wait for a...",
+      "published_at": "2026-06-27T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "2026-06-27T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://dev.to/puritanic/rooting-and-debloating-my-lg-oled-tv-f0m",
+      "url": "https://dev.to/puritanic/rooting-and-debloating-my-lg-oled-tv-f0m",
+      "domain": "dev.to",
+      "title": "Rooting and debloating my LG OLED TV - DEV Community",
+      "description": "Rooting a webOS TV depends entirely on the firmware version, because LG closes each exploit in a later update. You look up your model and firmware on cani.rootmy.tv,...",
+      "published_at": "2026-12-05T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 5,
+          "date": "2026-12-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.amazon.com/docs/fire-tablets/connecting-adb-to-device.html",
+      "url": "https://developer.amazon.com/docs/fire-tablets/connecting-adb-to-device.html",
+      "domain": "developer.amazon.com",
+      "title": "Connect to Fire Tablet through ADB (Fire Tablets) | Fire Tablets",
+      "description": "You can use Android Debug Bridge (ADB) to connect your Fire tablet to your computer for testing and debugging. You connect your computer to your Fire tablet through a...",
+      "published_at": "2022-06-28T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "2022-06-28T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.android.com/studio/debug/dev-options",
+      "url": "https://developer.android.com/studio/debug/dev-options",
+      "domain": "developer.android.com",
+      "title": "Configure on-device developer options | Android Studio | Android Developers",
+      "description": "Configure on-device developer options | Android Studio | Android Developers > Enable Developer options > Enable debugging on your device  ### Enable debugging on your device  Before you can use the debugger and other tools, you need to enable debugging, which allows Android Studio and other SDK tools to communicate with your device. You can connect over **USB** or **Wi-Fi**.  Enable **USB debugging** in the device system settings under **Developer options**. You can find this option in one of the following locations, depending on your Android version.  - Wear OS 6 (API level 36) and higher: **Settings \\> Developer options \\> ADB debugging** - Android 9 (API level 28) and higher: **Settings \\> System \\> Advanced \\> Developer Options \\> USB debugging** - Android 8.0.0 (API level 26) and Android 8.1.0 (API level 27): **Settings \\> System \\> Developer Options \\> USB debugging** - Android 7.1 (API level 25) and lower: **Settings \\> Developer Options \\> USB debugging**  Enable **Wi-Fi** debugging in the device system settings under **Developer options**. You can find this option in one of the following locations, depending on your Android version.  - Android 16 (API level 36) and higher: **Settings \\> System \\> Developer options \\> Wireless debugging** - Wear OS 6 (API level 36) and higher: **Settings \\> Developer options \\> Wireless debugging**  After you've enabled Wi-Fi debugging on the device, *pair* your device to your development computer. See [Connect to a device over Wi-Fi](https://developer.android.com/tools/adb.md.txt#connect-to-a-device-over-wi-fi).",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.android.com/training/wearables/get-started/creating",
+      "url": "https://developer.android.com/training/wearables/get-started/creating",
+      "domain": "developer.android.com",
+      "title": "Create and run your first Wear OS app | Android Developers",
+      "description": "Create and run your first Wear OS app | Android Developers > Run an app on a physical watch (optional)  ## Run an app on a physical watch (optional)  Running and debugging your app on a physical watch lets you better evaluate the total user experience. This is particularly important if your app relies on specific hardware, such as sensors or a GPU.  To run an app on a physical watch, prepare the device for testing, and then connect it to your development machine.  ### Prepare watch for testing  To prepare your watch for testing, enable ADB debugging by completing the following steps:  1. On the watch, open the **Settings** menu. 2. Go to the bottom of the menu. If no **Developer options** item appears, complete the following sub-steps. Otherwise, continue to the next step.    1. Tap **System \\> About** or **System \\> About \\> Versions**.    2. Find the **Build number** item and tap it seven times. If your watch is protected by a PIN or pattern, enter it when prompted to do so. 3. From the **Settings** menu, tap **Developer options**. 4. Enable the **ADB debugging** option.  For more information, see [Configure on-device developer options](https://developer.android.com/studio/debug/dev-options).  ### Connect watch to development machine  Some watches let you connect over USB. Others require a wireless connection.  #### Set up a wired connection over USB  Connect the watch using the following steps:  1. Using a USB cable, connect the watch to your development machine. 2. On the watch, enable **Always allow from this computer** , and then tap **OK**.  #### Set up a wireless connection  If it's not possible to debug your watch over a USB port, see [Connect to your device using Wi-Fi](https://developer.android.com/studio/run/device).  ### Open the app on the watch  1. In the [**Run Widget**](https://developer.android.com/studio/intro/new-ui#run-configs) (part of the main toolbar), use the device drop-down to select your physical device. 2. Click the **Run** ![\"Run    button\"](https://developer.android.com/static/studio/images/buttons/toolbar-run.png) button in the [**Run Widget**](https://developer.android.com/studio/intro/new-ui#run-configs). 3. After a few moments, a \"Hello...\" message appears on your device.  > [!NOTE] > **Note:** To more accurately replicate real-world performance, run your app using the 'release' build variant. The default 'debug' build variant is unlikely to provide an accurate representation of your app's true performance, especially if your app uses [Compose](https://developer.android.com/training/wearables/compose). For more information, see [Choose a build variant > for measurements](https://developer.android.com/training/wearables/compose/performance#release-mode-for-measurements).",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.android.com/training/wearables/get-started/debug-wifi",
+      "url": "https://developer.android.com/training/wearables/get-started/debug-wifi",
+      "domain": "developer.android.com",
+      "title": "Debug Wear OS over Wi-Fi | Android Developers",
+      "description": "Debug Wear OS over Wi-Fi | Android Developers > Enable wireless debugging  ## Enable wireless debugging  1. [Enable developer options](https://developer.android.com/studio/debug/dev-options#enable) on your watch. 2. On the watch, open **Settings** and navigate to **Developer options**. 3. Enable **ADB debugging**. 4. Enable **Wireless debugging**.     In the dialog that appears, select **Allow** or **Always allow on this    network** to confirm.",
+      "published_at": "2026-09-08T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "2026-09-08T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.samsung.com/health/sensor/guide/connect-watch.html",
+      "url": "https://developer.samsung.com/health/sensor/guide/connect-watch.html",
+      "domain": "developer.samsung.com",
+      "title": "Connect Galaxy Watch with Android Studio - Samsung Developer",
+      "description": "Tap Developer options and enable ADB debugging. In Developer options, find Wireless debugging. When prompted to allow debugging over this Wi-Fi network – tap Always allow...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.samsung.com/health/sensor/guide/device-settings.html",
+      "url": "https://developer.samsung.com/health/sensor/guide/device-settings.html",
+      "domain": "developer.samsung.com",
+      "title": "Device Setting - Samsung Developer",
+      "description": "If there is no menu in the watch Settings > Developer options, turn on the watch’s developer mode. Go to the watch’s Settings > About watch > Software and tap 5...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developers.meta.com/horizon/documentation/android-apps/enable-developer-mode",
+      "url": "https://developers.meta.com/horizon/documentation/android-apps/enable-developer-mode/",
+      "domain": "developers.meta.com",
+      "title": "Test your app on your device | Meta Horizon OS Developers",
+      "description": "What you need ... Step 1: Enable developer mode Developer mode lets your device run apps that did not come from the Meta Horizon Store. You turn it on from the mobile...",
+      "published_at": "2026-10-28T00:00:00.000Z",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "2026-10-28T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://digitaltrends.com/computing/how-to-factory-reset-meta-quest-3",
+      "url": "https://www.digitaltrends.com/computing/how-to-factory-reset-meta-quest-3/",
+      "domain": "digitaltrends.com",
+      "title": "How to factory reset the Meta Quest 3 - Digital Trends",
+      "description": "In this guide, we'll explain two methods you can use to factory reset your Quest 3. Note: Performing a factory reset on your Quest 3 won't delete the games you've...",
+      "published_at": "2024-02-16T00:00:00.000Z",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "2024-02-16T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://digprjsurvey.amazon.com/csad/help/node/GBMYCY5F7P7XFMWH",
+      "url": "https://digprjsurvey.amazon.com/csad/help/node/GBMYCY5F7P7XFMWH",
+      "domain": "digprjsurvey.amazon.com",
+      "title": "Factory Reset Your Fire Tablet from Recovery Mode",
+      "description": "To access restart and factory reset options launch Recovery Mode on your Fire tablet. Performing a factory reset of your device removes all downloaded content, including...",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://digprjsurvey.amazon.com/csad/help/node/GVKBNMH3RD5LS22D",
+      "url": "https://digprjsurvey.amazon.com/csad/help/node/GVKBNMH3RD5LS22D",
+      "domain": "digprjsurvey.amazon.com",
+      "title": "Factory Reset Your Fire Tablet - digprjsurvey.amazon.com",
+      "description": "Swipe down twice from the top of the screen to show Quick Settings. Tap the Settings icon. Tap Device Options, and then tap Reset to Factory Defaults. Note: If you can't...",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://doc.qt.io/qt-6/es/qt3dxr-quest-quick-start.html",
+      "url": "https://doc.qt.io/qt-6/es/qt3dxr-quest-quick-start.html",
+      "domain": "doc.qt.io",
+      "title": "Getting Started With Meta Quest 3 | Qt Quick 3D | Qt 6.12.1",
+      "description": "Primeros pasos con Meta Quest 3 > Configuración del Quest  ## Configuración del Quest  Tendrás que habilitar el modo de desarrollador en el dispositivo para implementar aplicaciones en el Meta Quest. Descarga el Meta Quest Developer Hub para transmitir vídeo desde el dispositivo, habilitar la depuración inalámbrica y mucho más.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://doc.qt.io/qtforpython-6/overviews/qtquick3d-qt3dxr-quest-quick-start.html",
+      "url": "https://doc.qt.io/qtforpython-6/overviews/qtquick3d-qt3dxr-quest-quick-start.html",
+      "domain": "doc.qt.io",
+      "title": "Getting Started With Meta Quest 3 - Qt for Python",
+      "description": "Getting Started With Meta Quest 3 > Setting up the Quest  ## Setting up the Quest  You’ll need to enable developer mode on the device to deploy applications to the Meta Quest. Download the Meta Quest Developer Hub to stream video from the device, enable wireless debugging, and more.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://docs.snowplow.io/docs/sources/roku-tracker/device-context",
+      "url": "https://docs.snowplow.io/docs/sources/roku-tracker/device-context/",
+      "domain": "docs.snowplow.io",
+      "title": "Roku device info context | Snowplow Documentation",
+      "description": "Roku device info context > Roku's ID for Advertisers (RIDA)  ## Roku's ID for Advertisers (RIDA)  `RIDA` is a Universally Unique Identifier (UUID) that is unique and persistent for the Roku device. It is designed to generally follow the guidelines established for the IDFA (Identifier for Advertising) that are available on other platforms such as iOS and Android. The ID is intended for Roku publishers to enable frequency capping and targeted advertising on the Roku platform.  Users can disable RIDA tracking by selecting \"Limit ad tracking\" in the device settings. In this case, the `IsRIDADisabled` property will be true and `RIDA` will be a temporary ID that expires after 30 days.  RIDA is tracked by the tracker by default. However, there may be cases where you may not want to track the identifier. To disable tracking RIDA, deactivate the `subject.RIDATracking` option during tracker initialization:  ```brightscript m.global.snowplow.init = {    subject: {       RIDATracking: false ' disabling tracking RIDA    },    ... } ```",
+      "published_at": "unknown",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://dormant.tv/guides/tv-tracking-hisense",
+      "url": "https://dormant.tv/guides/tv-tracking-hisense",
+      "domain": "dormant.tv",
+      "title": "How to stop tracking on a Hisense TV - dormant.tv",
+      "description": "Turn off Hisense TV tracking in about 10 minutes: EV Service, the VIDAA ACR setting, and the Google, Roku, and Fire TV layers.",
+      "published_at": "unknown",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://dotcomreps.com/blog/stop-pop-up-ads-fire-tablet",
+      "url": "https://www.dotcomreps.com/blog/stop-pop-up-ads-fire-tablet",
+      "domain": "dotcomreps.com",
+      "title": "How to Stop Pop up Ads on Amazon Fire Tablet Now",
+      "description": "Learn how to stop pop up ads on Amazon Fire Tablet with step-by-step fixes for lock-screen Special Offers, browser pop-ups, and in-app ads—quick, safe methods you can use...",
+      "published_at": "2026-08-25T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "2026-08-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://en.androidayuda.com/android/Tutorials/Complete-guide-to-disabling-bloatware-and-pre-installed-apps-on-Harmony-OS.",
+      "url": "https://en.androidayuda.com/android/Tutorials/Complete-guide-to-disabling-bloatware-and-pre-installed-apps-on-Harmony-OS./",
+      "domain": "en.androidayuda.com",
+      "title": "Disable bloatware and pre-installed apps in HarmonyOS",
+      "description": "Learn how to disable and remove bloatware in HarmonyOS step by step, without root and with advanced methods, gaining performance and space safely.",
+      "published_at": "unknown",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://facebook.com/fb-answers/how-to-debloat-amazon-fire-tablet",
+      "url": "https://www.facebook.com/fb-answers/how-to-debloat-amazon-fire-tablet/",
+      "domain": "facebook.com",
+      "title": "How to Debloat Amazon Fire Tablet - Facebook",
+      "description": "Fire Toolbox is the most common way people debloat Fire tablets. It uses ADB commands to uninstall or disable Amazon apps, lockscreen ads, and background services without...",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://facebook.com/fb-answers/quest-3-debloat",
+      "url": "https://www.facebook.com/fb-answers/quest-3-debloat/",
+      "domain": "facebook.com",
+      "title": "Quest 3 Debloat: Remove Bloatware and Improve Performance",
+      "description": "The Quest 3 doesn't let you fully delete Meta's preinstalled \"bloatware\" like Horizon Worlds, but you can hide it and use tools like Quest Game Optimizer...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://facebook.com/shishir.gajurel.0/posts/no-more-youtube-ads-on-my-samsung-tv-and-its-free-i-was-tired-of-ads-on-youtube-/1689067365898704",
+      "url": "https://www.facebook.com/shishir.gajurel.0/posts/no-more-youtube-ads-on-my-samsung-tv-and-its-free-i-was-tired-of-ads-on-youtube-/1689067365898704/",
+      "domain": "facebook.com",
+      "title": "Shishir Gajurel - No more YouTube ads on my Samsung TV ...",
+      "description": "Developer mode ON and enter your PC’s IP address. (Find it on the PC: open Command Prompt → type ipconfig → look for “IPv4 Address”.) Then restart the TV by holding the...",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://fadeltd.github.io/xiaomi-debloater",
+      "url": "https://fadeltd.github.io/xiaomi-debloater/",
+      "domain": "fadeltd.github.io",
+      "title": "Xiaomi Debloater — Remove MIUI & HyperOS Bloatware Without Root",
+      "description": "Free, open-source Xiaomi debloater for Windows, macOS and Linux. Remove MIUI and HyperOS bloatware, ads and telemetry from Xiaomi, Redmi and POCO phones over ADB.",
+      "published_at": "unknown",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://firetoolbox.net/fire-max-11-fire-toolbox",
+      "url": "https://firetoolbox.net/fire-max-11-fire-toolbox/",
+      "domain": "firetoolbox.net",
+      "title": "Fire Max 11 With Fire Toolbox: Setup Guide",
+      "description": "You connect the tablet to the PC with a USB cable, turn on developer options and ADB debugging on the tablet, and then use the Toolbox on the PC to install Google Play,...",
+      "published_at": "2026-10-25T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "2026-10-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://firetoolbox.net/how-to-remove-lockscreen-ads-fire-tablet",
+      "url": "https://firetoolbox.net/how-to-remove-lockscreen-ads-fire-tablet/",
+      "domain": "firetoolbox.net",
+      "title": "How to Remove Lockscreen Ads on a Fire Tablet",
+      "description": "Fire Toolbox can remove lockscreen ads on some tablets, so the lockscreen shows your wallpaper instead of an ad. This guide explains when that removal works, how to try...",
+      "published_at": "2026-10-25T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "2026-10-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://fixmytablet.net/how-to-factory-reset-fire-tablet",
+      "url": "https://fixmytablet.net/how-to-factory-reset-fire-tablet/",
+      "domain": "fixmytablet.net",
+      "title": "Factory Reset Amazon Fire Tablet: Every Model, Step by Step ...",
+      "description": "If you need to factory reset your Amazon Fire tablet — whether to fix a stubborn issue, remove a forgotten PIN, prepare it for sale, or just start fresh — this guide...",
+      "published_at": "2026-04-21T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "2026-04-21T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://gadgetjunction.in/clean-lg-webos-remove-ads-clean-your-tv-launcher",
+      "url": "https://gadgetjunction.in/clean-lg-webos-remove-ads-clean-your-tv-launcher/",
+      "domain": "gadgetjunction.in",
+      "title": "How to Clean LG webOS & Remove Ads: Clean Your TV Launcher Guide",
+      "description": "Remove ads and bloatware on LG webOS: Learn how to install the open-source Clean Your TV launcher (No-Root and Root) for a fast, ad-free Apple TV-style home screen.",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 4,
+          "date": "2026-10-30T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://gist.github.com/lucataco/7c303b443934008a9031a55cfca552ec",
+      "url": "https://gist.github.com/lucataco/7c303b443934008a9031a55cfca552ec",
+      "domain": "gist.github.com",
+      "title": "webos-debloat: reversible debloat for rooted LG webOS TVs ...",
+      "description": "Homebrew Channel's telnet is an unauthenticated root shell open to your whole network. Once you're set up, enable SSH with a key in Homebrew Channel's settings and turn...",
+      "published_at": "2026-10-18T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 2,
+          "date": "2026-10-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://gist.github.com/okineadev/d7ad51168fd3b604566dc9dd65338d41",
+      "url": "https://gist.github.com/okineadev/d7ad51168fd3b604566dc9dd65338d41",
+      "domain": "gist.github.com",
+      "title": "⌚ Galaxy Watch7 Debloating script · GitHub",
+      "description": "⌚ Galaxy Watch7 Debloating script. GitHub Gist: instantly share code, notes, and snippets.",
+      "published_at": "2026-03-01T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "2026-03-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/0x192/universal-android-debloater",
+      "url": "https://github.com/0x192/universal-android-debloater",
+      "domain": "github.com",
+      "title": "GitHub - 0x192/universal-android-debloater: Cross-platform ...",
+      "description": "Packages are as well documented as possible in order to provide a better understanding of what you can delete or not. The worst issue that could happen is removing an...",
+      "published_at": "unknown",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Alioun/samsung-tv-debloat",
+      "url": "https://github.com/Alioun/samsung-tv-debloat",
+      "domain": "github.com",
+      "title": "GitHub - Alioun/samsung-tv-debloat: Debloat a Samsung Tizen ...",
+      "description": "Debloat a Samsung TV: no home-screen ads, telemetry off, Samsung bloat removed, a launcher that boots straight to your apps, more free RAM. Reversible. Works on most...",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Android-Debloat-ADB-List",
+      "url": "https://github.com/Android-Debloat-ADB-List/",
+      "domain": "github.com",
+      "title": "Android Debloat ADB List - GitHub",
+      "description": "A maintained list of safe-to-remove packages for stock Android, applied over ADB in one command, with an uninstall log that restores everything. Every part of the project...",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "2026-12-08T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ChrisTitusTech/lg-debloat",
+      "url": "https://github.com/ChrisTitusTech/lg-debloat",
+      "domain": "github.com",
+      "title": "GitHub - ChrisTitusTech/lg-debloat: Debloat LG WebOS 2+ TVs",
+      "description": "Follow the prompts to configure prisoner on port 9922, enable Key Server in the TV app, and enter the TV passphrase directly into the LG CLI. See LG's setup instructions.",
+      "published_at": "unknown",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/DoganM95/Red-Magic",
+      "url": "https://github.com/DoganM95/Red-Magic",
+      "domain": "github.com",
+      "title": "GitHub - DoganM95/Red-Magic: Red Magic Series rooting guide ...",
+      "description": "This is a root/flash/unbrick guide for Nubia devices i have laying around and comes with absolutely no warranty. The steps are partially tested, partially recreated from...",
+      "published_at": "unknown",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "hits": [
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Hemiize/quest-tools",
+      "url": "https://github.com/Hemiize/quest-tools",
+      "domain": "github.com",
+      "title": "Take back control of your Meta Quest 3 / 3S. - GitHub",
+      "description": "Take back control of your Meta Quest 3 / 3S. Debloat, kill telemetry, tune performance, back up save games and settings — from a fast, good-looking terminal UI. Every...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Hesamsamani/meta-quest-3-debloater",
+      "url": "https://github.com/Hesamsamani/meta-quest-3-debloater",
+      "domain": "github.com",
+      "title": "Meta Quest 3 Debloater & Privacy Manager - GitHub",
+      "description": "Safe, 100% Reversible ADB Debloating, Telemetry Control, and Horizon OS Tweaks for Meta Quest 3 / 3S / 2. Disable Horizon Worlds bloat, advertising IDs, background...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/MuntashirAkon/android-debloat-list",
+      "url": "https://github.com/MuntashirAkon/android-debloat-list",
+      "domain": "github.com",
+      "title": "GitHub - MuntashirAkon/android-debloat-list: A comprehensive ...",
+      "description": "A comprehensive list of apps that come preinstalled with many ROMs and how to remove and replace them, intended for backend rather than frontend. This list is kept in...",
+      "published_at": "unknown",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/MuntashirAkon/android-debloat-list/blob/master/google.json",
+      "url": "https://github.com/MuntashirAkon/android-debloat-list/blob/master/google.json",
+      "domain": "github.com",
+      "title": "android-debloat-list/google.json at master · MuntashirAkon ...",
+      "description": "A comprehensive list of apps for debloating Android with suggestions and vulnerabilities, based on but independent of UAD-NG project. - android-debloat-list/google.json...",
+      "published_at": "unknown",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/OutrageousStorm/android-debloat-lists",
+      "url": "https://github.com/OutrageousStorm/android-debloat-lists",
+      "domain": "github.com",
+      "title": "GitHub - OutrageousStorm/android-debloat-lists: ️ Universal ...",
+      "description": "🗑️ Android Debloat Lists Safe-to-remove package lists for every major Android OEM. All commands use adb shell pm uninstall -k --user 0 — no root required. How it works: ...",
+      "published_at": "unknown",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Samsung-Galaxy-Debloat/.github",
+      "url": "https://github.com/Samsung-Galaxy-Debloat/.github",
+      "domain": "github.com",
+      "title": "GitHub - Samsung-Galaxy-Debloat/.github: Samsung Galaxy ...",
+      "description": "Samsung Galaxy Debloat is a debloat package list for Android. A Galaxy-specific debloat list tuned for One UI: removes duplicate Samsung apps and Bixby extras without...",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/Debloat-Lists",
+      "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/Debloat-Lists",
+      "domain": "github.com",
+      "title": "Debloat Lists · Universal-Debloater-Alliance ... - GitHub",
+      "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. - Debloat Lists ·...",
+      "published_at": "unknown",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/Zarsnik/tb-debloater",
+      "url": "https://github.com/Zarsnik/tb-debloater",
+      "domain": "github.com",
+      "title": "GitHub - Zarsnik/tb-debloater: Disable all the Lenovo tablet ...",
+      "description": "Disable all the Lenovo tablet bloatware come pre-installed - Zarsnik/tb-debloater",
+      "published_at": "unknown",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/akshayskhurd/lg-webos-root-debloat",
+      "url": "https://github.com/akshayskhurd/lg-webos-root-debloat",
+      "domain": "github.com",
+      "title": "GitHub - akshayskhurd/lg-webos-root-debloat: LG webOS TV ...",
+      "description": "This guide helps you: Gain persistent root access via the Developer Mode faultmanager exploit. Install webOS Homebrew Channel for homebrew apps and tweaks. Apply a 100%...",
+      "published_at": "2026-10-25T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 1,
+          "date": "2026-10-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/akssmax/watch-debloat",
+      "url": "https://github.com/akssmax/watch-debloat",
+      "domain": "github.com",
+      "title": "GitHub - akssmax/watch-debloat: Reversible, no-root debloat ...",
+      "description": "Package names differ slightly across Wear OS versions — anything not present is skipped automatically. Removing Safety & emergency disables the 5×-power-button emergency...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/akssmax/watch-debloat/blob/main/README.md",
+      "url": "https://github.com/akssmax/watch-debloat/blob/main/README.md",
+      "domain": "github.com",
+      "title": "watch-debloat/README.md at main · akssmax/watch-debloat",
+      "description": "Quick start ... The script walks you through everything: it detects whether you need to pair, prompts for the two ports, connects, then offers three debloat levels.",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/fadeltd/xiaomi-debloater",
+      "url": "https://github.com/fadeltd/xiaomi-debloater",
+      "domain": "github.com",
+      "title": "GitHub - fadeltd/xiaomi-debloater: Remove MIUI & HyperOS ...",
+      "description": "Xiaomi Debloater is a free, open-source desktop app for removing bloatware, ads and telemetry from Xiaomi, Redmi and POCO phones running MIUI or HyperOS 1, 2 and 3.",
+      "published_at": "2026-09-27T00:00:00.000Z",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "2026-09-27T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/itxjobe/samsungdebloat",
+      "url": "https://github.com/itxjobe/samsungdebloat",
+      "domain": "github.com",
+      "title": "GitHub - itxjobe/samsungdebloat: Debloat toolkit for Galaxy ...",
+      "description": "Comprehensive ADB debloat toolkit for the Samsung Galaxy S25 series (OneUI 8), the Galaxy S26 Ultra (OneUI 8.5, Android 16), the Galaxy Z Fold 8 (OneUI 9, Android 17),...",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/jayvialv/universally_detox/blob/main/Huawei.sh",
+      "url": "https://github.com/jayvialv/universally_detox/blob/main/Huawei.sh",
+      "domain": "github.com",
+      "title": "universally_detox/Huawei.sh at main · jayvialv ... - GitHub",
+      "description": "# It's a proprietary app based on the AOSP package called com.android.keyguard. That's not clever at all.",
+      "published_at": "unknown",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/leechuanfeng/hyperos-debloat",
+      "url": "https://github.com/leechuanfeng/hyperos-debloat",
+      "domain": "github.com",
+      "title": "Xiaomi HyperOS Debloat List - GitHub",
+      "description": "This script is designed to help Xiaomi phone users remove unnecessary pre-installed applications and bloatware from their devices. By running this script, you can...",
+      "published_at": "unknown",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/matthieu-pierson/debloat-hyperos-adb",
+      "url": "https://github.com/matthieu-pierson/debloat-hyperos-adb",
+      "domain": "github.com",
+      "title": "GitHub - matthieu-pierson/debloat-hyperos-adb: ADB commands ...",
+      "description": "This repository contains a list of Android Debug Bridge (ADB) commands to remove bloatware from HyperOS Android. Debloating helps remove unwanted system apps to improve...",
+      "published_at": "unknown",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ptrpaws/Oculess",
+      "url": "https://github.com/ptrpaws/Oculess",
+      "domain": "github.com",
+      "title": "GitHub - ptrpaws/Oculess: Removes account requirements and ...",
+      "description": "Telemetry apps may be disabled using ADB, and similar background audio functionality can be found in this launcher. IMPORTANT Oculess will no longer allow you to use...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ramosand/samsung-debloat",
+      "url": "https://github.com/ramosand/samsung-debloat",
+      "domain": "github.com",
+      "title": "Samsung Smart TV (Tizen) Debloat & Optimization Kit - GitHub",
+      "description": "A practical, 3-layer toolkit to speed up Samsung Smart TVs running Tizen OS by disabling tracking/ACR, blocking UI ads via DNS, and uninstalling heavy native background...",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/revoconner/Quest-3-Debloater",
+      "url": "https://github.com/revoconner/Quest-3-Debloater",
+      "domain": "github.com",
+      "title": "Meta Quest 3 Debloater - GitHub",
+      "description": "Debloats Quest 3 VR of Meta's social apps, and disables updates and ad services. Since update v76 you cannot uninstall the social apps, if you do they reinstall within...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/vapork/fire-tablet-cleaner",
+      "url": "https://github.com/vapork/fire-tablet-cleaner",
+      "domain": "github.com",
+      "title": "GitHub - vapork/fire-tablet-cleaner: Permanent debloating, ad ...",
+      "description": "Permanent debloating, ad removal, OTA quarantine, and AOT speed compilation for Amazon Fire Tablets (Fire OS 7 / 8) that survives reboots and self-healing sweeps.",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://glassback.app/turn-off-acr/hisense",
+      "url": "https://glassback.app/turn-off-acr/hisense",
+      "domain": "glassback.app",
+      "title": "How to turn off ACR on a Hisense TV - glassback.app",
+      "description": "Yes, a Hisense TV on Google TV models uses ACR, called \"Automatic Content Recognition\". To turn it off: Open Settings, then System, then open Advanced System, then...",
+      "published_at": "unknown",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://glassback.app/turn-off-acr/vizio",
+      "url": "https://glassback.app/turn-off-acr/vizio",
+      "domain": "glassback.app",
+      "title": "How to turn off ACR on a Vizio TV (\"Viewing Data\")",
+      "description": "Yes, a Vizio TV uses ACR, called \"Viewing Data\". To turn it off: Press the Menu button on the remote, then open Privacy & Legal, then turn the \"Viewing Data\" toggle to...",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://hisense.com/us/en/support",
+      "url": "https://www.hisense.com/us/en/support",
+      "domain": "hisense.com",
+      "title": "Hisense Support Homepage | Browse FAQs, Manuals, Find Parts ...",
+      "description": "Visit the Hisense support homepage to search for help by model number or product name, browse FAQs and manuals, find parts, and register your Hisense product.",
+      "published_at": "unknown",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://hotrepo.ai/ChrisTitusTech/lg-debloat",
+      "url": "https://hotrepo.ai/ChrisTitusTech/lg-debloat",
+      "domain": "hotrepo.ai",
+      "title": "ChrisTitusTech/lg-debloat: Debloat rooted LG webOS TVs via ...",
+      "description": "This is a command-line tool for reducing LG promotions and unused background activity on a rooted LG webOS TV. It hides selected built-in apps, disables supported...",
+      "published_at": "2026-11-18T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 3,
+          "date": "2026-11-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://howtogeek.com/i-always-change-these-roku-settings-to-make-my-tv-more-private",
+      "url": "https://www.howtogeek.com/i-always-change-these-roku-settings-to-make-my-tv-more-private/",
+      "domain": "howtogeek.com",
+      "title": "I Always Change These Roku Settings to Make My TV More Private",
+      "description": "By default, Roku tracks your search history, search results, channels you access, and more, then shares that data with advertisers to serve you targeted ads. To opt out...",
+      "published_at": "2024-05-14T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 3,
+          "date": "2024-05-14T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://howtogeek.com/rooted-lg-tv-to-stop-it-spying-on-me",
+      "url": "https://www.howtogeek.com/rooted-lg-tv-to-stop-it-spying-on-me/",
+      "domain": "howtogeek.com",
+      "title": "I rooted my LG TV to stop it spying on me, and it blocked ...",
+      "description": "I used the DejaVuln USB rooting method, which involves installing some files on a USB stick, connecting it to the TV, and opening one of the files through the TV's media...",
+      "published_at": "2026-11-07T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 9,
+          "date": "2026-11-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://howtogeek.com/your-galaxy-watch-has-a-hidden-developer-mode-just-like-your-phone",
+      "url": "https://www.howtogeek.com/your-galaxy-watch-has-a-hidden-developer-mode-just-like-your-phone/",
+      "domain": "howtogeek.com",
+      "title": "Your Galaxy Watch has a hidden developer mode, just like your ...",
+      "description": "Speaking of development work, Wear OS has ADB debugging and wireless debugging just like Android phones. Obviously, wireless debugging is a bit more useful on a watch,...",
+      "published_at": "2026-06-14T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "2026-06-14T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-Fall2023-12-5-enUS.pdf",
+      "url": "https://image.roku.com/c3VwcG9ydC1B/RokuTVUserGuide-Fall2023-12-5-enUS.pdf",
+      "domain": "image.roku.com",
+      "title": "Roku TV User Guide v12.5 for U.S., English",
+      "description": "This edition of the User Guide describes Roku TV version 12.5. To determine the current version of your Roku TV, go to Settings > System > About. Note also that...",
+      "published_at": "2023-12-05T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 10,
+          "date": "2023-12-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://jonathanclarke.ie/2025/10/07/debloating-amazon-fire-8-hd.html",
+      "url": "https://www.jonathanclarke.ie/2025/10/07/debloating-amazon-fire-8-hd.html",
+      "domain": "jonathanclarke.ie",
+      "title": "Debloating the Amazon Fire HD 8 (10th Gen) | Jonathan Clarke",
+      "description": "Owning an Amazon Fire 8 tablet can feel like being trapped inside Amazon’s ecosystem. The device, running its heavily modified Fire OS, is filled with preinstalled apps, ...",
+      "published_at": "2025-10-07T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "2025-10-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://lasharor.github.io/cleanyourtv-WebOS/debloat",
+      "url": "https://lasharor.github.io/cleanyourtv-WebOS/debloat/",
+      "domain": "lasharor.github.io",
+      "title": "Debloat - CleanYourTV for LG webOS",
+      "description": "A fast home screen for rooted LG webOS TVs, with Live TV from your own playlist, an Inputs list, picture notifications, optional voice and an optional debloat.",
+      "published_at": "unknown",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://lifehacker.com/those-roku-ads-are-just-a-setting-actually-1850287959",
+      "url": "https://lifehacker.com/those-roku-ads-are-just-a-setting-actually-1850287959",
+      "domain": "lifehacker.com",
+      "title": "You Can Turn Off Roku Ads With This Setting | Lifehacker",
+      "description": "Roku wants to show you ads, so ads there shall be. Except, there is something you can do about it, thanks to a hidden settings menu.",
+      "published_at": "2023-03-31T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 1,
+          "date": "2023-03-31T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://majorgeeks.com/files/details/fire_toolbox.html",
+      "url": "https://www.majorgeeks.com/files/details/fire_toolbox.html",
+      "domain": "majorgeeks.com",
+      "title": "Download Fire Toolbox 46.0 - MajorGeeks",
+      "description": "Created by the tech wizards over at XDA-Developers, this lightweight but powerful Windows utility quickly enables you to unlock and customize your Amazon Fire tablet....",
+      "published_at": "2026-10-29T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "2026-10-29T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://makeuseof.com/my-fire-tablet-stopped-crawling-once-i-stripped-out-amazons-apps",
+      "url": "https://www.makeuseof.com/my-fire-tablet-stopped-crawling-once-i-stripped-out-amazons-apps/",
+      "domain": "makeuseof.com",
+      "title": "My Fire tablet stopped crawling once I stripped out Amazon’s apps",
+      "description": "While Fire Toolbox can disable OTA on Fire tablets, I don't recommend doing it because updates also come bundled with security patches. This means you may have to debloat...",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "2026-11-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://meta.com/help/quest",
+      "url": "https://www.meta.com/help/quest/",
+      "domain": "meta.com",
+      "title": "Meta Quest Help Center | Meta Help Center | Meta",
+      "description": "Get help for your Meta Quest with our support guides. Find solutions to common problems and tips to optimize your experience for better performance.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://meta.com/help/quest/1183817963927117",
+      "url": "https://www.meta.com/help/quest/1183817963927117/",
+      "domain": "meta.com",
+      "title": "Fix a problem | Quest Help | Meta",
+      "description": "Troubleshoot common Meta Quest, Quest Link, Air Link and accessory issues, or manually install updated software onto your Quest device using the software update tool....",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://meta.com/help/quest/149134797159340",
+      "url": "https://www.meta.com/help/quest/149134797159340/",
+      "domain": "meta.com",
+      "title": "How to factory reset your Meta Quest",
+      "description": "With your Meta Account, you can perform a remote factory reset of your Meta Quest even if you don't have physical access to your device. If your device is lost...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://meta.com/help/quest/186776216593082",
+      "url": "https://www.meta.com/help/quest/186776216593082/",
+      "domain": "meta.com",
+      "title": "Change the device owner on Meta Quest | Quest Help | Meta",
+      "description": "Learn how to change the device owner on a Meta Quest headset, what a factory reset erases, and who becomes the new owner afterwards.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://mkonic.github.io/redmagic-wiki",
+      "url": "https://mkonic.github.io/redmagic-wiki/",
+      "domain": "mkonic.github.io",
+      "title": "Red Magic Wiki - mkonic.github.io",
+      "description": "This wiki was bootstrapped in May 2026 by scraping two XDA forum threads with a Claude Code agent — extracting per-post markdown, then synthesizing the high-signal...",
+      "published_at": "unknown",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "hits": [
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://mkonic.github.io/redmagic-wiki/rm10pro/zte-family-toolbox",
+      "url": "https://mkonic.github.io/redmagic-wiki/rm10pro/zte-family-toolbox",
+      "domain": "mkonic.github.io",
+      "title": "ZTE Family Toolbox (中兴家族工具箱) | Red Magic Wiki",
+      "description": "Single-binary Windows tool that handles bootloader unlock, partition backup/restore, EDL operations, and no-BL root via KernelSU for the ZTE / Nubia family: Red Magic 10 ...",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "hits": [
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "2026-11-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://notebookcheck.net/How-to-debloat-and-significantly-increase-the-battery-life-on-your-Galaxy-Watch-4-5-or-6.810665.0.html",
+      "url": "https://www.notebookcheck.net/How-to-debloat-and-significantly-increase-the-battery-life-on-your-Galaxy-Watch-4-5-or-6.810665.0.html",
+      "domain": "notebookcheck.net",
+      "title": "CheckMag | How to debloat and significantly increase the ...",
+      "description": "Turning on the battery saver can work, but doing that disables features, so here’s how to get consistently great battery life out of your Samsung Galaxy Watch 4, 5 or 6.",
+      "published_at": "2024-03-06T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "2024-03-06T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://omnicastvr.com/en/blog/post/enable-developer-mode-vr-headset-adb",
+      "url": "https://omnicastvr.com/en/blog/post/enable-developer-mode-vr-headset-adb",
+      "domain": "omnicastvr.com",
+      "title": "Enable Developer Mode & USB Debugging on Meta Quest 3/3S/2",
+      "description": "Step-by-step guide to enable Developer Mode and USB debugging on Meta Quest 2, 3, 3S and Pro without an MDM, with Pico and HTC Vive steps and fixes.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        22
+      ],
+      "hits": [
+        {
+          "query_number": 22,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://optoutof.com/tv/hisense/settings",
+      "url": "https://optoutof.com/tv/hisense/settings/",
+      "domain": "optoutof.com",
+      "title": "Hisense TV privacy settings: how to turn off ACR and ads ...",
+      "description": "Where to find the ACR (automatic content recognition) and ad settings on Hisense TVs, grouped by software version. Each path comes from an official manual, help page or...",
+      "published_at": "unknown",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://optoutof.com/tv/vizio/settings",
+      "url": "https://optoutof.com/tv/vizio/settings/",
+      "domain": "optoutof.com",
+      "title": "VIZIO OS settings: Vizio and onn. TVs — Opt Out Of",
+      "description": "Turn it off to stop Viewing Data (Vizio's ACR). Vizio says turning it off also deletes historical logs of Viewing Data, and that it isn't collected unless you turn it on.",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 5,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://osimulator.com/os/tvos",
+      "url": "https://www.osimulator.com/os/tvos/",
+      "domain": "osimulator.com",
+      "title": "tvOS Settings Explained: Every Menu on the Apple TV",
+      "description": "Home › Systems › tvOS Apple TV 4K · TV settings tvOS Settings: eleven menus on the Apple TV, and what each one hides The Apple TV keeps Settings short. Eleven top-level...",
+      "published_at": "unknown",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pcmag.com/explainers/is-your-tv-spying-on-you-hidden-setting-watching-everything-how-to-stop",
+      "url": "https://www.pcmag.com/explainers/is-your-tv-spying-on-you-hidden-setting-watching-everything-how-to-stop",
+      "domain": "pcmag.com",
+      "title": "Is Your TV Spying on You? The Hidden Setting Watching ... - PCMag",
+      "description": "Your TV is tracking everything on your screen. Dive into your settings right now to disable this hidden default feature before it steals any more of your data.",
+      "published_at": "2026-09-08T00:00:00.000Z",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 7,
+          "date": "2026-09-08T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pocket-lint.com/apple-tv-4k-privacy-settings",
+      "url": "https://www.pocket-lint.com/apple-tv-4k-privacy-settings/",
+      "domain": "pocket-lint.com",
+      "title": "Keep Apple TV from harvesting your data by changing these 3 ...",
+      "description": "Turn on your Apple TV 4K. Select your settings. Go to General. Pick Privacy, and then go from there. There are several different toggles to pick, and you can get them all...",
+      "published_at": "2025-01-04T00:00:00.000Z",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 2,
+          "date": "2025-01-04T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pocket-lint.com/easy-ways-to-get-rid-of-ads-on-your-roku-tv",
+      "url": "https://www.pocket-lint.com/easy-ways-to-get-rid-of-ads-on-your-roku-tv/",
+      "domain": "pocket-lint.com",
+      "title": "4 easy ways to get rid of ads on your Roku TV - Pocket-lint",
+      "description": "While you can't hide all the ads on your Roku, there are ways to reduce the number of ads you see and protect your privacy.",
+      "published_at": "2026-07-24T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 6,
+          "date": "2026-07-24T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pocket-lint.com/how-to-disable-acr-on-a-hisense-tv?pubDate=20260926",
+      "url": "https://www.pocket-lint.com/how-to-disable-acr-on-a-hisense-tv/?pubDate=20260926",
+      "domain": "pocket-lint.com",
+      "title": "How to disable ACR on a Hisense TV - Pocket-lint",
+      "description": "Today's guide will be on how to disable ACR on a Hisense TV running the Vidaa OS. You can also check out our guides to disable ACR on other Hisense platforms, like Google...",
+      "published_at": "2026-09-22T00:00:00.000Z",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 2,
+          "date": "2026-09-22T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pocket-lint.com/how-to-turn-off-acr-on-vizio-tv",
+      "url": "https://www.pocket-lint.com/how-to-turn-off-acr-on-vizio-tv/",
+      "domain": "pocket-lint.com",
+      "title": "How to turn off ACR on a Vizio TV - Pocket-lint",
+      "description": "One thing's for sure, however: you need to disable ACR if it's active. In this guide I'll explain what ACR does, why it's so terrible, and how you can shut it off...",
+      "published_at": "2026-08-07T00:00:00.000Z",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 8,
+          "date": "2026-08-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/GalaxyWatch/comments/12lgwl7/geminiman_wearos_manager",
+      "url": "https://www.reddit.com/r/GalaxyWatch/comments/12lgwl7/geminiman_wearos_manager/",
+      "domain": "reddit.com",
+      "title": "GeminiMan WearOS Manager : r/GalaxyWatch - Reddit",
+      "description": "Have you ever used this tool...? It is a powerful ADB tool that I am constantly maintaining and pushing more features into it... Briefly, this tool allows you to perform ...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/Huawei/comments/10vkv2w/debloating_harmonyos",
+      "url": "https://www.reddit.com/r/Huawei/comments/10vkv2w/debloating_harmonyos/",
+      "domain": "reddit.com",
+      "title": "Debloating HarmonyOS : r/Huawei - Reddit",
+      "description": "As you probably know huawei devices can't be rooted anymore so debloating can be done trough adb or using something that disables the unwanted apps. I did it using an...",
+      "published_at": "unknown",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/Huawei/comments/l3j3oe/emui_11_complete_debloating_guide_bloatware_list",
+      "url": "https://www.reddit.com/r/Huawei/comments/l3j3oe/emui_11_complete_debloating_guide_bloatware_list/",
+      "domain": "reddit.com",
+      "title": "EMUI 11 Complete Debloating Guide & Bloatware List : r/Huawei",
+      "description": "This de-bloating guide will help you start using EMUI 11 as clean as possible. Please list packages in the comments section that you know is a bloatware and I didn't...",
+      "published_at": "unknown",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/OculusQuest/comments/lgvgcj/can_no_longer_disable_telemetry_with_adb_commands",
+      "url": "https://www.reddit.com/r/OculusQuest/comments/lgvgcj/can_no_longer_disable_telemetry_with_adb_commands/",
+      "domain": "reddit.com",
+      "title": "Can no longer disable telemetry with adb commands ... - Reddit",
+      "description": "Stay up to date with the latest news, packages, and meta information relating to the Python programming language. If you have something to teach others post here.",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/PixelWatch/comments/17g7ldo/pixel_watch_2_stuck_in_boot_loop",
+      "url": "https://www.reddit.com/r/PixelWatch/comments/17g7ldo/pixel_watch_2_stuck_in_boot_loop/",
+      "domain": "reddit.com",
+      "title": "Pixel watch 2 stuck in boot loop : r/PixelWatch - Reddit",
+      "description": "You should open a thread in the Pixel Watch community to report the error. If everyone affected were to comment on that post, Google would likely take action to...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/QuestPiracy/comments/peg3vv/blocking_telemetry_yes_or_not",
+      "url": "https://www.reddit.com/r/QuestPiracy/comments/peg3vv/blocking_telemetry_yes_or_not/",
+      "domain": "reddit.com",
+      "title": "Blocking telemetry, yes or not? : r/QuestPiracy - Reddit",
+      "description": "As much as you attempt to block, certain log sending functions are HARD CODED into the Quests firmware if you connect to wifi but block telemetry, so Facebook may know...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/WearOS/comments/12lgw1r/geminiman_wearos_manager",
+      "url": "https://www.reddit.com/r/WearOS/comments/12lgw1r/geminiman_wearos_manager/",
+      "domain": "reddit.com",
+      "title": "GeminiMan WearOS Manager : r/WearOS - Reddit",
+      "description": "It pulls up a list of all the apps/files on the watch, but the modded health monitor app is not appearing on my watch. In the video it asks him to confirm his IP and that...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/samsung/comments/15p9gkw/tizentv_bloatware_uninstall_guide",
+      "url": "https://www.reddit.com/r/samsung/comments/15p9gkw/tizentv_bloatware_uninstall_guide/",
+      "domain": "reddit.com",
+      "title": "TizenTV bloatware uninstall guide : r/samsung - Reddit",
+      "description": "Just did a bunch of research on this since all the preloaded apps filled up my TV's internal memory and nothing can update because of that. Anyway, it looks like in the...",
+      "published_at": "unknown",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://reddit.com/r/virtualreality/comments/16glmx9/remove_oculus_bloatware_and_stuff",
+      "url": "https://www.reddit.com/r/virtualreality/comments/16glmx9/remove_oculus_bloatware_and_stuff/",
+      "domain": "reddit.com",
+      "title": "Remove Oculus Bloatware and stuff : r/virtualreality - Reddit",
+      "description": "If you have a Quest 2, I think you can run Virtual Desktop or ALVR without the Oculus software installed at all. Obviously you can't play any Rift store games, but it...",
+      "published_at": "unknown",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://samsung.com/us/support/troubleshoot/TSG10007068",
+      "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007068/",
+      "domain": "samsung.com",
+      "title": "Samsung Smart watch is stuck in a boot loop",
+      "description": "If you're rebooting your watch to fix a problem, be sure to check for software updates on your watch and the Galaxy Wearable app, including device plugins, once the...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://sourceforge.net/projects/universal-android-deb.mirror",
+      "url": "https://sourceforge.net/projects/universal-android-deb.mirror/",
+      "domain": "sourceforge.net",
+      "title": "Universal Android Debloater download | SourceForge.net",
+      "description": "Download Universal Android Debloater for free. Cross-platform GUI written in Rust using ADB . Universal Android Debloater is a command-line tool and GUI wrapper for...",
+      "published_at": "2025-09-18T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "2025-09-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.apple.com/en-gb/guide/tv/-apd42d5243fc/tvos",
+      "url": "https://support.apple.com/en-gb/guide/tv/-apd42d5243fc/tvos",
+      "domain": "support.apple.com",
+      "title": "Apple TV 4K User Guide – Apple Support (UK)",
+      "description": "This definitive guide helps you get started using Apple TV 4K and discover all the amazing things it can do.",
+      "published_at": "unknown",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.apple.com/guide/tv/adjust-privacy-settings-atvb66239fa1/tvos",
+      "url": "https://support.apple.com/guide/tv/adjust-privacy-settings-atvb66239fa1/tvos",
+      "domain": "support.apple.com",
+      "title": "Adjust privacy settings on Apple TV 4K - Apple Support",
+      "description": "You can configure Apple TV 4K to restrict access to data such as location and tracking, and you can set which apps get access to your photos, Bluetooth devices, or Apple...",
+      "published_at": "unknown",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.apple.com/guide/tv/welcome-apd42d5243fc/tvos",
+      "url": "https://support.apple.com/guide/tv/welcome-apd42d5243fc/tvos",
+      "domain": "support.apple.com",
+      "title": "Apple TV 4K User Guide - Apple Support",
+      "description": "With tvOS 17, you can use your iPhone or iPad camera and microphone with the FaceTime app on Apple TV 4K (2nd generation or later). Relax on the couch while you chat with friends and family or watch a movie together using SharePlay. Make the conversation even more fun with hand gestures that generate screen effects.",
+      "published_at": "unknown",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "hits": [
+        {
+          "query_number": 4,
+          "device": "Apple TV 4K",
+          "section": "More TVs",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.google.com/googlepixelwatch/thread/235367582/pixel-watch-boot-loop-even-after-wipe-data?hl=en",
+      "url": "https://support.google.com/googlepixelwatch/thread/235367582/pixel-watch-boot-loop-even-after-wipe-data?hl=en",
+      "domain": "support.google.com",
+      "title": "Pixel Watch boot loop even after wipe data - Google Help",
+      "description": "I finally got the watch to retain some battery, but now it simply doesn't boot while looping the boot screen. This happens even after a recovery wipe data and cache.",
+      "published_at": "2023-09-17T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 1,
+          "date": "2023-09-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.roku.com/article/manage-ad-preferences",
+      "url": "https://support.roku.com/article/manage-ad-preferences",
+      "domain": "support.roku.com",
+      "title": "How to manage ad preferences | Official Roku Support",
+      "description": "Learn how to manage ad preferences on your Roku device. Opt out of content categories, hide specific ads, and adjust your settings in the privacy menu.",
+      "published_at": "2026-06-18T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 5,
+          "date": "2026-06-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.vizio.com/s/article/How-to-Turn-Off-Viewing-Data-Video-ACR-on-VIZIO-TVs",
+      "url": "https://support.vizio.com/s/article/How-to-Turn-Off-Viewing-Data-Video-ACR-on-VIZIO-TVs",
+      "domain": "support.vizio.com",
+      "title": "How to turn Viewing Data On, Off, or Delete - VIZIO Support",
+      "description": "Disabling this feature stops future data collection for that specific TV and removes previously collected data from VIZIO’s systems. This article explains what Viewing Da...",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 1,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.vizio.com/s/article/Smart-Interactivity-Broadcast-Interactivity-FAQ-How-to-turn-Smart-Interactivity-Broadcast-Interactivity-on-or-off?language=en_US",
+      "url": "https://support.vizio.com/s/article/Smart-Interactivity-Broadcast-Interactivity-FAQ-How-to-turn-Smart-Interactivity-Broadcast-Interactivity-on-or-off?language=en_US",
+      "domain": "support.vizio.com",
+      "title": "How to turn Viewing Data On, Off, or Delete - VIZIO Support",
+      "description": "It describes how VIZIO and authorized partners use Viewing Data for analytics, advertising, and content recommendations, and notes that no viewing data is collected in...",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 2,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.vizio.com/s/user-manual-search?language=en_US",
+      "url": "https://support.vizio.com/s/user-manual-search?language=en_US",
+      "domain": "support.vizio.com",
+      "title": "User Manual Search - VIZIO Support",
+      "description": "The VIZIO Support homepage provides the latest trending support topics and support videos, user manuals, product registration, along with tech specs and troubleshooting...",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 10,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://syncweariq.com/error-code-wiki/wearos-errors/pixel-watch-fastboot-mode-guide",
+      "url": "https://syncweariq.com/error-code-wiki/wearos-errors/pixel-watch-fastboot-mode-guide/",
+      "domain": "syncweariq.com",
+      "title": "Pixel Watch “Fastboot” Mode: How to Navigate the Hidden ...",
+      "description": "Google Pixel Watch “Fastboot” mode is a low-level bootloader screen used to restart a frozen watch, enter Android Recovery, wipe corrupted data, or flash official...",
+      "published_at": "2026-08-06T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "2026-08-06T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://syncweariq.com/error-code-wiki/wearos-errors/wearos-system-errors",
+      "url": "https://syncweariq.com/error-code-wiki/wearos-errors/wearos-system-errors/",
+      "domain": "syncweariq.com",
+      "title": "Samsung & Google Pixel Watch: WearOS System Error Guide",
+      "description": "When a Wear OS wearable experiences a system fault, the failure exhibits specific behavioral traits. Use these seven diagnostic categories to isolate the failure block...",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 6,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://tech.yahoo.com/home-entertainment/tvs/articles/used-secret-codes-unlock-roku-005000433.html",
+      "url": "https://tech.yahoo.com/home-entertainment/tvs/articles/used-secret-codes-unlock-roku-005000433.html",
+      "domain": "tech.yahoo.com",
+      "title": "I used secret codes to unlock my Roku TV's hidden settings ...",
+      "description": "Did you know Roku has several secret menus you can access with just a few clicks of the remote? They're like easter eggs -- hidden screens that can reveal diagnostic...",
+      "published_at": "2025-12-03T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 8,
+          "date": "2025-12-03T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://techjunctions.com/how-to-remove-banner-from-hisense-tv",
+      "url": "https://techjunctions.com/how-to-remove-banner-from-hisense-tv/",
+      "domain": "techjunctions.com",
+      "title": "Remove Ads & Banners From Hisense TV (60-Sec Fix)",
+      "description": "This guide was tested on Hisense models including the A4, A6, U6, U7, and U8 series running VIDAA 6.0 and 7.0, as well as Hisense Roku TV, Google TV, and Fire TV...",
+      "published_at": "2026-04-01T00:00:00.000Z",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 9,
+          "date": "2026-04-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://techjunctions.com/samsung-tv-ad-blocker",
+      "url": "https://techjunctions.com/samsung-tv-ad-blocker/",
+      "domain": "techjunctions.com",
+      "title": "Block Ads on Samsung TV: 5 Tested Methods",
+      "description": "Block Samsung TV ads using DNS, Pi-hole, or built-in settings. 5 tested methods for all Samsung models (2015-2026) with screenshots.",
+      "published_at": "2026-04-01T00:00:00.000Z",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 7,
+          "date": "2026-04-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://techjunctions.com/samsung-tv-developer-mode",
+      "url": "https://techjunctions.com/samsung-tv-developer-mode/",
+      "domain": "techjunctions.com",
+      "title": "Samsung TV Developer Mode: Enable & Install Apps",
+      "description": "Enable Developer Mode on Samsung TV to install third-party apps via Tizen Studio. Covers the 12345 code, sideloading, and troubleshooting.",
+      "published_at": "2026-04-01T00:00:00.000Z",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 8,
+          "date": "2026-04-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://technastic.com/adb-over-wi-fi-wear-os-watch",
+      "url": "https://technastic.com/adb-over-wi-fi-wear-os-watch/",
+      "domain": "technastic.com",
+      "title": "How to Set Up ADB over Wi-Fi on Wear OS Watch - Technastic",
+      "description": "Here is a detailed guide to set up and use ADB over Wi-Fi on Wear OS watches like the Galaxy Watch and Pixel Watch to customize and debug it.",
+      "published_at": "2024-07-01T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "2024-07-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://technastic.com/huawei-honor-bloatware-list-emui",
+      "url": "https://technastic.com/huawei-honor-bloatware-list-emui/",
+      "domain": "technastic.com",
+      "title": "Huawei Bloatware List | Uninstall System Apps on Huawei & Honor",
+      "description": "Here is a detailed list of bloatware on Huawei and Honor running EMUI. These apps are safe to remove, but you must not uninstall the apps you use. If you want to, you can...",
+      "published_at": "2025-05-18T00:00:00.000Z",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "2025-05-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://technastic.com/remove-samsung-bloatware-safe-to-remove-apps",
+      "url": "https://technastic.com/remove-samsung-bloatware-safe-to-remove-apps/",
+      "domain": "technastic.com",
+      "title": "List of Samsung Bloatware You can Safely Uninstall (2026)",
+      "description": "If you want to uninstall system apps on your Samsung Galaxy phone or Tab, here is a list of safe-to-remove Samsung bloatware.",
+      "published_at": "2026-08-17T00:00:00.000Z",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2026-08-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://technastic.com/xiaomi-bloatware-list-miui",
+      "url": "https://technastic.com/xiaomi-bloatware-list-miui/",
+      "domain": "technastic.com",
+      "title": "Xiaomi Bloatware List (2026) - Uninstall HyperOS System Apps",
+      "description": "Today, we’ll see how to uninstall the pre-installed apps on Xiaomi smartphones using ADB and bloatware removal tools. Here are the app package names of safe-to-remove...",
+      "published_at": "2026-07-17T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "2026-07-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://techpp.app/howto/debloat-android-phone-adb",
+      "url": "https://techpp.app/howto/debloat-android-phone-adb",
+      "domain": "techpp.app",
+      "title": "How to Debloat Any Android Phone With or Without Claude Code",
+      "description": "Debloat any Android phone with ADB and no root: let Claude Code do it with copy-paste prompts, or run the commands yourself. Safe app lists for every brand.",
+      "published_at": "unknown",
+      "devices": [
+        "ASUS Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://techsputit.com/how-to-turn-off-hisense-tv-audio-data-collection",
+      "url": "https://techsputit.com/how-to-turn-off-hisense-tv-audio-data-collection/",
+      "domain": "techsputit.com",
+      "title": "How to Turn Off Hisense TV Audio Data Collection and ACR ...",
+      "description": "This how to turn off hisense tv audio data collection guide gives you the exact menu paths for VIDAA and Google TV models, what to do if a step fails, and how to test...",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 3,
+          "date": "2026-12-04T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://thedroidguy.com/vizio-tv-viewing-data-acr-limit-ad-tracking-1288347",
+      "url": "https://thedroidguy.com/vizio-tv-viewing-data-acr-limit-ad-tracking-1288347",
+      "domain": "thedroidguy.com",
+      "title": "How To Turn Off Vizio TV Viewing Data And Ad Tracking",
+      "description": "Press the menu or settings button on your Vizio remote and open All Settings. Select Privacy and Legal. Select Viewing Data and set it to Off. On older TVs, Vizio gives...",
+      "published_at": "2026-11-17T00:00:00.000Z",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 3,
+          "date": "2026-11-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://ubos.tech/news/pixel-phones-and-galaxy-watch-face-bluetooth-disconnections-with-wear-os-6-issues-workarounds-and-updates",
+      "url": "https://ubos.tech/news/pixel-phones-and-galaxy-watch-face-bluetooth-disconnections-with-wear-os-6-issues-workarounds-and-updates/",
+      "domain": "ubos.tech",
+      "title": "Pixel Phones and Galaxy Watch Face Bluetooth Disconnections ...",
+      "description": "Answer: The latest Wear OS 6 update is causing Bluetooth connectivity drops, delayed notifications, and occasional system crashes on both Google Pixel phones and Samsung ...",
+      "published_at": "2025-12-31T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "2025-12-31T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://valsaven.com/blog/2026-10-26-how-i-cleaned-my-samsung-tv-of-spying-and-telemetry",
+      "url": "https://valsaven.com/blog/2026-10-26-how-i-cleaned-my-samsung-tv-of-spying-and-telemetry/",
+      "domain": "valsaven.com",
+      "title": "How I Cleaned My Samsung TV of Spying and Telemetry: A Guide ...",
+      "description": "A practical guide to gaining temporary root access on Samsung Smart TVs running Tizen 6.0, auditing packages and disabling background telemetry and analytics.",
+      "published_at": "2026-10-26T00:00:00.000Z",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 2,
+          "date": "2026-10-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://velmo.one/guides/debloat-lg-tv",
+      "url": "https://velmo.one/guides/debloat-lg-tv/",
+      "domain": "velmo.one",
+      "title": "Debloat an LG TV: what webOS allows, and what it doesn’t",
+      "description": "LG TVs run webOS, which has no equivalent: built-in apps can be hidden but not removed. Here is what Developer Mode and the homebrew scene really offer, and where the...",
+      "published_at": "2026-10-21T00:00:00.000Z",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "hits": [
+        {
+          "query_number": 5,
+          "device": "LG webOS TV",
+          "section": "More TVs",
+          "rank": 8,
+          "date": "2026-10-21T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://velmo.one/guides/debloat-samsung-tv",
+      "url": "https://velmo.one/guides/debloat-samsung-tv/",
+      "domain": "velmo.one",
+      "title": "Debloat a Samsung TV: what Tizen allows, and what it doesn’t",
+      "description": "Android TVs can be cleaned up over ADB. Samsung’s Tizen has no such door: what Developer Mode really allows, and what you can do instead.",
+      "published_at": "2026-10-21T00:00:00.000Z",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "hits": [
+        {
+          "query_number": 6,
+          "device": "Samsung Tizen TV",
+          "section": "More TVs",
+          "rank": 5,
+          "date": "2026-10-21T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://velmo.one/guides/turn-off-acr-hisense-tv",
+      "url": "https://velmo.one/guides/turn-off-acr-hisense-tv/",
+      "domain": "velmo.one",
+      "title": "Turn off ACR on a Hisense TV (VIDAA and Google TV)",
+      "description": "Hisense calls content recognition Enhanced Viewing. Here is where to turn it off on a UK VIDAA set and on the North American VIDAA and Google TV models covered by Hisense...",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 5,
+          "date": "2026-11-30T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://vizio.com/en/terms/privacy-policy/ads-and-privacy-faq",
+      "url": "https://www.vizio.com/en/terms/privacy-policy/ads-and-privacy-faq",
+      "domain": "vizio.com",
+      "title": "Ads & Privacy FAQ - VIZIO",
+      "description": "How do I opt in or opt out of the Viewing Data program?: If you have opted into Viewing Data, you may opt out at any time in the Settings menu of your VIZIO OS product.",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 9,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy",
+      "url": "https://www.vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy",
+      "domain": "vizio.com",
+      "title": "Viewing Data Supplement - VIZIO",
+      "description": "At any time after setting up your TV, you can enable or disable the collection and usage of Viewing Data on your VIZIO OS product by directing your remote to All Settings...",
+      "published_at": "unknown",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 7,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://watchranker.com/how-to-set-up-and-enable-adb-debugging-on-galaxy-watch-4-5-and-6",
+      "url": "https://watchranker.com/how-to-set-up-and-enable-adb-debugging-on-galaxy-watch-4-5-and-6/",
+      "domain": "watchranker.com",
+      "title": "Galaxy Watch 4/5/6 ADB Debugging: Complete Wi-Fi Setup Guide",
+      "description": "Enable ADB debugging on Galaxy Watch 4, 5, or 6, pair it over Wi-Fi, connect with adb, verify the device, and fix offline or unauthorized errors.",
+      "published_at": "unknown",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://watchranker.com/one-ui-watch-how-to-enable-developer-mode-on-a-galaxy-watch",
+      "url": "https://watchranker.com/one-ui-watch-how-to-enable-developer-mode-on-a-galaxy-watch/",
+      "domain": "watchranker.com",
+      "title": "How to Enable Developer Mode on a Samsung Galaxy Watch",
+      "description": "Enable Developer mode on a Wear OS Galaxy Watch: tap Software version five times, then set up ADB or Wireless debugging over Wi-Fi with the correct ports.",
+      "published_at": "2026-09-13T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "hits": [
+        {
+          "query_number": 19,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "2026-09-13T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://wikihow.com/Reset-a-Kindle-Fire",
+      "url": "https://www.wikihow.com/Reset-a-Kindle-Fire",
+      "domain": "wikihow.com",
+      "title": "How to Reset a Kindle Fire: Soft & Factory Reset Instructions",
+      "description": "Do a Soft Resets by holding down the Power and Volume buttons simultaneously, or a Factory Resets by selecting “Reset to Factory Defaults” in settings. Try a Soft Reset...",
+      "published_at": "2025-10-28T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        16
+      ],
+      "hits": [
+        {
+          "query_number": 16,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "2025-10-28T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://wikihow.com/Roku-Secret-Menu",
+      "url": "https://www.wikihow.com/Roku-Secret-Menu",
+      "domain": "wikihow.com",
+      "title": "11 Roku Secret Menus to Access Hidden Features & Screens",
+      "description": "By entering certain key combinations on your Roku remote, you can access hidden screens and menus that let you view and edit preferences that aren't available in the...",
+      "published_at": "2025-12-09T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 7,
+          "date": "2025-12-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://windowsforum.com/news/how-to-speed-up-a-fire-tablet-with-fire-toolbox-on-windows-10-and-11.451053",
+      "url": "https://windowsforum.com/news/how-to-speed-up-a-fire-tablet-with-fire-toolbox-on-windows-10-and-11.451053/",
+      "domain": "windowsforum.com",
+      "title": "How to Speed Up a Fire Tablet with Fire Toolbox on Windows 10 ...",
+      "description": "Fire Toolbox can disable Amazon apps on an aging Fire tablet without root access, but speed gains vary; back up first and start with a conservative debloat.",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 9,
+          "date": "2026-11-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xda-developers.com/amazon-fire-toolbox-helps-install-google-apps-change-launchers-and-more-on-amazon-fire-tablets",
+      "url": "https://www.xda-developers.com/amazon-fire-toolbox-helps-install-google-apps-change-launchers-and-more-on-amazon-fire-tablets/",
+      "domain": "xda-developers.com",
+      "title": "Amazon Fire Toolbox helps install Google apps, change ...",
+      "description": "There are a lot of guides out there on the XDA Forums to teach you how to sideload Google apps, replace the stock launcher, and debloat Fire OS.",
+      "published_at": "2020-06-17T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "2020-06-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xda-developers.com/i-stopped-my-smart-tv-from-tracking-everything-by-changing-this-one-setting",
+      "url": "https://www.xda-developers.com/i-stopped-my-smart-tv-from-tracking-everything-by-changing-this-one-setting/",
+      "domain": "xda-developers.com",
+      "title": "I stopped my smart TV from tracking everything by changing ...",
+      "description": "With that in mind, here are the steps I took to turn ACR off on my Hisense TV, and how to get rid of the constant tracking with popular television brands like Samsung,...",
+      "published_at": "2026-01-19T00:00:00.000Z",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "hits": [
+        {
+          "query_number": 3,
+          "device": "Hisense VIDAA TV",
+          "section": "More TVs",
+          "rank": 4,
+          "date": "2026-01-19T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xda-developers.com/tag/bloatware",
+      "url": "https://www.xda-developers.com/tag/bloatware/",
+      "domain": "xda-developers.com",
+      "title": "bloatware | XDA",
+      "description": "Do you hate the bloatware or pre-installed apps on your Android device? Here's how you can remove them using Universal Android Debloater.",
+      "published_at": "2026-10-07T00:00:00.000Z",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "hits": [
+        {
+          "query_number": 21,
+          "device": "Meta Quest",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "2026-10-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/c/fairphone.12401",
+      "url": "https://xdaforums.com/c/fairphone.12401/",
+      "domain": "xdaforums.com",
+      "title": "Fairphone | XDA Forums",
+      "description": "Question Fairphone 5 OLED - does it use temporal dithering (FRC)? Question Custom roms? Question Fairphone 4 - does it use temporal dithering (FRC)? Lineage OS 18 for ...",
+      "published_at": "2025-12-17T00:00:00.000Z",
+      "devices": [
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "2025-12-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/f/fairphone-5.12791",
+      "url": "https://xdaforums.com/f/fairphone-5.12791/",
+      "domain": "xdaforums.com",
+      "title": "Fairphone 5 - XDA Forums",
+      "description": "The Fairphone 5 is a 6.46\" device, with a 90Hz OLED 1224x2700 display. It runs on a Qualcomm QCM6490 chipset, along with 256GB of internal storage and 8GB RAM. There's a ...",
+      "published_at": "2023-09-05T00:00:00.000Z",
+      "devices": [
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "2023-09-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/f/zte-nubia-red-magic-roms-kernels-recoveries-o.7929",
+      "url": "https://xdaforums.com/f/zte-nubia-red-magic-roms-kernels-recoveries-o.7929/",
+      "domain": "xdaforums.com",
+      "title": "ZTE nubia Red Magic ROMs, Kernels, Recoveries, & O - XDA Forums",
+      "description": "Improve your ZTE nubia Red Magic's battery life, performance, and look by rooting it and installing a custom ROM, kernel, and more.",
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "hits": [
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "2026-12-12T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/2022-07-03-v0-5-1-universal-android-debloater.4069209",
+      "url": "https://xdaforums.com/t/2022-07-03-v0-5-1-universal-android-debloater.4069209/",
+      "domain": "xdaforums.com",
+      "title": "[2022-07-03] [v0.5.1] Universal Android Debloater - XDA Forums",
+      "description": "Packages are as well documented as possible in order to provide a better understanding of what you can delete or not. The worst thing which could happen is removing an...",
+      "published_at": "2020-03-19T00:00:00.000Z",
+      "devices": [
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 7,
+          "date": "2020-03-19T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/debloat-adb-ultimate-adb-debloat-list.4109483",
+      "url": "https://xdaforums.com/t/debloat-adb-ultimate-adb-debloat-list.4109483/",
+      "domain": "xdaforums.com",
+      "title": "[DEBLOAT][ADB] Ultimate ADB debloat list - XDA Forums",
+      "description": "Hi guys, I am making a full list of absolutely every app I found on my phone, which ones are removable, which ones are not and what they are for.I feel like there is too...",
+      "published_at": "2020-06-03T00:00:00.000Z",
+      "devices": [
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        12
+      ],
+      "hits": [
+        {
+          "query_number": 12,
+          "device": "Fairphone",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "2020-06-03T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/debloat-google-and-system-apps-and-services.4687014",
+      "url": "https://xdaforums.com/t/debloat-google-and-system-apps-and-services.4687014/",
+      "domain": "xdaforums.com",
+      "title": "How To Guide - Debloat Google and system apps and services ...",
+      "description": "I came up with a list of pre-installed Google and system apps and services to disable which I don’t use that will run in the background consuming CPU and RAM and battery...",
+      "published_at": "2024-08-15T00:00:00.000Z",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "hits": [
+        {
+          "query_number": 13,
+          "device": "Google Pixel",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "2024-08-15T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/debloat-with-adb-without-root.4316471",
+      "url": "https://xdaforums.com/t/debloat-with-adb-without-root.4316471/",
+      "domain": "xdaforums.com",
+      "title": "How To Guide - Debloat with ADB without Root | XDA Forums",
+      "description": "As I stated in the OP, I ran this script on my own phone which is my daily driver, and I have not had any issues at all. On the contrary, I noticed slightly better...",
+      "published_at": "2021-08-07T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 6,
+          "date": "2021-08-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/debloating-and-maximizing-battery-life-for-almost-any-galaxy-watch.4757355",
+      "url": "https://xdaforums.com/t/debloating-and-maximizing-battery-life-for-almost-any-galaxy-watch.4757355/",
+      "domain": "xdaforums.com",
+      "title": "Question - Debloating and maximizing battery life for almost ...",
+      "description": "buy a normal watch or a band at this point. You basically wear a dumbwatch after all those adb commands, but its still a W guide looking how much work was put into it",
+      "published_at": "2025-08-31T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "hits": [
+        {
+          "query_number": 18,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 10,
+          "date": "2025-08-31T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716",
+      "url": "https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716/",
+      "domain": "xdaforums.com",
+      "title": "Definitive OneUI Guide - Tweaks, Optimization & Privacy | XDA ...",
+      "description": "To summarize: If you know what you are doing and install sideloaded apps through safe channels, turning off Play Protect will increase privacy & user experience. If you...",
+      "published_at": "2024-08-07T00:00:00.000Z",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 10,
+          "date": "2024-08-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-s25-bloatwares-list.4778229",
+      "url": "https://xdaforums.com/t/galaxy-s25-bloatwares-list.4778229/",
+      "domain": "xdaforums.com",
+      "title": "Question - Galaxy S25 Bloatwares list? | XDA Forums",
+      "description": "Hey, I have a Galaxy S25 EUX running One UI 8.0, I searched the forum for a list of bloatware that I can safely uninstall manually using ADB, but haven't found any topic...",
+      "published_at": "2026-02-08T00:00:00.000Z",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 9,
+          "date": "2026-02-08T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-s25-ultra-debloat-guide.4747503",
+      "url": "https://xdaforums.com/t/galaxy-s25-ultra-debloat-guide.4747503/",
+      "domain": "xdaforums.com",
+      "title": "General - Galaxy S25 Ultra (Debloat Guide) | XDA Forums",
+      "description": "This Debloat was designed so that you could pretty much re-install what you like from a really clean start that targets the Spyware & bloatware leaving you with a snappy ...",
+      "published_at": "2025-07-02T00:00:00.000Z",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "2025-07-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093",
+      "url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/",
+      "domain": "xdaforums.com",
+      "title": "General - Galaxy watch 6 & 7 ADB debloat & connecting | XDA ...",
+      "description": "Its been a while since ive posted here, as most of us probably know, the GW6 was released yesterday, and I got straight to debloating it, however, this wasnt as easy as...",
+      "published_at": "2023-08-05T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "2023-08-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/page-2",
+      "url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/page-2",
+      "domain": "xdaforums.com",
+      "title": "Galaxy watch 6 & 7 ADB debloat & connecting - XDA Forums",
+      "description": "Its been a while since ive posted here, as most of us probably know, the GW6 was released yesterday, and I got straight to debloating it, however, this wasnt as easy as...",
+      "published_at": "2023-08-05T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "2023-08-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/page-7",
+      "url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/page-7",
+      "domain": "xdaforums.com",
+      "title": "General - Galaxy watch 6 & 7 ADB debloat & connecting | Page ...",
+      "description": "I selectively disable packages and while on the galaxy watch 4 I used to have never gave me issues, my GW7 has stopped notifying me of phone calls. I have a Pixel 8, and...",
+      "published_at": "2023-08-05T00:00:00.000Z",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "hits": [
+        {
+          "query_number": 17,
+          "device": "Wear OS Smartwatch",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "2023-08-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/guide-debloat-stock-apps-without-root-xiaomi-adb-fastboot-tools.4584323",
+      "url": "https://xdaforums.com/t/guide-debloat-stock-apps-without-root-xiaomi-adb-fastboot-tools.4584323/",
+      "domain": "xdaforums.com",
+      "title": "[GUIDE] Debloat stock apps without root ( Xiaomi ADB/Fastboot ...",
+      "description": "Here are the steps to do. 1. Install ADB Driver to PC. 2. Enable USB debugging and connect your device to your pc. 3. Check your phone is connected to ADB drivers. 4....",
+      "published_at": "2023-05-09T00:00:00.000Z",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 7,
+          "date": "2023-05-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/guide-list-of-bloatware-on-emui-12-debloater-debloat-safe-to-remove-crap-system-apps.4567991",
+      "url": "https://xdaforums.com/t/guide-list-of-bloatware-on-emui-12-debloater-debloat-safe-to-remove-crap-system-apps.4567991/",
+      "domain": "xdaforums.com",
+      "title": "[GUIDE] list of bloatware on EMUI 12 debloater debloat safe ...",
+      "description": "This de-bloating guide will help you start using EMUI 11 as clean as possible. Please list packages in the comments section that you know is a bloatware and I didn't...",
+      "published_at": "2023-03-22T00:00:00.000Z",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "2023-03-22T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/guide-remove-huawei-bloatware-without-root-access-using-adb-usb-debugging.4014937",
+      "url": "https://xdaforums.com/t/guide-remove-huawei-bloatware-without-root-access-using-adb-usb-debugging.4014937/",
+      "domain": "xdaforums.com",
+      "title": "[GUIDE] - Remove Huawei Bloatware Without Root Access - using ...",
+      "description": "I leave it to you to take the final choice about what to do with a package, remove it or not, and if you have other packages that you think it’s worthy to keep or remove,...",
+      "published_at": "2019-12-05T00:00:00.000Z",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "hits": [
+        {
+          "query_number": 10,
+          "device": "Huawei Phone",
+          "section": "More Phones",
+          "rank": 3,
+          "date": "2019-12-05T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/guide-script-samsung-multi-mode-debloater-2025-full-samsung-only-google-only-carrier-only-100-working-restore-one-ui-7-8.4768689",
+      "url": "https://xdaforums.com/t/guide-script-samsung-multi-mode-debloater-2025-full-samsung-only-google-only-carrier-only-100-working-restore-one-ui-7-8.4768689/",
+      "domain": "xdaforums.com",
+      "title": "[GUIDE][SCRIPT] Samsung Multi-Mode Debloater 2025 – Full ...",
+      "description": "After testing on One UI 7/8 I’m finally dropping the definitive, no-BS Samsung debloater for 2025 that actually works on the latest One UI 7 / One UI 8 firmware.",
+      "published_at": "2025-11-19T00:00:00.000Z",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "2025-11-19T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/hyperos-2-0-debloating-guide-bloatware-list.4728062",
+      "url": "https://xdaforums.com/t/hyperos-2-0-debloating-guide-bloatware-list.4728062/",
+      "domain": "xdaforums.com",
+      "title": "HyperOS 2.0 Debloating Guide & Bloatware List",
+      "description": "This de-bloating guide will help you start using HyperOS 2.0 as clean as possible. Please list packages in the comments section that you know is a bloatware and I didn't...",
+      "published_at": "2025-03-30T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 5,
+          "date": "2025-03-30T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/remove-amazon-lockscreen-ads-w-adb-automate-no-root-required.3784848",
+      "url": "https://xdaforums.com/t/remove-amazon-lockscreen-ads-w-adb-automate-no-root-required.3784848/",
+      "domain": "xdaforums.com",
+      "title": "Remove Amazon Lockscreen Ads w/ ADB & Automate (No Root ...",
+      "description": "The Toolbox is not only capable of removing the lockscreen ads, but it's also capable of installing custom launchers, custom keyboards, Play Services, and so much more!",
+      "published_at": "2018-05-02T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "hits": [
+        {
+          "query_number": 15,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 4,
+          "date": "2018-05-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/s25-ultra-debloat-and-privacy-list.4716655",
+      "url": "https://xdaforums.com/t/s25-ultra-debloat-and-privacy-list.4716655/",
+      "domain": "xdaforums.com",
+      "title": "How To Guide - S25 Ultra DEBLOAT and Privacy list | XDA Forums",
+      "description": "I am also trimming the spystuff and bloat off my new S25 Ultra and found your thread. So far I have run the ADBAPPControl at its default maximum settings, which removed...",
+      "published_at": "2025-02-02T00:00:00.000Z",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "hits": [
+        {
+          "query_number": 8,
+          "device": "Samsung Galaxy S25",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "2025-02-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/tb-debloater-personalised-debloating-script-for-lenovo-tab-devices-tested-tb-8504f.3960893",
+      "url": "https://xdaforums.com/t/tb-debloater-personalised-debloating-script-for-lenovo-tab-devices-tested-tb-8504f.3960893/",
+      "domain": "xdaforums.com",
+      "title": "tb-debloater, personalised debloating script for lenovo tab ...",
+      "description": "YoMarshMellow's script uninstalls 36 bloatware applications. This script only was tested on TB-8504F, could work on other TB models. Root is not required for this script,...",
+      "published_at": "2019-08-26T00:00:00.000Z",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 2,
+          "date": "2019-08-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/tool-windows-xiaomi-hyperos-unified-safe-optimizer-v4-adb-debloat-tweaks-19-06-2026-updated.4788661",
+      "url": "https://xdaforums.com/t/tool-windows-xiaomi-hyperos-unified-safe-optimizer-v4-adb-debloat-tweaks-19-06-2026-updated.4788661/",
+      "domain": "xdaforums.com",
+      "title": "General - [TOOL] [WINDOWS] Xiaomi HyperOS Unified Safe ...",
+      "description": "Lightweight all-in-one ADB script for Xiaomi / Redmi / POCO devices running HyperOS. Designed for users who want cleaner performance, lower idle drain, less bloat, and...",
+      "published_at": "2026-05-14T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "2026-05-14T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/updated-debloat-script-without-root-and-f-droids-apps-install-script.4601471",
+      "url": "https://xdaforums.com/t/updated-debloat-script-without-root-and-f-droids-apps-install-script.4601471/",
+      "domain": "xdaforums.com",
+      "title": "How To Guide - Updated debloat script without root and F ...",
+      "description": "While you wait for Asus to unlock our device's bootloader, here you have an script to remove some packages from our Zenfone 8 and install desired ones from F-Droid.",
+      "published_at": "2023-07-01T00:00:00.000Z",
+      "devices": [
+        "ASUS Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7
+      ],
+      "hits": [
+        {
+          "query_number": 7,
+          "device": "ASUS Phone",
+          "section": "More Phones",
+          "rank": 2,
+          "date": "2023-07-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/windows-linux-tool-fire-toolbox-v46-0.3889604",
+      "url": "https://xdaforums.com/t/windows-linux-tool-fire-toolbox-v46-0.3889604/",
+      "domain": "xdaforums.com",
+      "title": "[WINDOWS/LINUX] [TOOL] Fire Toolbox V46.0 | XDA Forums",
+      "description": "Getting the Toolbox up and running with your tablet is surprisingly a very easy procedure. The only thing required is for you to enable Developer Options and ADB/USB ...",
+      "published_at": "2019-01-13T00:00:00.000Z",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 3,
+          "date": "2019-01-13T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/windows-tool-fire-toolbox-v28-1.3889604/preview",
+      "url": "https://xdaforums.com/t/windows-tool-fire-toolbox-v28-1.3889604/preview",
+      "domain": "xdaforums.com",
+      "title": "XDA Forums",
+      "description": "Getting the Toolbox up and running with your tablet is surprisingly a very easy procedure. The only thing required is for you to enable Developer Options and ADB/USB ...",
+      "published_at": "unknown",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        14
+      ],
+      "hits": [
+        {
+          "query_number": 14,
+          "device": "Amazon Fire Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 8,
+          "date": "unknown"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/tags/redmagic",
+      "url": "https://xdaforums.com/tags/redmagic/",
+      "domain": "xdaforums.com",
+      "title": "redmagic - XDA Forums",
+      "description": "I've been trying to debloat my new Redmagic 10 Pro android phone. Used shizuku with another app (red trash bin logo, don't record the name) to uninstall system apps.",
+      "published_at": "2026-08-24T00:00:00.000Z",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "hits": [
+        {
+          "query_number": 11,
+          "device": "Nubia RedMagic",
+          "section": "More Phones",
+          "rank": 4,
+          "date": "2026-08-24T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xiaomifirmware.com/guides-and-tips/xiaomi-system-apps-explained-hyperos-packages",
+      "url": "https://xiaomifirmware.com/guides-and-tips/xiaomi-system-apps-explained-hyperos-packages/",
+      "domain": "xiaomifirmware.com",
+      "title": "Xiaomi System Apps Explained: Which Are Safe to Remove (2026)",
+      "description": "The ratings match our HyperOS debloat guide with the ADB safe list. Package names and descriptions come from UAD-ng’s uad_lists.json (version of November 5, 2026).",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "devices": [
+        "Xiaomi 15"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        9
+      ],
+      "hits": [
+        {
+          "query_number": 9,
+          "device": "Xiaomi 15",
+          "section": "More Phones",
+          "rank": 1,
+          "date": "2026-11-29T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://yarygintech.com/articles/lenovo_idea_tab_debloat_guide",
+      "url": "https://yarygintech.com/articles/lenovo_idea_tab_debloat_guide/",
+      "domain": "yarygintech.com",
+      "title": "Debloating the Lenovo Idea Tab (TB336FU): A Practical ADB ...",
+      "description": "A practical guide to safely debloating the Lenovo Idea Tab TB336FU and modern Lenovo tablets using ADB, without root or bootloader unlock.",
+      "published_at": "2026-07-02T00:00:00.000Z",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "hits": [
+        {
+          "query_number": 20,
+          "device": "Android Tablet",
+          "section": "Tablets, Wearables & XR",
+          "rank": 5,
+          "date": "2026-07-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://youtube.com/watch?v=fhRAGS_tfYo",
+      "url": "https://www.youtube.com/watch?v=fhRAGS_tfYo",
+      "domain": "youtube.com",
+      "title": "How to Turn Off Viewing Data Collection on VIZIO TV",
+      "description": "To turn off Viewing Data collection on a VIZIO TV, open the television's privacy settings and switch Viewing Data to Off. This controls the TV's automated content...",
+      "published_at": "2026-11-03T00:00:00.000Z",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "hits": [
+        {
+          "query_number": 2,
+          "device": "Vizio SmartCast TV",
+          "section": "More TVs",
+          "rank": 6,
+          "date": "2026-11-03T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://zdnet.com/home-and-office/home-entertainment/roku-tv-secret-menus-settings",
+      "url": "https://www.zdnet.com/home-and-office/home-entertainment/roku-tv-secret-menus-settings/",
+      "domain": "zdnet.com",
+      "title": "Your Roku has hidden settings and menu screens - here ... - ZDNET",
+      "description": "These secret button combinations get you access to Roku's secret menu of advanced features and tweaks.",
+      "published_at": "2026-02-10T00:00:00.000Z",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "hits": [
+        {
+          "query_number": 1,
+          "device": "Roku TV",
+          "section": "More TVs",
+          "rank": 4,
+          "date": "2026-02-10T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

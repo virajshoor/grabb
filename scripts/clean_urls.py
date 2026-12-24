@@ -43,6 +43,8 @@ tidytv.winkle.dev tvremotely.com firetoolbox.net dumbtv.org dev.to github.io git
 xiaomifirmware.com velmo.one
 samsung.com support.google.com oneplus.com motorola.com nothing.tech helpguide.sony.net
 sony.com oppo.com realme.com vivo.com iqoo.com honor.com asus.com mi.com po.co support.apple.com
+support.roku.com roku.com support.vizio.com vizio.com hisense-usa.com hisense.com vidaa.com
+lg.com lge.com webosbrew.org meta.com fairphone.com huawei.com nubia.com redmagic.gg lenovo.com
 """.split())
 SUBS = set("""
 androidtv firetv degoogle googletv shieldandroidtv android samsunggalaxy galaxys24
@@ -50,6 +52,8 @@ galaxys25 galaxys23 galaxytab oneui xiaomi pocophones redmi hyperos miui bravia 
 tcltvs chromecast mibox onngoogletv universalandroiddebloater
 googlepixel pixel_phones oneplus motorola nothingtech sonyxperia sony oppo realme vivo
 honor asus samsung galaxyfold galaxyzflip androidquestions privacy iphone lineageos grapheneos
+roku vizio appletv lgtv samsungtv wearos galaxywatch pixelwatch kindlefire oculusquest
+questpiracy metaquest fairphone huawei redmagic androidtablets
 """.split())
 BASE = {"tier1_github": 44, "tier1_xda": 42, "tier1_reddit": 39,
         "tier2_specialist_blog": 34, "tier3_technical_blog": 16, "other": 0}

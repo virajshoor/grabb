@@ -94,13 +94,13 @@
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `fire-tv-fire-os-8-ad-telemetry-removal` | `ad_telemetry_removal` | Fire OS 8 | `safe` | 4 | 0 | 2026-12-23 |
-| `fire-tv-fire-os-8-ota-block` | `ota_block` | Android 16 | `safe` | 2 | 1 | 2026-12-23 |
-| `fire-tv-fire-os-8-adb-disable` | `adb_disable` | Android 11, Fire OS 8 | `caution` | 30 | 4 | 2026-12-23 |
+| `fire-tv-fire-os-8-ad-telemetry-removal` | `ad_telemetry_removal` | Fire OS 8 | `safe` | 3 | 1 | 2026-12-23 |
+| `fire-tv-fire-os-8-adb-disable` | `adb_disable` | Android 11, Fire OS 8 | `caution` | 29 | 5 | 2026-12-23 |
+| `fire-tv-fire-os-8-ota-block` | `ota_block` | Android 16 | `safe` | 1 | 2 | 2026-12-23 |
 | `fire-tv-fire-os-8-launcher-replace` | `launcher_replace` | Fire OS 8 | `do_not_touch` | 0 | 3 | 2026-12-23 |
-| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 6 | 6 | 2026-12-23 |
+| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 5 | 7 | 2026-12-23 |
 | `fire-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, Fire OS 7 | `safe` | 4 | 0 | 2026-12-23 |
-| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 134 | 45 | 2026-12-23 |
+| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 133 | 46 | 2026-12-23 |
 | `fire-tv-all-rollback` | `rollback` | Fire OS 6 | `caution` | 0 | 0 | 2026-12-23 |
 | `fire-tv-all-ota-block` | `ota_block` | Android 11, Fire OS 6 | `do_not_touch` | 0 | 5 | 2026-12-23 |
 | `fire-tv-all-recovery` | `recovery` | Fire OS 5 | `do_not_touch` | 0 | 1 | 2026-12-23 |

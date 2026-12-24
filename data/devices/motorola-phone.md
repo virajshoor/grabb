@@ -5,7 +5,7 @@
 - **Brand:** motorola
 - **Aliases:** Motorola, Moto G, Motorola Edge, Motorola Razr, Hello UI, MyUX, Moto Edge
 - **Firmware families:** Android, Android 14, Android 15
-- **Summary counts:** 44 settled-safe · 3 conflict-flagged · 39 do-not-touch · 12 procedures
+- **Summary counts:** 38 settled-safe · 3 conflict-flagged · 39 do-not-touch · 12 procedures
 - **Manual & recovery guide:** [Motorola Edge / Moto G / Razr manual](../manuals/motorola.md) · [Official doc](https://help.motorola.com/hc/3434/14/pdf/help-moto-g-5g-2024-14-na-en-us.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (44)
+## Settled-Safe Packages (38)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -24,12 +24,8 @@
 | `com.facebook.services` | 4 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
 | `com.facebook.system` | 4 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.motorola.motocare` | 4 | `adb shell pm disable-user --user 0 com.motorola.motocare` | `adb shell pm enable --user 0 com.motorola.motocare` |
-| `com.android.chrome` | 3 | `adb shell pm disable-user --user 0 com.android.chrome` | `adb shell pm enable --user 0 com.android.chrome` |
 | `com.att.iqi` | 3 | `adb shell pm disable-user --user 0 com.att.iqi` | `adb shell pm enable --user 0 com.att.iqi` |
 | `com.aura.oobe.motorola` | 3 | `adb shell pm disable-user --user 0 com.aura.oobe.motorola` | `adb shell pm enable --user 0 com.aura.oobe.motorola` |
-| `com.google.android.apps.docs` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
-| `com.google.android.apps.photos` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
-| `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.motorola.gamemode` | 3 | `adb shell pm disable-user --user 0 com.motorola.gamemode` | `adb shell pm enable --user 0 com.motorola.gamemode` |
 | `com.motorola.genie` | 3 | `adb shell pm disable-user --user 0 com.motorola.genie` | `adb shell pm enable --user 0 com.motorola.genie` |
 | `com.amazon.appmanager` | 2 | `adb shell pm disable-user --user 0 com.amazon.appmanager` | `adb shell pm enable --user 0 com.amazon.appmanager` |
@@ -39,9 +35,7 @@
 | `com.google.android.apps.googleassistant` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.googleassistant` | `adb shell pm enable --user 0 com.google.android.apps.googleassistant` |
 | `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
 | `com.google.android.apps.subscriptions.red` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.subscriptions.red` | `adb shell pm enable --user 0 com.google.android.apps.subscriptions.red` |
-| `com.google.android.apps.walletnfcrel` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.walletnfcrel` | `adb shell pm enable --user 0 com.google.android.apps.walletnfcrel` |
 | `com.google.android.apps.youtube.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.youtube.music` | `adb shell pm enable --user 0 com.google.android.apps.youtube.music` |
-| `com.google.android.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
 | `com.inmobi.weather` | 2 | `adb shell pm disable-user --user 0 com.inmobi.weather` | `adb shell pm enable --user 0 com.inmobi.weather` |
 | `com.king.candycrushsaga` | 2 | `adb shell pm disable-user --user 0 com.king.candycrushsaga` | `adb shell pm enable --user 0 com.king.candycrushsaga` |
 | `com.motorola.android.fmradio` | 2 | `adb shell pm disable-user --user 0 com.motorola.android.fmradio` | `adb shell pm enable --user 0 com.motorola.android.fmradio` |
@@ -59,8 +53,10 @@
 | `com.baidu.input` | 2 | `adb shell pm disable-user --user 0 com.baidu.input` | `adb shell pm enable --user 0 com.baidu.input` |
 | `com.coloros.assistantscreen` | 2 | `adb shell pm disable-user --user 0 com.coloros.assistantscreen` | `adb shell pm enable --user 0 com.coloros.assistantscreen` |
 | `com.coloros.codebook` | 2 | `adb shell pm disable-user --user 0 com.coloros.codebook` | `adb shell pm enable --user 0 com.coloros.codebook` |
-
-_Showing top 40 of 44. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+| `com.coloros.video` | 2 | `adb shell pm disable-user --user 0 com.coloros.video` | `adb shell pm enable --user 0 com.coloros.video` |
+| `com.heytap.browser` | 2 | `adb shell pm disable-user --user 0 com.heytap.browser` | `adb shell pm enable --user 0 com.heytap.browser` |
+| `com.heytap.pictorial` | 2 | `adb shell pm disable-user --user 0 com.heytap.pictorial` | `adb shell pm enable --user 0 com.heytap.pictorial` |
+| `com.oplus.appdetail` | 2 | `adb shell pm disable-user --user 0 com.oplus.appdetail` | `adb shell pm enable --user 0 com.oplus.appdetail` |
 
 ## Conflict-Flagged Packages — Sources Disagree (3)
 
@@ -117,7 +113,7 @@ _Showing top 40 of 44. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `android-generic-motorola-phone-ota-block` | `ota_block` | Android 11, Android 13, Android 14 | `safe` | 5 | 1 | 2026-12-24 |
 | `android-generic-motorola-phone-adb-disable` | `adb_disable` | Android 11, Android 12, Android 13 | `safe` | 41 | 2 | 2026-12-24 |
 | `android-generic-motorola-phone-launcher-replace` | `launcher_replace` | Android 13, Android 16 | `safe` | 23 | 0 | 2026-12-24 |
-| `android-generic-motorola-phone-adb-uninstall-user0` | `adb_uninstall_user0` | Android 12, Android 13 | `conflict_flagged` | 192 | 19 | 2026-12-24 |
+| `android-generic-motorola-phone-adb-uninstall-user0` | `adb_uninstall_user0` | Android 12, Android 13 | `conflict_flagged` | 187 | 24 | 2026-12-24 |
 | `android-generic-motorola-phone-rollback` | `rollback` | Android 15 | `caution` | 0 | 0 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |
 | `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 14, ColorOS 16, HyperOS 3 | `safe` | 3 | 0 | 2026-12-24 |

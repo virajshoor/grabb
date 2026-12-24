@@ -2,7 +2,7 @@
 
 > Back to [index.md](../index.md) | Synthesized from [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (MIT — see [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)).
 
-Total structured troubleshooting entries: **74**.
+Total structured troubleshooting entries: **77**.
 
 ## App Crashes
 
@@ -14,7 +14,7 @@ Total structured troubleshooting entries: **74**.
   - Re-enable WebView: `adb shell pm enable --user 0 com.google.android.webview`.
   - For Android Auto, re-enable `com.google.android.projection.gearhead` and `com.google.android.tts`.
   - Reboot and verify WebView implementation in Settings > Developer options > WebView implementation.
-- **Source:** [CleanYourTV docs](https://support.google.com/androidauto/thread/410338458/connection-unstable?hl=en)
+- **Source:** [source reference](https://github.com/muntashirakon/android-debloat-list/blob/master/google.json)
 
 ## Audio Hdmi
 
@@ -49,7 +49,7 @@ settings put global tcl_device_out_type 4'
   - Re-enable Knox/Wallet/Play helpers via `adb shell pm enable --user 0 <pkg>` (or `cmd package install-existing --user 0 <pkg>` if uninstalled).
   - Keep `com.google.android.gms`, `com.google.android.gsf`, `com.android.vending`, and Samsung Knox/Pass packages enabled.
   - Reboot and verify Play Integrity / banking login before making any further changes.
-- **Source:** [CleanYourTV docs](https://github.com/kowx712/playintegrityfix)
+- **Source:** [source reference](https://github.com/muntashirakon/android-debloat-list/blob/master/google.json)
 
 ## Bootloop
 
@@ -61,7 +61,7 @@ settings put global tcl_device_out_type 4'
   - If ADB still responds briefly during boot, run `adb shell cmd package install-existing --user 0 com.xiaomi.finddevice` and `com.miui.securitycenter`, then `pm enable`.
   - If ADB is unreachable, enter Mi Recovery (Power + Volume Up) and restore via Mi Assistant or Factory Data Reset.
   - Never disable `com.xiaomi.finddevice` or `com.miui.securitycenter` on MIUI/HyperOS.
-- **Source:** [CleanYourTV docs](https://github.com/leekaomin380/android-debloat-rescue/blob/master/docs/01-finddevice-bootloop.md)
+- **Source:** [source reference](https://github.com/leekaomin380/android-debloat-rescue/blob/master/docs/01-finddevice-bootloop.md)
 
 ## Messaging Network
 
@@ -72,7 +72,7 @@ settings put global tcl_device_out_type 4'
 - **Fix steps:**
   - Re-enable Carrier Services (`adb shell pm enable --user 0 com.google.android.ims`) and confirm Google Play Services (`com.google.android.gms`) is enabled.
   - Clear cache of Google Messages, toggle RCS off and back on, and reboot.
-- **Source:** [CleanYourTV docs](https://eu.community.samsung.com/t5/galaxy-s24-series/rcs-not-verified-for-over-a-week/td-p/11363732/page/2)
+- **Source:** [source reference](https://github.com/muntashirakon/android-debloat-list/blob/master/google.json)
 
 ### VoLTE or Wi-Fi Calling (VoWiFi) disappeared after phone debloat
 
@@ -82,7 +82,7 @@ settings put global tcl_device_out_type 4'
   - Re-enable IMS and carrier entitlement packages from your `rollback.sh` backup.
   - Check `adb shell pm list packages -d --user 0 | grep -iE 'ims|carrier|epdg|wfc'` and re-enable any disabled telephony helpers.
   - Toggle Airplane Mode on/off or reboot.
-- **Source:** [CleanYourTV docs](https://github.com/khrj/volte-fix)
+- **Source:** [source reference](https://github.com/muntashirakon/android-debloat-list/blob/master/google.json)
 
 ## Network Dns
 
@@ -257,7 +257,7 @@ pm enable mitv.service"
   - Re-enable the stock launcher (`adb shell pm enable --user 0 com.miui.home` or `com.mi.android.globallauncher`) to restore HyperOS navigation gestures.
   - Do not disable `com.miui.powerkeeper` without checking notification delivery; set messaging apps to No Restrictions in Battery settings.
   - Reboot after re-enabling stock launcher or notification services.
-- **Source:** [CleanYourTV docs](https://github.com/h3nc4/hypergesture)
+- **Source:** [source reference](https://github.com/h3nc4/hypergesture)
 
 ## Oem Features
 
@@ -268,7 +268,7 @@ pm enable mitv.service"
 - **Fix steps:**
   - Run `adb shell pm enable --user 0 com.google.android.as` and `adb shell pm enable --user 0 com.google.android.as.oss`.
   - Reboot and re-verify Call Screening / Live Caption toggles inside Phone and Sound settings.
-- **Source:** [CleanYourTV docs](https://github.com/emylfy/pixel-debloat)
+- **Source:** [source reference](https://github.com/emylfy/pixel-debloat)
 
 ### Motorola Moto Actions, Smart Connect (Ready For), or lock screen broken after debloat
 
@@ -277,7 +277,7 @@ pm enable mitv.service"
 - **Fix steps:**
   - Re-enable `com.motorola.actions` and `com.motorola.moto` via `adb shell pm enable --user 0 <pkg>`.
   - Only disable carrier/ad packages such as Live Lock Screen / Glance / AppBox rather than core `com.motorola.*` UX services.
-- **Source:** [CleanYourTV docs](https://github.com/universal-debloater-alliance/universal-android-debloater-next-generation/issues/1301)
+- **Source:** [source reference](https://github.com/muntashirakon/android-debloat-list/blob/master/google.json)
 
 ### Nothing OS Glyph Interface, Essential Notifications, or widgets broken after debloat
 
@@ -286,7 +286,7 @@ pm enable mitv.service"
 - **Fix steps:**
   - Run `adb shell pm list packages -d --user 0 | grep -i nothing` and re-enable affected `com.nothing.*` packages with `pm enable --user 0`.
   - Reboot the phone to re-initialize the Glyph service.
-- **Source:** [CleanYourTV docs](https://github.com/nothing-developer-programme/glyph-developer-kit/issues/14)
+- **Source:** [source reference](https://github.com/nothing-developer-programme/glyph-developer-kit/issues/14)
 
 ### OnePlus / OPPO / Realme ADB permission errors, broken gestures, or delayed notifications
 
@@ -296,7 +296,7 @@ pm enable mitv.service"
   - In Settings > Developer options, enable 'Disable permission monitoring' (or 'USB debugging (Security settings)') before running ADB commands.
   - Re-enable stock launcher/system OPlus packages via `adb shell pm enable --user 0 <pkg>` if gestures or Settings crash.
   - Keep `com.oplus.battery` / core telephony services enabled to avoid notification failures.
-- **Source:** [CleanYourTV docs](https://gist.github.com/eusonlito/adf335aeac5815543e9b9f023f776893)
+- **Source:** [source reference](https://gist.github.com/eusonlito/adf335aeac5815543e9b9f023f776893)
 
 ### Sony Xperia Photography/Video Pro, Side Sense, or audio enhancements broken
 
@@ -305,7 +305,7 @@ pm enable mitv.service"
 - **Fix steps:**
   - Re-enable disabled `com.sonymobile.*` packages from your `rollback.sh` script.
   - If bootlooped, use Sony Xperia Companion Software Repair on a computer.
-- **Source:** [CleanYourTV docs](https://github.com/0x192/universal-android-debloater/issues/816)
+- **Source:** [source reference](https://github.com/0x192/universal-android-debloater/issues/816)
 
 ### Vivo / iQOO, Honor MagicOS, or ASUS Zenfone/ROG Phone feature breakage after debloat
 
@@ -314,7 +314,7 @@ pm enable mitv.service"
 - **Fix steps:**
   - Re-enable the affected OEM package via `adb shell pm enable --user 0 <pkg>` and reboot.
   - On Vivo/Honor, leave core security/system launcher services enabled and disable only ad stores (V-Appstore/Hot Apps/App Market).
-- **Source:** [CleanYourTV docs](https://github.com/bruceczk/honor-debloat)
+- **Source:** [source reference](https://xdaforums.com/t/debloat-with-adb-without-root.4316471)
 
 ## Ota
 
@@ -875,6 +875,18 @@ settings delete global
 ```
 - **Source:** [CleanYourTV docs](https://github.com/Gathin23/cleanyourtv/blob/main/docs/TROUBLESHOOTING.md#xiaomi-hyperos-3-the-power-key-does-nothing-and-music-stops-when-the-scr)
 
+## Tablet Fireos
+
+### Amazon Fire Tablet Fire OS 7/8 bootloop, OTA re-enabling ads, or launcher reset
+
+- **Brands:** amazon | **Platforms:** `fire_tablet`
+- **Cause:** Fire OS 7.3.2.2+ and Fire OS 8 restrict disabling `com.amazon.firelauncher` and OTA updater packages without root; disabling core WebView/account services breaks setup.
+- **Fix steps:**
+  - Use `adb shell pm enable --user 0 <pkg>` to restore any broken Fire OS system component.
+  - On Fire OS 7.3.2.2+ / Fire OS 8, use a launcher reroute workaround rather than force-disabling `com.amazon.firelauncher`.
+  - Back up enabled packages before applying Fire Toolbox presets.
+- **Source:** [source reference](https://github.com/vapork/fire-tablet-cleaner)
+
 ## Troubleshooting
 
 ### Settings freezes, then closes, in Accessibility
@@ -889,3 +901,26 @@ settings delete global
 pm clear com.google.android.tts'
 ```
 - **Source:** [CleanYourTV docs](https://github.com/Gathin23/cleanyourtv/blob/main/docs/TROUBLESHOOTING.md#settings-freezes-then-closes-in-accessibility)
+
+## Wearable Wearos
+
+### Wear OS smartwatch battery drain, broken Samsung Health, Google Wallet, or pairing after ADB debloat
+
+- **Brands:** samsung, google, wearos | **Platforms:** `wear_os`
+- **Cause:** Wearable companion services, Play Services wear bridge, or Samsung Health/Pay packages were disabled over wireless ADB.
+- **Fix steps:**
+  - Reconnect over Wi-Fi ADB (`adb connect <watch-ip>:<port>`) and re-enable disabled watch packages with `adb shell pm enable --user 0 <pkg>`.
+  - Never disable `com.google.android.gms`, `com.google.android.wearable.app`, or system UI/watchface host packages.
+  - Turn off ADB & Wireless Debugging immediately after finishing so the watch battery does not drain.
+- **Source:** [source reference](https://gist.github.com/okineadev/d7ad51168fd3b604566dc9dd65338d41)
+
+## Xr Quest
+
+### Meta Quest 2/3 Horizon OS store, Guardian, or system menu broken after ADB debloat
+
+- **Brands:** meta | **Platforms:** `quest_os`
+- **Cause:** Core Oculus/Meta Horizon shell, Guardian, or entitlement services were disabled via ADB.
+- **Fix steps:**
+  - Reconnect USB ADB and run `adb shell pm enable --user 0 <pkg>` on disabled `com.oculus.*` / `com.meta.*` packages.
+  - If stuck in a black screen, hold Power + Volume Down to open the USB Update / Bootloader menu and reboot or factory reset.
+- **Source:** [source reference](https://github.com/hemiize/quest-tools)

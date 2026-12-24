@@ -770,7 +770,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       inputSchema: {
         query: z.string().min(2).max(160).describe("Device, brand, or model number (e.g. 'LG webOS', 'Galaxy S24', 'TCL', 'iPhone')."),
         brand: z.string().max(60).optional(),
-        category: z.enum(["tv", "phone"]).optional(),
+        category: z.enum(["tv", "phone", "tablet", "wearable", "vr_handheld"]).optional(),
         limit: z.number().int().min(1).max(10).default(5),
       },
     },

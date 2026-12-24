@@ -15,6 +15,10 @@ data/phone_scraped_pages.jsonl
 data/phone_scraped_pages/
 data/phone_extracted_bundle.json
 data/phone_manuals_bundle.json
+data/bonus_raw_searches.jsonl
+data/bonus_scraped_pages.jsonl
+data/bonus_scraped_pages/
+data/bonus_extracted_bundle.json
 .DS_Store
 *.log
 .env

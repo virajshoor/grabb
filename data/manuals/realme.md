@@ -37,5 +37,5 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 - [User Manuals - realme (Global)](https://www.realme.com/global/support/user-manuals)
 - [User Manuals_Official realme Support](https://www.realme.com/in/support/user-manuals)
 - [How to factory reset a realme phone after backing up data?](https://c.realme.com/in/post-details/2104840654562639872) (2026-09-29)
+- [FAQs-Theme Studio](https://developer.huawei.com/consumer/en/doc/Tools-Guides/faq-0000001050147125)
 - [FAQ-After-sales service of realme official website](https://www.realme.com/eu/support/kw/doc/2051721)
-- [FAQ-After-sales service of realme official website](https://www.realme.com/global/support/kw/doc/2043776)

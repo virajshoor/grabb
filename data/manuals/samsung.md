@@ -299,7 +299,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - **Category:** TV | **Platform:** `tizen` | **Scope:** `samsung_tizen_tv`
 - **Official Manual / Guide:** [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
-- **ADB / Debug Notes:** No Android ADB on this platform — see Developer Mode steps above.
+- **ADB / Debug Notes:** No Android ADB on this platform — see Developer Mode / Privacy steps above.
 
 ### Developer Options & Debugging
 

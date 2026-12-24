@@ -5,7 +5,7 @@
 - **Brand:** realme
 - **Aliases:** Realme, Realme GT, Narzo
 - **Firmware families:** Android
-- **Summary counts:** 104 settled-safe · 22 conflict-flagged · 39 do-not-touch · 12 procedures
+- **Summary counts:** 95 settled-safe · 22 conflict-flagged · 39 do-not-touch · 12 procedures
 - **Manual & recovery guide:** [Realme UI (GT / Narzo) manual](../manuals/realme.md) · [Official doc](https://image05.realme.net/general/20220112/1641976929466.pdf)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (104)
+## Settled-Safe Packages (95)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.android.chrome` | 6 | `adb shell pm disable-user --user 0 com.android.chrome` | `adb shell pm enable --user 0 com.android.chrome` |
 | `com.coloros.gamespaceui` | 6 | `adb shell pm disable-user --user 0 com.coloros.gamespaceui` | `adb shell pm enable --user 0 com.coloros.gamespaceui` |
 | `com.oppo.market` | 6 | `adb shell pm disable-user --user 0 com.oppo.market` | `adb shell pm enable --user 0 com.oppo.market` |
 | `com.coloros.soundrecorder` | 5 | `adb shell pm disable-user --user 0 com.coloros.soundrecorder` | `adb shell pm enable --user 0 com.coloros.soundrecorder` |
@@ -35,12 +34,10 @@
 | `com.coloros.gamespace` | 4 | `adb shell pm disable-user --user 0 com.coloros.gamespace` | `adb shell pm enable --user 0 com.coloros.gamespace` |
 | `com.coloros.healthcheck` | 4 | `adb shell pm disable-user --user 0 com.coloros.healthcheck` | `adb shell pm enable --user 0 com.coloros.healthcheck` |
 | `com.coloros.securepay` | 4 | `adb shell pm disable-user --user 0 com.coloros.securepay` | `adb shell pm enable --user 0 com.coloros.securepay` |
-| `com.google.android.apps.photos` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
 | `com.google.android.calendar` | 4 | `adb shell pm disable-user --user 0 com.google.android.calendar` | `adb shell pm enable --user 0 com.google.android.calendar` |
 | `com.google.android.printservice.recommendation` | 4 | `adb shell pm disable-user --user 0 com.google.android.printservice.recommendation` | `adb shell pm enable --user 0 com.google.android.printservice.recommendation` |
 | `com.google.android.projection.gearhead` | 4 | `adb shell pm disable-user --user 0 com.google.android.projection.gearhead` | `adb shell pm enable --user 0 com.google.android.projection.gearhead` |
 | `com.google.android.tts` | 4 | `adb shell pm disable-user --user 0 com.google.android.tts` | `adb shell pm enable --user 0 com.google.android.tts` |
-| `com.google.ar.core` | 4 | `adb shell pm disable-user --user 0 com.google.ar.core` | `adb shell pm enable --user 0 com.google.ar.core` |
 | `com.nearme.browser` | 4 | `adb shell pm disable-user --user 0 com.nearme.browser` | `adb shell pm enable --user 0 com.nearme.browser` |
 | `com.android.backupconfirm` | 3 | `adb shell pm disable-user --user 0 com.android.backupconfirm` | `adb shell pm enable --user 0 com.android.backupconfirm` |
 | `com.android.bluetoothmidiservice` | 3 | `adb shell pm disable-user --user 0 com.android.bluetoothmidiservice` | `adb shell pm enable --user 0 com.android.bluetoothmidiservice` |
@@ -57,10 +54,13 @@
 | `com.coloros.pictorial` | 3 | `adb shell pm disable-user --user 0 com.coloros.pictorial` | `adb shell pm enable --user 0 com.coloros.pictorial` |
 | `com.coloros.translate.engine` | 3 | `adb shell pm disable-user --user 0 com.coloros.translate.engine` | `adb shell pm enable --user 0 com.coloros.translate.engine` |
 | `com.coloros.widget.smallweather` | 3 | `adb shell pm disable-user --user 0 com.coloros.widget.smallweather` | `adb shell pm enable --user 0 com.coloros.widget.smallweather` |
-| `com.google.android.marvin.talkback` | 3 | `adb shell pm disable-user --user 0 com.google.android.marvin.talkback` | `adb shell pm enable --user 0 com.google.android.marvin.talkback` |
-| `com.google.android.music` | 3 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
+| `com.google.android.onetimeinitializer` | 3 | `adb shell pm disable-user --user 0 com.google.android.onetimeinitializer` | `adb shell pm enable --user 0 com.google.android.onetimeinitializer` |
+| `com.heytap.datamigration` | 3 | `adb shell pm disable-user --user 0 com.heytap.datamigration` | `adb shell pm enable --user 0 com.heytap.datamigration` |
+| `com.heytap.habit.analysis` | 3 | `adb shell pm disable-user --user 0 com.heytap.habit.analysis` | `adb shell pm enable --user 0 com.heytap.habit.analysis` |
+| `com.nearme.themestore` | 3 | `adb shell pm disable-user --user 0 com.nearme.themestore` | `adb shell pm enable --user 0 com.nearme.themestore` |
+| `com.opos.cs` | 3 | `adb shell pm disable-user --user 0 com.opos.cs` | `adb shell pm enable --user 0 com.opos.cs` |
 
-_Showing top 40 of 104. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 95. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (22)
 
@@ -133,11 +133,11 @@ _Showing top 40 of 104. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `android-generic-realme-ui-adb-disable` | `adb_disable` | Android 11, OriginOS 3, Realme UI 4.0 | `caution` | 53 | 21 | 2026-12-24 |
+| `android-generic-realme-ui-adb-disable` | `adb_disable` | Android 11, OriginOS 3, Realme UI 4.0 | `caution` | 51 | 23 | 2026-12-24 |
 | `android-generic-realme-ui-ad-telemetry-removal` | `ad_telemetry_removal` | unspecified | `caution` | 1 | 0 | 2026-12-24 |
 | `android-generic-realme-ui-ota-block` | `ota_block` | Android 11, Realme UI 4.0 | `safe` | 1 | 2 | 2026-12-24 |
 | `android-generic-realme-ui-rollback` | `rollback` | Android 11 | `caution` | 0 | 0 | 2026-12-24 |
-| `android-generic-realme-ui-adb-uninstall-user0` | `adb_uninstall_user0` | Android 11 | `conflict_flagged` | 204 | 25 | 2026-12-24 |
+| `android-generic-realme-ui-adb-uninstall-user0` | `adb_uninstall_user0` | Android 11 | `conflict_flagged` | 199 | 30 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |
 | `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 14, ColorOS 16, HyperOS 3 | `safe` | 3 | 0 | 2026-12-24 |
 | `android-generic-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10, Android 13, Android 14 | `safe` | 50 | 1 | 2026-12-24 |

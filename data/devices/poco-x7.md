@@ -5,7 +5,7 @@
 - **Brand:** xiaomi
 - **Aliases:** POCO X7 Pro, Pocophone X7
 - **Firmware families:** HyperOS, MIUI
-- **Summary counts:** 46 settled-safe · 27 conflict-flagged · 28 do-not-touch · 9 procedures
+- **Summary counts:** 42 settled-safe · 27 conflict-flagged · 28 do-not-touch · 9 procedures
 - **Manual & recovery guide:** [POCO X7 / X7 Pro manual](../manuals/xiaomi.md) · [Official doc](https://www.mi.com/ae-en/support/user-guide-pdf/poco-x7-pro/)
 
 ## Safety Rules
@@ -15,15 +15,13 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (46)
+## Settled-Safe Packages (42)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.google.android.apps.subscriptions.red` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.subscriptions.red` | `adb shell pm enable --user 0 com.google.android.apps.subscriptions.red` |
 | `com.miui.weather2` | 5 | `adb shell pm disable-user --user 0 com.miui.weather2` | `adb shell pm enable --user 0 com.miui.weather2` |
 | `com.android.browser` | 4 | `adb shell pm disable-user --user 0 com.android.browser` | `adb shell pm enable --user 0 com.android.browser` |
-| `com.google.android.apps.docs` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
-| `com.google.android.apps.photos` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
 | `com.miui.compass` | 4 | `adb shell pm disable-user --user 0 com.miui.compass` | `adb shell pm enable --user 0 com.miui.compass` |
 | `com.android.bookmarkprovider` | 3 | `adb shell pm disable-user --user 0 com.android.bookmarkprovider` | `adb shell pm enable --user 0 com.android.bookmarkprovider` |
 | `com.android.deskclock` | 3 | `adb shell pm disable-user --user 0 com.android.deskclock` | `adb shell pm enable --user 0 com.android.deskclock` |
@@ -46,9 +44,7 @@
 | `com.android.wallpapercropper` | 2 | `adb shell pm disable-user --user 0 com.android.wallpapercropper` | `adb shell pm enable --user 0 com.android.wallpapercropper` |
 | `com.google.android.apps.googleassistant` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.googleassistant` | `adb shell pm enable --user 0 com.google.android.apps.googleassistant` |
 | `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
-| `com.google.android.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
 | `com.google.android.tts` | 2 | `adb shell pm disable-user --user 0 com.google.android.tts` | `adb shell pm enable --user 0 com.google.android.tts` |
-| `com.google.ar.lens` | 2 | `adb shell pm disable-user --user 0 com.google.ar.lens` | `adb shell pm enable --user 0 com.google.ar.lens` |
 | `com.mi.global.shop` | 2 | `adb shell pm disable-user --user 0 com.mi.global.shop` | `adb shell pm enable --user 0 com.mi.global.shop` |
 | `com.mi.health` | 2 | `adb shell pm disable-user --user 0 com.mi.health` | `adb shell pm enable --user 0 com.mi.health` |
 | `com.mi.healthglobal` | 2 | `adb shell pm disable-user --user 0 com.mi.healthglobal` | `adb shell pm enable --user 0 com.mi.healthglobal` |
@@ -59,8 +55,12 @@
 | `com.miui.phrase` | 2 | `adb shell pm disable-user --user 0 com.miui.phrase` | `adb shell pm enable --user 0 com.miui.phrase` |
 | `com.miui.system` | 2 | `adb shell pm disable-user --user 0 com.miui.system` | `adb shell pm enable --user 0 com.miui.system` |
 | `com.miui.systemui.carriers.overlay` | 2 | `adb shell pm disable-user --user 0 com.miui.systemui.carriers.overlay` | `adb shell pm enable --user 0 com.miui.systemui.carriers.overlay` |
+| `com.miui.userguide` | 2 | `adb shell pm disable-user --user 0 com.miui.userguide` | `adb shell pm enable --user 0 com.miui.userguide` |
+| `com.sohu.inputmethod.sogou.xiaomi` | 2 | `adb shell pm disable-user --user 0 com.sohu.inputmethod.sogou.xiaomi` | `adb shell pm enable --user 0 com.sohu.inputmethod.sogou.xiaomi` |
+| `com.xiaomi.gamecenter.sdk.service` | 2 | `adb shell pm disable-user --user 0 com.xiaomi.gamecenter.sdk.service` | `adb shell pm enable --user 0 com.xiaomi.gamecenter.sdk.service` |
+| `com.xiaomi.migameservice` | 2 | `adb shell pm disable-user --user 0 com.xiaomi.migameservice` | `adb shell pm enable --user 0 com.xiaomi.migameservice` |
 
-_Showing top 40 of 46. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 42. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (27)
 
@@ -131,12 +131,12 @@ _Showing top 40 of 46. Query `data/grabb.db` or use MCP tool `get_verified_proce
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `xiaomi-hyperos-poco-x7-adb-disable` | `adb_disable` | HyperOS 2, HyperOS 2.0 | `caution` | 60 | 30 | 2026-12-24 |
+| `xiaomi-hyperos-poco-x7-adb-disable` | `adb_disable` | HyperOS 2, HyperOS 2.0 | `caution` | 59 | 31 | 2026-12-24 |
 | `xiaomi-hyperos-poco-x7-launcher-replace` | `launcher_replace` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-24 |
 | `xiaomi-hyperos-poco-x7-rollback` | `rollback` | HyperOS 2.0 | `do_not_touch` | 0 | 5 | 2026-12-24 |
 | `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 6 | 6 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 29 | 17 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 212 | 58 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 207 | 63 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 28 | 18 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |
 | `xiaomi-hyperos-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 4 | 2026-12-23 |

@@ -1,0 +1,897 @@
+{
+  "curated_at": "2026-12-24T11:24:48.289357+00:00",
+  "stats": {
+    "input": 158,
+    "eligible": 74,
+    "kept": 37,
+    "dropped": 121,
+    "drop_reasons": {
+      "excluded domain": 38,
+      "low signal": 40,
+      "non-repository": 1,
+      "binary pdf": 1,
+      "generic XDA": 4,
+      "page cap": 37
+    },
+    "min_pages": 20,
+    "max_pages": 37,
+    "shortfall": 0
+  },
+  "urls": [
+    {
+      "canonical_url": "https://gist.github.com/lucataco/7c303b443934008a9031a55cfca552ec",
+      "url": "https://gist.github.com/lucataco/7c303b443934008a9031a55cfca552ec",
+      "domain": "gist.github.com",
+      "published_at": "2026-10-18T00:00:00.000Z",
+      "title": "webos-debloat: reversible debloat for rooted LG webOS TVs ...",
+      "description": "Homebrew Channel's telnet is an unauthenticated root shell open to your whole network. Once you're set up, enable SSH with a key in Homebrew Channel's settings and turn...",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "score": 74,
+      "signal_tags": [
+        "failure",
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 1
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/page-7",
+      "url": "https://xdaforums.com/t/galaxy-watch-6-7-adb-debloat-connecting.4613093/page-7",
+      "domain": "xdaforums.com",
+      "published_at": "2023-08-05T00:00:00.000Z",
+      "title": "General - Galaxy watch 6 & 7 ADB debloat & connecting | Page ...",
+      "description": "I selectively disable packages and while on the galaxy watch 4 I used to have never gave me issues, my GW7 has stopped notifying me of phone calls. I have a Pixel 8, and...",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "score": 70,
+      "signal_tags": [
+        "failure",
+        "technical"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 2
+    },
+    {
+      "canonical_url": "https://developer.android.com/training/wearables/get-started/debug-wifi",
+      "url": "https://developer.android.com/training/wearables/get-started/debug-wifi",
+      "domain": "developer.android.com",
+      "published_at": "2026-09-08T00:00:00.000Z",
+      "title": "Debug Wear OS over Wi-Fi | Android Developers",
+      "description": "Debug Wear OS over Wi-Fi | Android Developers > Enable wireless debugging  ## Enable wireless debugging  1. [Enable developer options](https://developer.android.com/studio/debug/dev-options#enable) on your watch. 2. On the watch, open **Settings** and navigate to **Developer options**. 3. Enable **ADB debugging**. 4. Enable **Wireless debugging**.     In the dialog that appears, select **Allow** or **Always allow on this    network** to confirm.",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        19
+      ],
+      "score": 68,
+      "signal_tags": [
+        "failure",
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 3
+    },
+    {
+      "canonical_url": "https://github.com/hemiize/quest-tools",
+      "url": "https://github.com/Hemiize/quest-tools",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "Take back control of your Meta Quest 3 / 3S. - GitHub",
+      "description": "Take back control of your Meta Quest 3 / 3S. Debloat, kill telemetry, tune performance, back up save games and settings — from a fast, good-looking terminal UI. Every...",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "score": 68,
+      "signal_tags": [
+        "failure",
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 4
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/debloat-with-adb-without-root.4316471",
+      "url": "https://xdaforums.com/t/debloat-with-adb-without-root.4316471",
+      "domain": "xdaforums.com",
+      "published_at": "2021-08-07T00:00:00.000Z",
+      "title": "How To Guide - Debloat with ADB without Root | XDA Forums",
+      "description": "As I stated in the OP, I ran this script on my own phone which is my daily driver, and I have not had any issues at all. On the contrary, I noticed slightly better...",
+      "devices": [
+        "ASUS Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7
+      ],
+      "score": 68,
+      "signal_tags": [
+        "failure",
+        "technical"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 5
+    },
+    {
+      "canonical_url": "https://debloattv.com/samsung-tv-debloat",
+      "url": "https://debloattv.com/samsung-tv-debloat",
+      "domain": "debloattv.com",
+      "published_at": "2026-11-02T00:00:00.000Z",
+      "title": "Samsung TV Debloat (Tizen): Remove Ads & Bloatware",
+      "description": "Short answer: delete the apps Samsung lets you delete, turn off Viewing Information Services and the ad settings, block ad servers with DNS, and optionally add an ad-free...",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "score": 66,
+      "signal_tags": [
+        "failure",
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 6
+    },
+    {
+      "canonical_url": "https://gist.github.com/okineadev/d7ad51168fd3b604566dc9dd65338d41",
+      "url": "https://gist.github.com/okineadev/d7ad51168fd3b604566dc9dd65338d41",
+      "domain": "gist.github.com",
+      "published_at": "2026-03-01T00:00:00.000Z",
+      "title": "⌚ Galaxy Watch7 Debloating script · GitHub",
+      "description": "⌚ Galaxy Watch7 Debloating script. GitHub Gist: instantly share code, notes, and snippets.",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17
+      ],
+      "score": 62,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 7
+    },
+    {
+      "canonical_url": "https://github.com/akshayskhurd/lg-webos-root-debloat",
+      "url": "https://github.com/akshayskhurd/lg-webos-root-debloat",
+      "domain": "github.com",
+      "published_at": "2026-10-25T00:00:00.000Z",
+      "title": "GitHub - akshayskhurd/lg-webos-root-debloat: LG webOS TV ...",
+      "description": "This guide helps you: Gain persistent root access via the Developer Mode faultmanager exploit. Install webOS Homebrew Channel for homebrew apps and tweaks. Apply a 100%...",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "score": 62,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 8
+    },
+    {
+      "canonical_url": "https://xda-developers.com/tag/bloatware",
+      "url": "https://xda-developers.com/tag/bloatware",
+      "domain": "xda-developers.com",
+      "published_at": "2026-10-07T00:00:00.000Z",
+      "title": "bloatware | XDA",
+      "description": "Do you hate the bloatware or pre-installed apps on your Android device? Here's how you can remove them using Universal Android Debloater.",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "score": 62,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 9
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/debloating-and-maximizing-battery-life-for-almost-any-galaxy-watch.4757355",
+      "url": "https://xdaforums.com/t/debloating-and-maximizing-battery-life-for-almost-any-galaxy-watch.4757355",
+      "domain": "xdaforums.com",
+      "published_at": "2025-08-31T00:00:00.000Z",
+      "title": "Question - Debloating and maximizing battery life for almost ...",
+      "description": "buy a normal watch or a band at this point. You basically wear a dumbwatch after all those adb commands, but its still a W guide looking how much work was put into it",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        18
+      ],
+      "score": 62,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 10
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/galaxy-s25-bloatwares-list.4778229",
+      "url": "https://xdaforums.com/t/galaxy-s25-bloatwares-list.4778229",
+      "domain": "xdaforums.com",
+      "published_at": "2026-02-08T00:00:00.000Z",
+      "title": "Question - Galaxy S25 Bloatwares list? | XDA Forums",
+      "description": "Hey, I have a Galaxy S25 EUX running One UI 8.0, I searched the forum for a list of bloatware that I can safely uninstall manually using ADB, but haven't found any topic...",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "score": 62,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 11
+    },
+    {
+      "canonical_url": "https://github.com/vencut18/wearos-safe-debloat",
+      "url": "https://github.com/vencut18/wearos-safe-debloat",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - vencut18/wearos-safe-debloat: Safe, reversible ADB ...",
+      "description": "A safe, reversible, zero-uninstall ADB toolkit to audit and declutter Samsung Galaxy Watch / Wear OS smartwatches for better battery life and smoother performance.",
+      "devices": [
+        "Wear OS Smartwatch"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        17,
+        18
+      ],
+      "score": 61,
+      "signal_tags": [
+        "technical",
+        "cross_query"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 12
+    },
+    {
+      "canonical_url": "https://reddit.com/r/huawei/comments/l3j3oe",
+      "url": "https://reddit.com/r/huawei/comments/l3j3oe",
+      "domain": "reddit.com",
+      "published_at": "unknown",
+      "title": "EMUI 11 Complete Debloating Guide & Bloatware List : r/Huawei",
+      "description": "This de-bloating guide will help you start using EMUI 11 as clean as possible. Please list packages in the comments section that you know is a bloatware and I didn't...",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "score": 61,
+      "signal_tags": [
+        "technical",
+        "priority_subreddit"
+      ],
+      "source_tier": "tier1_reddit",
+      "rank": 13
+    },
+    {
+      "canonical_url": "https://github.com/hesamsamani/meta-quest-3-debloater",
+      "url": "https://github.com/Hesamsamani/meta-quest-3-debloater",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "Meta Quest 3 Debloater & Privacy Manager - GitHub",
+      "description": "Safe, 100% Reversible ADB Debloating, Telemetry Control, and Horizon OS Tweaks for Meta Quest 3 / 3S / 2. Disable Horizon Worlds bloat, advertising IDs, background...",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "score": 60,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 14
+    },
+    {
+      "canonical_url": "https://github.com/muntashirakon/android-debloat-list/blob/master/google.json",
+      "url": "https://github.com/MuntashirAkon/android-debloat-list/blob/master/google.json",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "android-debloat-list/google.json at master · MuntashirAkon ...",
+      "description": "A comprehensive list of apps for debloating Android with suggestions and vulnerabilities, based on but independent of UAD-NG project. - android-debloat-list/google.json...",
+      "devices": [
+        "Google Pixel"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        13
+      ],
+      "score": 60,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 15
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/guide-list-of-bloatware-on-emui-12-debloater-debloat-safe-to-remove-crap-system-apps.4567991",
+      "url": "https://xdaforums.com/t/guide-list-of-bloatware-on-emui-12-debloater-debloat-safe-to-remove-crap-system-apps.4567991",
+      "domain": "xdaforums.com",
+      "published_at": "2023-03-22T00:00:00.000Z",
+      "title": "[GUIDE] list of bloatware on EMUI 12 debloater debloat safe ...",
+      "description": "This de-bloating guide will help you start using EMUI 11 as clean as possible. Please list packages in the comments section that you know is a bloatware and I didn't...",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "score": 60,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 16
+    },
+    {
+      "canonical_url": "https://xdaforums.com/tags/redmagic",
+      "url": "https://xdaforums.com/tags/redmagic",
+      "domain": "xdaforums.com",
+      "published_at": "2026-08-24T00:00:00.000Z",
+      "title": "redmagic - XDA Forums",
+      "description": "I've been trying to debloat my new Redmagic 10 Pro android phone. Used shizuku with another app (red trash bin logo, don't record the name) to uninstall system apps.",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "score": 60,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 17
+    },
+    {
+      "canonical_url": "https://reddit.com/r/huawei/comments/10vkv2w",
+      "url": "https://reddit.com/r/huawei/comments/10vkv2w",
+      "domain": "reddit.com",
+      "published_at": "unknown",
+      "title": "Debloating HarmonyOS : r/Huawei - Reddit",
+      "description": "As you probably know huawei devices can't be rooted anymore so debloating can be done trough adb or using something that disables the unwanted apps. I did it using an...",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "score": 59,
+      "signal_tags": [
+        "technical",
+        "priority_subreddit"
+      ],
+      "source_tier": "tier1_reddit",
+      "rank": 18
+    },
+    {
+      "canonical_url": "https://reddit.com/r/oculusquest/comments/lgvgcj",
+      "url": "https://reddit.com/r/oculusquest/comments/lgvgcj",
+      "domain": "reddit.com",
+      "published_at": "unknown",
+      "title": "Can no longer disable telemetry with adb commands ... - Reddit",
+      "description": "Stay up to date with the latest news, packages, and meta information relating to the Python programming language. If you have something to teach others post here.",
+      "devices": [
+        "Meta Quest"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        21
+      ],
+      "score": 59,
+      "signal_tags": [
+        "technical",
+        "priority_subreddit"
+      ],
+      "source_tier": "tier1_reddit",
+      "rank": 19
+    },
+    {
+      "canonical_url": "https://github.com/jayvialv/universally_detox/blob/main/Huawei.sh",
+      "url": "https://github.com/jayvialv/universally_detox/blob/main/Huawei.sh",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "universally_detox/Huawei.sh at main · jayvialv ... - GitHub",
+      "description": "# It's a proprietary app based on the AOSP package called com.android.keyguard. That's not clever at all.",
+      "devices": [
+        "Huawei Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        10
+      ],
+      "score": 58,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 20
+    },
+    {
+      "canonical_url": "https://github.com/samsung-galaxy-debloat/.github",
+      "url": "https://github.com/Samsung-Galaxy-Debloat/.github",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - Samsung-Galaxy-Debloat/.github: Samsung Galaxy ...",
+      "description": "Samsung Galaxy Debloat is a debloat package list for Android. A Galaxy-specific debloat list tuned for One UI: removes duplicate Samsung apps and Bixby extras without...",
+      "devices": [
+        "Samsung Galaxy S25"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        8
+      ],
+      "score": 58,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 21
+    },
+    {
+      "canonical_url": "https://github.com/zarsnik/tb-debloater",
+      "url": "https://github.com/Zarsnik/tb-debloater",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - Zarsnik/tb-debloater: Disable all the Lenovo tablet ...",
+      "description": "Disable all the Lenovo tablet bloatware come pre-installed - Zarsnik/tb-debloater",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "score": 58,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 22
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/tb-debloater-personalised-debloating-script-for-lenovo-tab-devices-tested-tb-8504f.3960893",
+      "url": "https://xdaforums.com/t/tb-debloater-personalised-debloating-script-for-lenovo-tab-devices-tested-tb-8504f.3960893",
+      "domain": "xdaforums.com",
+      "published_at": "2019-08-26T00:00:00.000Z",
+      "title": "tb-debloater, personalised debloating script for lenovo tab ...",
+      "description": "YoMarshMellow's script uninstalls 36 bloatware applications. This script only was tested on TB-8504F, could work on other TB models. Root is not required for this script,...",
+      "devices": [
+        "Android Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        20
+      ],
+      "score": 58,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 23
+    },
+    {
+      "canonical_url": "https://reddit.com/r/samsung/comments/15p9gkw",
+      "url": "https://reddit.com/r/samsung/comments/15p9gkw",
+      "domain": "reddit.com",
+      "published_at": "unknown",
+      "title": "TizenTV bloatware uninstall guide : r/samsung - Reddit",
+      "description": "Just did a bunch of research on this since all the preloaded apps filled up my TV's internal memory and nothing can update because of that. Anyway, it looks like in the...",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "score": 57,
+      "signal_tags": [
+        "technical",
+        "priority_subreddit"
+      ],
+      "source_tier": "tier1_reddit",
+      "rank": 24
+    },
+    {
+      "canonical_url": "https://github.com/alioun/samsung-tv-debloat",
+      "url": "https://github.com/Alioun/samsung-tv-debloat",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - Alioun/samsung-tv-debloat: Debloat a Samsung Tizen ...",
+      "description": "Debloat a Samsung TV: no home-screen ads, telemetry off, Samsung bloat removed, a launcher that boots straight to your apps, more free RAM. Reversible. Works on most...",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "score": 56,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 25
+    },
+    {
+      "canonical_url": "https://github.com/christitustech/lg-debloat",
+      "url": "https://github.com/ChrisTitusTech/lg-debloat",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - ChrisTitusTech/lg-debloat: Debloat LG WebOS 2+ TVs",
+      "description": "Follow the prompts to configure prisoner on port 9922, enable Key Server in the TV app, and enter the TV passphrase directly into the LG CLI. See LG's setup instructions.",
+      "devices": [
+        "LG webOS TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        5
+      ],
+      "score": 56,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 26
+    },
+    {
+      "canonical_url": "https://github.com/doganm95/red-magic",
+      "url": "https://github.com/DoganM95/Red-Magic",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - DoganM95/Red-Magic: Red Magic Series rooting guide ...",
+      "description": "This is a root/flash/unbrick guide for Nubia devices i have laying around and comes with absolutely no warranty. The steps are partially tested, partially recreated from...",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "score": 56,
+      "signal_tags": [
+        "failure"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 27
+    },
+    {
+      "canonical_url": "https://github.com/ramosand/samsung-debloat",
+      "url": "https://github.com/ramosand/samsung-debloat",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "Samsung Smart TV (Tizen) Debloat & Optimization Kit - GitHub",
+      "description": "A practical, 3-layer toolkit to speed up Samsung Smart TVs running Tizen OS by disabling tracking/ACR, blocking UI ads via DNS, and uninstalling heavy native background...",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "score": 56,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 28
+    },
+    {
+      "canonical_url": "https://github.com/vapork/fire-tablet-cleaner",
+      "url": "https://github.com/vapork/fire-tablet-cleaner",
+      "domain": "github.com",
+      "published_at": "unknown",
+      "title": "GitHub - vapork/fire-tablet-cleaner: Permanent debloating, ad ...",
+      "description": "Permanent debloating, ad removal, OTA quarantine, and AOT speed compilation for Amazon Fire Tablets (Fire OS 7 / 8) that survives reboots and self-healing sweeps.",
+      "devices": [
+        "Amazon Fire Tablet"
+      ],
+      "sections": [
+        "Tablets, Wearables & XR"
+      ],
+      "query_numbers": [
+        15
+      ],
+      "score": 56,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_github",
+      "rank": 29
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/2022-07-03-v0-5-1-universal-android-debloater.4069209",
+      "url": "https://xdaforums.com/t/2022-07-03-v0-5-1-universal-android-debloater.4069209",
+      "domain": "xdaforums.com",
+      "published_at": "2020-03-19T00:00:00.000Z",
+      "title": "[2022-07-03] [v0.5.1] Universal Android Debloater - XDA Forums",
+      "description": "Packages are as well documented as possible in order to provide a better understanding of what you can delete or not. The worst thing which could happen is removing an...",
+      "devices": [
+        "Fairphone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        12
+      ],
+      "score": 56,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 30
+    },
+    {
+      "canonical_url": "https://xdaforums.com/t/updated-debloat-script-without-root-and-f-droids-apps-install-script.4601471",
+      "url": "https://xdaforums.com/t/updated-debloat-script-without-root-and-f-droids-apps-install-script.4601471",
+      "domain": "xdaforums.com",
+      "published_at": "2023-07-01T00:00:00.000Z",
+      "title": "How To Guide - Updated debloat script without root and F ...",
+      "description": "While you wait for Asus to unlock our device's bootloader, here you have an script to remove some packages from our Zenfone 8 and install desired ones from F-Droid.",
+      "devices": [
+        "ASUS Phone"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        7
+      ],
+      "score": 56,
+      "signal_tags": [
+        "technical"
+      ],
+      "source_tier": "tier1_xda",
+      "rank": 31
+    },
+    {
+      "canonical_url": "https://velmo.one/guides/debloat-samsung-tv",
+      "url": "https://velmo.one/guides/debloat-samsung-tv",
+      "domain": "velmo.one",
+      "published_at": "2026-10-21T00:00:00.000Z",
+      "title": "Debloat a Samsung TV: what Tizen allows, and what it doesn’t",
+      "description": "Android TVs can be cleaned up over ADB. Samsung’s Tizen has no such door: what Developer Mode really allows, and what you can do instead.",
+      "devices": [
+        "Samsung Tizen TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        6
+      ],
+      "score": 54,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 32
+    },
+    {
+      "canonical_url": "https://cleanyourtv.tools/tutorials/hisense-vidaa",
+      "url": "https://cleanyourtv.tools/tutorials/hisense-vidaa",
+      "domain": "cleanyourtv.tools",
+      "published_at": "2026-10-31T00:00:00.000Z",
+      "title": "Clean Your TV Hisense: Turn Off ACR on VIDAA and Limit Ads",
+      "description": "Clean Your TV Hisense owners: check your system first. Google TV sets can be debloated. On VIDAA you can turn off ACR on VIDAA and personalized ads.",
+      "devices": [
+        "Hisense VIDAA TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        3
+      ],
+      "score": 52,
+      "signal_tags": [
+        "technical",
+        "recent"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 33
+    },
+    {
+      "canonical_url": "https://support.roku.com/article/manage-ad-preferences",
+      "url": "https://support.roku.com/article/manage-ad-preferences",
+      "domain": "support.roku.com",
+      "published_at": "2026-06-18T00:00:00.000Z",
+      "title": "How to manage ad preferences | Official Roku Support",
+      "description": "Learn how to manage ad preferences on your Roku device. Opt out of content categories, hide specific ads, and adjust your settings in the privacy menu.",
+      "devices": [
+        "Roku TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        1
+      ],
+      "score": 52,
+      "signal_tags": [
+        "failure",
+        "recent"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 34
+    },
+    {
+      "canonical_url": "https://support.apple.com/guide/tv/adjust-privacy-settings-atvb66239fa1/tvos",
+      "url": "https://support.apple.com/guide/tv/adjust-privacy-settings-atvb66239fa1/tvos",
+      "domain": "support.apple.com",
+      "published_at": "unknown",
+      "title": "Adjust privacy settings on Apple TV 4K - Apple Support",
+      "description": "You can configure Apple TV 4K to restrict access to data such as location and tracking, and you can set which apps get access to your photos, Bluetooth devices, or Apple...",
+      "devices": [
+        "Apple TV 4K"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        4
+      ],
+      "score": 46,
+      "signal_tags": [
+        "failure"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 35
+    },
+    {
+      "canonical_url": "https://vizio.com/en/terms/privacy-policy/ads-and-privacy-faq",
+      "url": "https://vizio.com/en/terms/privacy-policy/ads-and-privacy-faq",
+      "domain": "vizio.com",
+      "published_at": "unknown",
+      "title": "Ads & Privacy FAQ - VIZIO",
+      "description": "How do I opt in or opt out of the Viewing Data program?: If you have opted into Viewing Data, you may opt out at any time in the Settings menu of your VIZIO OS product.",
+      "devices": [
+        "Vizio SmartCast TV"
+      ],
+      "sections": [
+        "More TVs"
+      ],
+      "query_numbers": [
+        2
+      ],
+      "score": 46,
+      "signal_tags": [
+        "failure"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 36
+    },
+    {
+      "canonical_url": "https://mkonic.github.io/redmagic-wiki/rm10pro/zte-family-toolbox",
+      "url": "https://mkonic.github.io/redmagic-wiki/rm10pro/zte-family-toolbox",
+      "domain": "mkonic.github.io",
+      "published_at": "2026-11-05T00:00:00.000Z",
+      "title": "ZTE Family Toolbox (中兴家族工具箱) | Red Magic Wiki",
+      "description": "Single-binary Windows tool that handles bootloader unlock, partition backup/restore, EDL operations, and no-BL root via KernelSU for the ZTE / Nubia family: Red Magic 10 ...",
+      "devices": [
+        "Nubia RedMagic"
+      ],
+      "sections": [
+        "More Phones"
+      ],
+      "query_numbers": [
+        11
+      ],
+      "score": 40,
+      "signal_tags": [
+        "recent"
+      ],
+      "source_tier": "tier2_specialist_blog",
+      "rank": 37
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 - **Brand:** thomson
 - **Aliases:** Thomson Smart TV, Thomson Google TV, Realtek RTD2841A, Realtek rtd6748, Thomson_4K_RATV3, thomson 43rt1055, thomson 65qg7c14, thomson atv r1, thomson t32rtl6000
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 144 settled-safe · 76 conflict-flagged · 63 do-not-touch · 7 procedures · 4 tested CleanYourTV models
+- **Summary counts:** 141 settled-safe · 76 conflict-flagged · 63 do-not-touch · 7 procedures · 4 tested CleanYourTV models
 - **Manual & recovery guide:** [Thomson Android TV manual](../manuals/thomson.md) · [Official doc](https://support.google.com/googletv/answer/12360626?hl=en)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (144)
+## Settled-Safe Packages (141)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.facebook.system` | 3 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.tvtutorials` | 3 | `adb shell pm disable-user --user 0 com.google.android.tvtutorials` | `adb shell pm enable --user 0 com.google.android.tvtutorials` |
 
-_Showing top 40 of 144. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 141. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (76)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 144. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

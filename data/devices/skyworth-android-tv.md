@@ -5,7 +5,7 @@
 - **Brand:** skyworth
 - **Aliases:** Skyworth TV, Skyworth Google TV, 1 GB, Amlogic HP46B, HiSilicon Hi3751V350, METZ 2K TV, MediaTek MT5886, MediaTek m5621, MediaTek m7332, SW4H_FF, Skyworth RG_HS352, Skyworth SW3H_ATV, Skyworth SW3_ATV, Skyworth SW6H, byintek t5 max, byintek u4, gadnic proj100w, kodak 55ca0909
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 171 settled-safe · 80 conflict-flagged · 86 do-not-touch · 7 procedures · 30 tested CleanYourTV models
+- **Summary counts:** 168 settled-safe · 80 conflict-flagged · 86 do-not-touch · 7 procedures · 30 tested CleanYourTV models
 - **Manual & recovery guide:** [Skyworth / Coocaa Android TV manual](../manuals/skyworth.md) · [Official doc](https://coocaa.eu/support/downloads/user-manuals-1)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (171)
+## Settled-Safe Packages (168)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -60,7 +60,7 @@
 | `com.zeasn.services.general` | 7 | `adb shell pm disable-user --user 0 com.zeasn.services.general` | `adb shell pm enable --user 0 com.zeasn.services.general` |
 | `com.android.egg` | 6 | `adb shell pm disable-user --user 0 com.android.egg` | `adb shell pm enable --user 0 com.android.egg` |
 
-_Showing top 40 of 171. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 168. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (80)
 
@@ -145,6 +145,6 @@ _Showing top 40 of 171. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
 | `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 286 | 58 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

@@ -47,3 +47,31 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 - [Hisense Support Homepage / Browse FAQs, Manuals, Find Parts ...](https://www.hisense.com/us/en/support)
 - [Help Guides - Hisense](https://uk.hisense.com/help-guides)
 - [TV Support - Hisense USA](https://www.hisense.com/us/en/support/tv)
+
+## Hisense VIDAA TV
+
+- **Category:** TV | **Platform:** `vidaa` | **Scope:** `hisense_vidaa_tv`
+- **Official Manual / Guide:** [Hisense Support Homepage / Browse FAQs, Manuals, Find Parts ...](https://www.hisense.com/us/en/support)
+- **ADB / Debug Notes:** No Android ADB on this platform — see Developer Mode / Privacy steps above.
+
+### Developer Options & Debugging
+
+1. Hisense VIDAA TVs run Linux/VIDAA U (not Android TV) and do not support Android ADB.
+2. Disable ACR / Enhanced Viewing and ad personalization under Settings > System / Support > Privacy & Terms.
+3. Use router-level DNS blocking for ad/telemetry domains if desired; avoid modifying service menu calibration values.
+
+### Factory Reset
+
+1. Software reset: Settings > Support > Reset to Factory Default (default PIN is usually 0000).
+
+### Recovery / Fastboot / Hardware Reset
+
+1. Unplug AC power for 60 seconds for cold boot; firmware recovery uses an official Hisense USB image per model serial.
+
+### Sources
+
+- [Hisense Support Homepage / Browse FAQs, Manuals, Find Parts ...](https://www.hisense.com/us/en/support)
+- [Hisense TV privacy settings: how to turn off ACR and ads ...](https://optoutof.com/tv/hisense/settings/)
+- [I stopped my smart TV from tracking everything by changing ...](https://www.xda-developers.com/i-stopped-my-smart-tv-from-tracking-everything-by-changing-this-one-setting/) (2026-01-19)
+- [Clean Your TV Hisense: Turn Off ACR on VIDAA and Limit Ads](https://cleanyourtv.tools/tutorials/hisense-vidaa/) (2026-10-31)
+- [How to stop tracking on a Hisense TV - dormant.tv](https://dormant.tv/guides/tv-tracking-hisense)

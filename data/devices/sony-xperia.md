@@ -5,7 +5,7 @@
 - **Brand:** sony
 - **Aliases:** Xperia, Xperia 1, Xperia 5, Xperia 10, Xperia 1 VI, Xperia 5 V, Xperia 10 VI
 - **Firmware families:** Android, Android 14, Android 15
-- **Summary counts:** 18 settled-safe · 7 conflict-flagged · 38 do-not-touch · 10 procedures
+- **Summary counts:** 15 settled-safe · 7 conflict-flagged · 38 do-not-touch · 10 procedures
 - **Manual & recovery guide:** [Sony Xperia manual](../manuals/sony.md) · [Official doc](https://www.sony.com/electronics/support/res/manuals/F132/45366d0a12548be88ac539270872b6ad/F1321001M.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (18)
+## Settled-Safe Packages (15)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -25,15 +25,12 @@
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.apps.googleassistant` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.googleassistant` | `adb shell pm enable --user 0 com.google.android.apps.googleassistant` |
 | `com.google.android.apps.wellbeing` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.wellbeing` | `adb shell pm enable --user 0 com.google.android.apps.wellbeing` |
-| `com.google.android.youtube` | 2 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
-| `com.google.ar.core` | 2 | `adb shell pm disable-user --user 0 com.google.ar.core` | `adb shell pm enable --user 0 com.google.ar.core` |
 | `com.linkedin.android` | 2 | `adb shell pm disable-user --user 0 com.linkedin.android` | `adb shell pm enable --user 0 com.linkedin.android` |
 | `com.android.dreams.basic` | 2 | `adb shell pm disable-user --user 0 com.android.dreams.basic` | `adb shell pm enable --user 0 com.android.dreams.basic` |
 | `com.baidu.input` | 2 | `adb shell pm disable-user --user 0 com.baidu.input` | `adb shell pm enable --user 0 com.baidu.input` |
 | `com.coloros.assistantscreen` | 2 | `adb shell pm disable-user --user 0 com.coloros.assistantscreen` | `adb shell pm enable --user 0 com.coloros.assistantscreen` |
 | `com.coloros.codebook` | 2 | `adb shell pm disable-user --user 0 com.coloros.codebook` | `adb shell pm enable --user 0 com.coloros.codebook` |
 | `com.coloros.video` | 2 | `adb shell pm disable-user --user 0 com.coloros.video` | `adb shell pm enable --user 0 com.coloros.video` |
-| `com.google.android.apps.docs` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
 | `com.heytap.browser` | 2 | `adb shell pm disable-user --user 0 com.heytap.browser` | `adb shell pm enable --user 0 com.heytap.browser` |
 | `com.heytap.pictorial` | 2 | `adb shell pm disable-user --user 0 com.heytap.pictorial` | `adb shell pm enable --user 0 com.heytap.pictorial` |
 | `com.oplus.appdetail` | 2 | `adb shell pm disable-user --user 0 com.oplus.appdetail` | `adb shell pm enable --user 0 com.oplus.appdetail` |
@@ -94,8 +91,8 @@
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `android-generic-sony-xperia-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 35 | 30 | 2026-12-24 |
-| `android-generic-sony-xperia-adb-uninstall-user0` | `adb_uninstall_user0` | Android 13 | `conflict_flagged` | 16 | 1 | 2026-12-24 |
+| `android-generic-sony-xperia-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `safe` | 32 | 33 | 2026-12-24 |
+| `android-generic-sony-xperia-adb-uninstall-user0` | `adb_uninstall_user0` | Android 13 | `conflict_flagged` | 14 | 3 | 2026-12-24 |
 | `android-generic-sony-xperia-ad-telemetry-removal` | `ad_telemetry_removal` | Android 13 | `safe` | 1 | 0 | 2026-12-24 |
 | `android-generic-all-adb-disable` | `adb_disable` | Android 12, Android 13, Android 15 | `safe` | 18 | 12 | 2026-12-24 |
 | `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | ColorOS 14, ColorOS 16, HyperOS 3 | `safe` | 3 | 0 | 2026-12-24 |
