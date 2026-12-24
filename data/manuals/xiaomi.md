@@ -8,7 +8,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `poco_f6`
 - **Official Manual / Guide:** [Generic User Guide for HyperOS - files.phonecompass.com](https://files.phonecompass.com/2026/03/xiaomi-poco-f6-manual.pdf)
-- **Support Page:** [https://manuals.plus/poco/f6-smartphone-manual.pdf](https://manuals.plus/poco/f6-smartphone-manual.pdf)
+- **Support Page:** [https://www.mi.com/global/support/user-guide-pdf/sk/poco-f6/](https://www.mi.com/global/support/user-guide-pdf/sk/poco-f6/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -28,13 +28,17 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 1. Recovery mode: power off, then hold Volume Up + Power until the Mi/Redmi/POCO logo appears.
 2. Fastboot mode: power off, then hold Volume Down + Power until FASTBOOT appears.
 
+### Known Quirks
+
+- Standard 7-tap build/OS version Developer Options unlock confirmed.
+
 ### Sources
 
+- [POCO F6 User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/sk/poco-f6/)
+- [POCO F6 User Guide / Xiaomi SG Official](https://www.mi.com/sg/support/user-guide-pdf/poco-f6/)
+- [CONTACT US - POCO Global](https://www.po.co/global/support/contact/)
 - [Generic User Guide for HyperOS - files.phonecompass.com](https://files.phonecompass.com/2026/03/xiaomi-poco-f6-manual.pdf)
 - [POCO F6 Smartphone User Guide - Manuals+](https://manuals.plus/poco/f6-smartphone-manual.pdf)
-- [Xiaomi Poco F6 Manual + PDF Download / Cellphones.ca](https://www.cellphones.ca/cell-phones/xiaomi-poco-f6/manual/)
-- [Poco F6 Manuals / ManualsLib](https://www.manualslib.com/products/Poco-F6-14458132.html)
-- [Install HyperOS on Xiaomi: Recovery & Fastboot Guide](https://sekin.in/how-to-download-and-install-hyperos-on-xiaomi-recovery-and-fastboot-guide/) (2026-08-10)
 
 ## POCO X6 / X6 Pro
 
@@ -63,15 +67,46 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ### Sources
 
 - [POCO X6 Pro 5G User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/lu/poco-x6-pro-5g-/)
-- [POCO X6 Pro 5G User Manual](https://manuals.plus/asin/B0CSDSZW3Q.pdf)
-- [POCO X6 Pro User Manual / User Guide / DeviceBeast.com](https://devicebeast.com/manuals/poco-x6-pro)
-- [POCO X6 Pro 5G User Manual](https://manuals.plus/asin/B0CSDSZW3Q)
-- [POCO X6 Pro 5G Manual - Read Online or Download PDF / Manualzz](https://manualzz.com/doc/html/75884900/mi-poco-x6-pro-5g-user-manual) (2020-07-08)
+- [POCO X6 Pro 5G User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/no/poco-x6-pro-5g/)
+- [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
+- [CONTACT US - POCO Global](https://www.po.co/global/support/contact/)
+- [POCO X6 Pro - POCO Global](https://www.po.co/global/product/poco-x6-pro/)
+
+## POCO X7 / X7 Pro
+
+- **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `poco_x7`
+- **Official Manual / Guide:** [POCO X7 Pro User Guide / Xiaomi AE Official](https://www.mi.com/ae-en/support/user-guide-pdf/poco-x7-pro/)
+- **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
+
+### Developer Options & Debugging
+
+1. Open Settings > About phone (or Detailed info and specs).
+2. Tap OS version / MIUI version 7 times to enable Developer options.
+3. Open Settings > Additional settings > Developer options and enable USB debugging.
+4. Connect via USB, approve the prompt (Xiaomi also shows a separate security confirmation), and disable debugging when done.
+
+### Factory Reset
+
+1. Software reset: Settings > About phone > Factory reset > Erase all data.
+2. Sign out of your Xiaomi account / Google account beforehand if you want to avoid activation prompts after reset.
+
+### Recovery / Fastboot / Hardware Reset
+
+1. Recovery mode: power off, then hold Volume Up + Power until the Mi/Redmi/POCO logo appears.
+2. Fastboot mode: power off, then hold Volume Down + Power until FASTBOOT appears.
+
+### Sources
+
+- [POCO X7 Pro User Guide / Xiaomi AE Official](https://www.mi.com/ae-en/support/user-guide-pdf/poco-x7-pro/)
+- [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
+- [Xiaomi POCO X7 Manual / ManualsLib](https://www.manualslib.com/guide/4036663/xiaomi-poco-x7-manual.html)
+- [Xiaomi POCO X7 Pro Smartphone User Manual](https://manuals.plus/asin/B0DKP5LQGP)
+- [XIAOMI POCO X7 Pro Smartphone User Manual](https://manuals.plus/asin/B0DP9R8ND3)
 
 ## Redmi 13C
 
 - **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `redmi_13c`
-- **Official Manual / Guide:** [How to perform Recovery mode on the REDMI 13C? - Xiaomi](https://www.mi.com/global/support/faq/details/KA-503662/)
+- **Official Manual / Guide:** [Redmi 13C User Guide / Xiaomi PH Official](https://www.mi.com/ph/support/user-guide-pdf/redmi-13c-/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -98,16 +133,16 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Redmi 13C User Guide / Xiaomi PH Official](https://www.mi.com/ph/support/user-guide-pdf/redmi-13c-/)
 - [How to perform Recovery mode on the REDMI 13C? - Xiaomi](https://www.mi.com/global/support/faq/details/KA-503662/)
 - [Redmi 13C User Manual - Download PDF & View Online / Manualzz](https://manualzz.com/doc/75884716/mi-redmi-13c-user-manual)
 - [Redmi 13C User Manual - Download & View Online / Manualzz](https://manualzz.com/doc/76901421/mi-redmi-13c-user-guide)
-- [User manual Xiaomi Redmi 13C (English - 166 pages)](https://www.manua.ls/xiaomi/redmi-13c/manual)
-- [Xiaomi Redmi 13C Recovery and Fastboot Mode](https://droidrecovery.com/xiaomi-redmi-13c-recovery-mode/)
 
 ## Redmi Note 13
 
 - **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `redmi_note_13`
-- **Official Manual / Guide:** [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
+- **Official Manual / Guide:** [xiaomi Redmi Note 13 Smartphone User Guide - Manuals+](https://manuals.plus/m/90c4ecc8ac2f1c368ed3ed70a0b509d97da4984aad962b2aadae9747048c1388_optim.pdf)
+- **Support Page:** [https://www.mi.com/ae-en/support/user-guide-pdf/redmi-note-13/](https://www.mi.com/ae-en/support/user-guide-pdf/redmi-note-13/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -134,17 +169,16 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Redmi Note 13 User Guide / Xiaomi AE Official](https://www.mi.com/ae-en/support/user-guide-pdf/redmi-note-13/)
+- [Redmi Note 13 5G User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/md/redmi-note-13-5g/)
 - [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
 - [How to perform various system-level operations by enabling ...](https://www.mi.com/global/support/faq/details/KA-114990/)
-- [Mi Redmi Note 13 - User manual](https://manualzz.com/manual/en/Mi/Redmi%2BNote%2B13/User%2Bmanual)
-- [XIAOMI REDMI NOTE 13 QUICK START MANUAL Pdf Download](https://www.manualslib.com/manual/3399298/Xiaomi-Redmi-Note-13.html)
-- [How to Access and Navigate Xiaomi HyperOS Recovery Mode](https://drfone.wondershare.com/android-xiaomi/how-to-enter-recovery-mode-xiaomi-hyperos.html)
 
 ## Redmi Note 14
 
 - **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `redmi_note_14`
 - **Official Manual / Guide:** [Xiaomi Redmi Note 14 & 14 Pro User Manual](https://manuals.plus/asin/B0FH757XBK.pdf)
-- **Support Page:** [https://www.mi.com/global/support/user-guide/](https://www.mi.com/global/support/user-guide/)
+- **Support Page:** [https://www.mi.com/global/support/user-guide-pdf/lv/redmi-note-14/](https://www.mi.com/global/support/user-guide-pdf/lv/redmi-note-14/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -166,16 +200,16 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Redmi Note 14 User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/lv/redmi-note-14/)
 - [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
 - [Xiaomi Redmi Note 14 & 14 Pro User Manual](https://manuals.plus/asin/B0FH757XBK.pdf)
-- [Xiaomi Redmi Note 14 User Manual / User Guide - devicebeast.com](https://devicebeast.com/phone-user-manual/redmi-note-14)
-- [Xiaomi Redmi Note 14 & 14 Pro User Manual](https://manuals.plus/asin/B0FH757XBK)
-- [User manual Xiaomi Redmi Note 14 (English - 12 pages)](https://www.manua.ls/xiaomi/redmi-note-14/manual)
+- [Xiaomi O7N Redmi Note 14 User Guide - Manuals+](https://manuals.plus/m/b4cac038681887da2e87f2453ca59d46bd83054e4f09509431a7d161f44f7dd2_optim.pdf)
 
 ## Xiaomi 14
 
 - **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `xiaomi_14`
-- **Official Manual / Guide:** [How to turn on USB debugging option in Mi phone? - Xiaomi](https://www.mi.com/global/support/article/KA-06515/)
+- **Official Manual / Guide:** [Generic User Guide for MIUI 14 - Xiaomi](https://alsgp0.fds.api.xiaomi.com/gl123/Generic%20User%20Guide%20for%20MIUI%2014/Generic%20User%20Guide%20for%20MIUI%2014.pdf)
+- **Support Page:** [https://www.mi.com/global/support/user-guide-pdf/by/xiaomi-14/](https://www.mi.com/global/support/user-guide-pdf/by/xiaomi-14/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -201,11 +235,44 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Xiaomi 14 User Guide / Xiaomi GLOBAL Official](https://www.mi.com/global/support/user-guide-pdf/by/xiaomi-14/)
+- [Xiaomi 14 User Guide / Xiaomi MY Official](https://www.mi.com/my/support/user-guide-pdf/xiaomi-14/)
 - [How to turn on USB debugging option in Mi phone? - Xiaomi](https://www.mi.com/global/support/article/KA-06515/)
-- [Xiaomi / Redmi · HyperOS 1: Developer options and USB ...](https://docs.hellovmos.com/en/guide/phones/xiaomi-hyperos1) (2026-10-29)
-- [How to Enable Developer Mode and USB Debugging on Xiaomi](https://drfone.wondershare.com/android-xiaomi/enable-use-developer-mode-xiaomi-usb-debugging.html)
-- [The Complete Guide to Enabling "Install via USB" on Xiaomi ...](https://note.com/gioro/n/nd5603e8418ed?hl=en) (2026-02-21)
-- [Install HyperOS on Xiaomi: Recovery & Fastboot Guide](https://sekin.in/how-to-download-and-install-hyperos-on-xiaomi-recovery-and-fastboot-guide/) (2026-08-10)
+- [Generic User Guide for MIUI 14 - Xiaomi](https://alsgp0.fds.api.xiaomi.com/gl123/Generic%20User%20Guide%20for%20MIUI%2014/Generic%20User%20Guide%20for%20MIUI%2014.pdf)
+- [User Guide - Xiaomi](https://alsgp0.fds.api.xiaomi.com/xiaomi-b2c-i18n-upload/user-guides/2de69adddfef30f44e31076d02776aa8.pdf)
+
+## Xiaomi 15
+
+- **Category:** PHONE | **Platform:** `xiaomi_hyperos` | **Scope:** `xiaomi_15`
+- **Official Manual / Guide:** [User Guide - Xiaomi](https://alsgp0.fds.api.xiaomi.com/xiaomi-b2c-i18n-upload/user-guides/2de69adddfef30f44e31076d02776aa8.pdf)
+- **Support Page:** [https://www.mi.com/ae-en/support/user-guide-pdf/xiaomi-15/](https://www.mi.com/ae-en/support/user-guide-pdf/xiaomi-15/)
+- **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
+
+### Developer Options & Debugging
+
+1. Open Settings > About phone (or Detailed info and specs).
+2. Tap OS version / MIUI version 7 times to enable Developer options.
+3. Open Settings > Additional settings > Developer options and enable USB debugging.
+4. Connect via USB, approve the prompt (Xiaomi also shows a separate security confirmation), and disable debugging when done.
+
+### Factory Reset
+
+1. Software reset: Settings > About phone > Factory reset > Erase all data.
+2. Sign out of your Xiaomi account / Google account beforehand if you want to avoid activation prompts after reset.
+3. Official support doc also documents Safe Mode troubleshooting prior to factory reset.
+
+### Recovery / Fastboot / Hardware Reset
+
+1. Recovery mode: power off, then hold Volume Up + Power until the Mi/Redmi/POCO logo appears.
+2. Fastboot mode: power off, then hold Volume Down + Power until FASTBOOT appears.
+
+### Sources
+
+- [Xiaomi 15 User Guide / Xiaomi AE Official](https://www.mi.com/ae-en/support/user-guide-pdf/xiaomi-15/)
+- [Support - User Guide / Xiaomi Global](https://www.mi.com/global/support/user-guide/)
+- [The system experiences abnormity after updating to ... - Xiaomi](https://www.mi.com/global/support/faq/details/KA-492672/)
+- [User Guide - Xiaomi](https://alsgp0.fds.api.xiaomi.com/xiaomi-b2c-i18n-upload/user-guides/2de69adddfef30f44e31076d02776aa8.pdf)
+- [Xiaomi 15 Smartphone User Manual](https://manuals.plus/asin/B0F3R4BC7Y)
 
 ## Xiaomi Mi Box S
 

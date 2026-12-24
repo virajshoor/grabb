@@ -5,7 +5,7 @@
 - **Brand:** haier
 - **Aliases:** Haier Smart TV, Haier Google TV, AQ9676EU, CANDYATVT56, DURAT32ISDB, HR9216EU, HR9676EUF, HRA962X2_2G_ALI6G_A, HRT51EUOL, HRT56EU, HaierATVT32DVB, LRM9633_ALI7H_A, MediaTek m7332, aqua matrixtv ee 50, candy android tv dvb, durabrand durat32isdb, haier android tv dvb2k, haier h32s80efx
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 185 settled-safe · 75 conflict-flagged · 63 do-not-touch · 7 procedures · 13 tested CleanYourTV models
+- **Summary counts:** 174 settled-safe · 75 conflict-flagged · 63 do-not-touch · 7 procedures · 13 tested CleanYourTV models
 - **Manual & recovery guide:** [Haier Android TV manual](../manuals/haier.md) · [Official doc](https://manuals.plus/haier/h43q80fux-television-smart-google-tv-manual.pdf)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (185)
+## Settled-Safe Packages (174)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 11 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.haierubic.usmartdevice` | 11 | `adb shell pm disable-user --user 0 com.haierubic.usmartdevice` | `adb shell pm enable --user 0 com.haierubic.usmartdevice` |
 | `com.haier.tvhousekeeper` | 10 | `adb shell pm disable-user --user 0 com.haier.tvhousekeeper` | `adb shell pm enable --user 0 com.haier.tvhousekeeper` |
 | `com.haier.apps` | 9 | `adb shell pm disable-user --user 0 com.haier.apps` | `adb shell pm enable --user 0 com.haier.apps` |
@@ -43,9 +42,7 @@
 | `com.yunos.music` | 2 | `adb shell pm disable-user --user 0 com.yunos.music` | `adb shell pm enable --user 0 com.yunos.music` |
 | `com.yunos.tv.edu` | 2 | `adb shell pm disable-user --user 0 com.yunos.tv.edu` | `adb shell pm enable --user 0 com.yunos.tv.edu` |
 | `tv.anoki.acr.controller` | 2 | `adb shell pm disable-user --user 0 tv.anoki.acr.controller` | `adb shell pm enable --user 0 tv.anoki.acr.controller` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
 | `com.android.providers.calendar` | 13 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
-| `com.android.cts.priv.ctsshim` | 12 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.cts.ctsshim` | 11 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
@@ -57,10 +54,13 @@
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
+| `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
+| `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
+| `com.htc.storeos` | 5 | `adb shell pm disable-user --user 0 com.htc.storeos` | `adb shell pm enable --user 0 com.htc.storeos` |
+| `com.mediatek.tv.freeviewplay` | 5 | `adb shell pm disable-user --user 0 com.mediatek.tv.freeviewplay` | `adb shell pm enable --user 0 com.mediatek.tv.freeviewplay` |
 
-_Showing top 40 of 185. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 174. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (75)
 
@@ -142,9 +142,9 @@ _Showing top 40 of 185. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `cytv-android-tv-haier-android-tv-adb-disable` | `adb_disable` | Android 13, Android TV 11, Android TV 14 | `conflict_flagged` | 67 | 29 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

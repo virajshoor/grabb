@@ -5,7 +5,7 @@
 - **Brand:** oneplus
 - **Aliases:** OnePlus TV Y1, OnePlus TV U1, OnePlus TV Q1, MediaTek m7632, oneplus tv cebu, oneplus tv dosa, oneplus tv dubai, oneplus tv y1
 - **Firmware families:** Android TV 9, Android TV 11
-- **Summary counts:** 173 settled-safe · 83 conflict-flagged · 70 do-not-touch · 7 procedures · 4 tested CleanYourTV models
+- **Summary counts:** 161 settled-safe · 83 conflict-flagged · 70 do-not-touch · 7 procedures · 4 tested CleanYourTV models
 - **Manual & recovery guide:** [OnePlus TV manual](../manuals/oneplus.md) · [Official doc](https://service.oneplus.com/global/user-manual-choose-site)
 
 ## Safety Rules
@@ -15,18 +15,16 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (173)
+## Settled-Safe Packages (161)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 5 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.oneplus.tv.launcher` | 3 | `adb shell pm disable-user --user 0 com.oneplus.tv.launcher` | `adb shell pm enable --user 0 com.oneplus.tv.launcher` |
 | `com.oneplus.tv.userguide` | 3 | `adb shell pm disable-user --user 0 com.oneplus.tv.userguide` | `adb shell pm enable --user 0 com.oneplus.tv.userguide` |
 | `android.autoinstalls.config.skyworth` | 2 | `adb shell pm disable-user --user 0 android.autoinstalls.config.skyworth` | `adb shell pm enable --user 0 android.autoinstalls.config.skyworth` |
 | `com.Smartdevice.emanual` | 2 | `adb shell pm disable-user --user 0 com.Smartdevice.emanual` | `adb shell pm enable --user 0 com.Smartdevice.emanual` |
 | `com.android.providers.calendar` | 2 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
 | `com.google.android.boot.appsplashscreen` | 2 | `adb shell pm disable-user --user 0 com.google.android.boot.appsplashscreen` | `adb shell pm enable --user 0 com.google.android.boot.appsplashscreen` |
-| `com.heytap.mcs` | 2 | `adb shell pm disable-user --user 0 com.heytap.mcs` | `adb shell pm enable --user 0 com.heytap.mcs` |
 | `com.heytap.olink` | 2 | `adb shell pm disable-user --user 0 com.heytap.olink` | `adb shell pm enable --user 0 com.heytap.olink` |
 | `com.heytap.tv.assistant.oneplus` | 2 | `adb shell pm disable-user --user 0 com.heytap.tv.assistant.oneplus` | `adb shell pm enable --user 0 com.heytap.tv.assistant.oneplus` |
 | `com.heytap.tv.btspeaker` | 2 | `adb shell pm disable-user --user 0 com.heytap.tv.btspeaker` | `adb shell pm enable --user 0 com.heytap.tv.btspeaker` |
@@ -34,8 +32,6 @@
 | `com.jio.media.stb.ondemand` | 2 | `adb shell pm disable-user --user 0 com.jio.media.stb.ondemand` | `adb shell pm enable --user 0 com.jio.media.stb.ondemand` |
 | `com.jio.web.androidtv` | 2 | `adb shell pm disable-user --user 0 com.jio.web.androidtv` | `adb shell pm enable --user 0 com.jio.web.androidtv` |
 | `com.smartdevice.common.demonow` | 2 | `adb shell pm disable-user --user 0 com.smartdevice.common.demonow` | `adb shell pm enable --user 0 com.smartdevice.common.demonow` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
-| `com.android.cts.priv.ctsshim` | 12 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.cts.ctsshim` | 11 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `tv.anoki.acr.controller` | 9 | `adb shell pm disable-user --user 0 tv.anoki.acr.controller` | `adb shell pm enable --user 0 tv.anoki.acr.controller` |
@@ -47,7 +43,6 @@
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -59,8 +54,13 @@
 | `com.android.printservice.recommendation` | 4 | `adb shell pm disable-user --user 0 com.android.printservice.recommendation` | `adb shell pm enable --user 0 com.android.printservice.recommendation` |
 | `com.apps.channels` | 4 | `adb shell pm disable-user --user 0 com.apps.channels` | `adb shell pm enable --user 0 com.apps.channels` |
 | `com.apps.eshow` | 4 | `adb shell pm disable-user --user 0 com.apps.eshow` | `adb shell pm enable --user 0 com.apps.eshow` |
+| `com.apps.wifihotspot` | 4 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
+| `com.cvte.tv.weather` | 4 | `adb shell pm disable-user --user 0 com.cvte.tv.weather` | `adb shell pm enable --user 0 com.cvte.tv.weather` |
+| `com.cvte.wonder.cloud.service` | 4 | `adb shell pm disable-user --user 0 com.cvte.wonder.cloud.service` | `adb shell pm enable --user 0 com.cvte.wonder.cloud.service` |
+| `com.google.android.backuptransport` | 4 | `adb shell pm disable-user --user 0 com.google.android.backuptransport` | `adb shell pm enable --user 0 com.google.android.backuptransport` |
+| `com.htc.hyk_test` | 4 | `adb shell pm disable-user --user 0 com.htc.hyk_test` | `adb shell pm enable --user 0 com.htc.hyk_test` |
 
-_Showing top 40 of 173. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 161. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (83)
 
@@ -142,9 +142,9 @@ _Showing top 40 of 173. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `cytv-android-tv-oneplus-tv-adb-disable` | `adb_disable` | Android TV 10, Android TV 11 | `risky` | 37 | 19 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

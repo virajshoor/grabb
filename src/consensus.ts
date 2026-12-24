@@ -33,6 +33,8 @@ export const CORE_PROTECTED_PACKAGES = new Set([
   "com.android.vending",
   "com.google.android.gms",
   "com.google.android.gsf",
+  "com.xiaomi.finddevice",
+  "com.miui.securitycenter",
 ]);
 
 // Core Android / TV middleware protection regex adapted from Gathin23/cleanyourtv/tools/recovery.py (MIT).

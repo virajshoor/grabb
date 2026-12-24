@@ -5,7 +5,7 @@
 - **Brand:** google
 - **Aliases:** GTV
 - **Firmware families:** Google TV, Android TV
-- **Summary counts:** 35 settled-safe · 17 conflict-flagged · 27 do-not-touch · 6 procedures
+- **Summary counts:** 32 settled-safe · 17 conflict-flagged · 27 do-not-touch · 6 procedures
 - **Manual & recovery guide:** [Google TV (Platform Guide) manual](../manuals/google.md) · [Official doc](https://allaboutchromecast.com/using-adb-on-google-tv-streamer/)
 
 ## Safety Rules
@@ -15,15 +15,13 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (35)
+## Settled-Safe Packages (32)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 32 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.android.tv.feedbackconsent` | 19 | `adb shell pm disable-user --user 0 com.android.tv.feedbackconsent` | `adb shell pm enable --user 0 com.android.tv.feedbackconsent` |
 | `com.android.ondevicepersonalization.services` | 18 | `adb shell pm disable-user --user 0 com.android.ondevicepersonalization.services` | `adb shell pm enable --user 0 com.android.ondevicepersonalization.services` |
 | `tv.anoki.acr.anokiacroptin` | 11 | `adb shell pm disable-user --user 0 tv.anoki.acr.anokiacroptin` | `adb shell pm enable --user 0 tv.anoki.acr.anokiacroptin` |
-| `com.android.printspooler` | 10 | `adb shell pm disable-user --user 0 com.android.printspooler` | `adb shell pm enable --user 0 com.android.printspooler` |
 | `com.android.healthconnect.controller` | 9 | `adb shell pm disable-user --user 0 com.android.healthconnect.controller` | `adb shell pm enable --user 0 com.android.healthconnect.controller` |
 | `com.android.health.connect.backuprestore` | 8 | `adb shell pm disable-user --user 0 com.android.health.connect.backuprestore` | `adb shell pm enable --user 0 com.android.health.connect.backuprestore` |
 | `android.autoinstalls.config.google.gtvpai` | 6 | `adb shell pm disable-user --user 0 android.autoinstalls.config.google.gtvpai` | `adb shell pm enable --user 0 android.autoinstalls.config.google.gtvpai` |
@@ -35,7 +33,6 @@
 | `com.android.dreams.basic` | 4 | `adb shell pm disable-user --user 0 com.android.dreams.basic` | `adb shell pm enable --user 0 com.android.dreams.basic` |
 | `com.mediatek.androidbox` | 4 | `adb shell pm disable-user --user 0 com.mediatek.androidbox` | `adb shell pm enable --user 0 com.mediatek.androidbox` |
 | `com.mediatek.tv.retaildemo` | 4 | `adb shell pm disable-user --user 0 com.mediatek.tv.retaildemo` | `adb shell pm enable --user 0 com.mediatek.tv.retaildemo` |
-| `com.android.cts.priv.ctsshim` | 3 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.managedprovisioning` | 3 | `adb shell pm disable-user --user 0 com.android.managedprovisioning` | `adb shell pm enable --user 0 com.android.managedprovisioning` |
 | `com.android.nearby.halfsheet` | 3 | `adb shell pm disable-user --user 0 com.android.nearby.halfsheet` | `adb shell pm enable --user 0 com.android.nearby.halfsheet` |
 | `com.apps.wifihotspot` | 3 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
@@ -114,8 +111,8 @@
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `google-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11, Android TV 11 | `risky` | 4 | 16 | 2026-12-23 |
-| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `risky` | 176 | 34 | 2026-12-23 |
 | `google-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 1 | 2026-12-23 |
 | `google-tv-all-launcher-replace` | `launcher_replace` | Android TV 11, Android TV 14 | `safe` | 1 | 4 | 2026-12-23 |
+| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 166 | 44 | 2026-12-23 |
 | `google-tv-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `google-tv-all-rollback` | `rollback` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |

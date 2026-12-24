@@ -5,7 +5,7 @@
 - **Brand:** changhong
 - **Aliases:** Changhong, AI PONT, CHiQ, Changhong GTVU65, DVB64; Changhong build, DVB86BL, DVB93CQ, DVB93KO, DVB99CQ, G4FFDVB87, GTVU64IP, H-LED50QBU7500, ISDB86AW, MediaTek mt5867, MediaTek mt5889, MediaTek mt5896, aipro2k, aipro4k
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 174 settled-safe · 80 conflict-flagged · 68 do-not-touch · 7 procedures · 21 tested CleanYourTV models
+- **Summary counts:** 164 settled-safe · 80 conflict-flagged · 68 do-not-touch · 7 procedures · 21 tested CleanYourTV models
 - **Manual & recovery guide:** [Changhong / CHiQ AI PONT TV manual](../manuals/changhong.md) · [Official doc](https://changhong.manymanuals.com/)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (174)
+## Settled-Safe Packages (164)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 21 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.homwee.help` | 19 | `adb shell pm disable-user --user 0 com.homwee.help` | `adb shell pm enable --user 0 com.homwee.help` |
 | `com.homwee.store` | 19 | `adb shell pm disable-user --user 0 com.homwee.store` | `adb shell pm enable --user 0 com.homwee.store` |
 | `com.homwee.aipont` | 10 | `adb shell pm disable-user --user 0 com.homwee.aipont` | `adb shell pm enable --user 0 com.homwee.aipont` |
@@ -33,7 +32,6 @@
 | `com.android.dynsystem` | 2 | `adb shell pm disable-user --user 0 com.android.dynsystem` | `adb shell pm enable --user 0 com.android.dynsystem` |
 | `com.android.wallpaperbackup` | 2 | `adb shell pm disable-user --user 0 com.android.wallpaperbackup` | `adb shell pm enable --user 0 com.android.wallpaperbackup` |
 | `com.audiocn.karaoke.global.micmanager` | 2 | `adb shell pm disable-user --user 0 com.audiocn.karaoke.global.micmanager` | `adb shell pm enable --user 0 com.audiocn.karaoke.global.micmanager` |
-| `com.android.cts.priv.ctsshim` | 12 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.cts.ctsshim` | 11 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
@@ -45,7 +43,6 @@
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -59,8 +56,11 @@
 | `com.apps.eshow` | 4 | `adb shell pm disable-user --user 0 com.apps.eshow` | `adb shell pm enable --user 0 com.apps.eshow` |
 | `com.apps.wifihotspot` | 4 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
 | `com.cvte.tv.weather` | 4 | `adb shell pm disable-user --user 0 com.cvte.tv.weather` | `adb shell pm enable --user 0 com.cvte.tv.weather` |
+| `com.cvte.wonder.cloud.service` | 4 | `adb shell pm disable-user --user 0 com.cvte.wonder.cloud.service` | `adb shell pm enable --user 0 com.cvte.wonder.cloud.service` |
+| `com.google.android.backuptransport` | 4 | `adb shell pm disable-user --user 0 com.google.android.backuptransport` | `adb shell pm enable --user 0 com.google.android.backuptransport` |
+| `com.htc.hyk_test` | 4 | `adb shell pm disable-user --user 0 com.htc.hyk_test` | `adb shell pm enable --user 0 com.htc.hyk_test` |
 
-_Showing top 40 of 174. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (80)
 
@@ -142,9 +142,9 @@ _Showing top 40 of 174. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `cytv-android-tv-changhong-android-tv-adb-disable` | `adb_disable` | Android 14, Android TV 11, Android TV 14 | `conflict_flagged` | 40 | 35 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

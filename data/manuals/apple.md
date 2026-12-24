@@ -7,7 +7,8 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ## Apple iPhone
 
 - **Category:** PHONE | **Platform:** `ios` | **Scope:** `apple_iphone`
-- **Official Manual / Guide:** [How to start up from iOS Recovery - Apple Support](https://support.apple.com/en-us/128061)
+- **Official Manual / Guide:** [iPhone User Guide - Apple Inc.](https://cdsassets.apple.com/live/6GJYWVAV/user/ma1724_iphone_user_guide.pdf)
+- **Support Page:** [https://support.apple.com/en-us/docs/iphone/300991](https://support.apple.com/en-us/docs/iphone/300991)
 - **ADB / Debug Notes:** No Android ADB on this platform — see Developer Mode steps above.
 
 ### Developer Options & Debugging
@@ -32,8 +33,8 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
-- [How to start up from iOS Recovery - Apple Support](https://support.apple.com/en-us/128061) (2026-12-03)
-- [Force restart iPhone - Apple Support](https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios)
-- [How-to force restart iPhone 15, enable recovery mode, DFU ...](https://9to5mac.com/2023/09/29/how-to-power-off-force-restart-iphone-15-recovery-mode-dfu-mode-tutorial-video/)
-- [How to put an iPhone in recovery mode? - Apple Community](https://discussions.apple.com/thread/254903255) (2023-06-03)
-- [Recovering, Reviving, and Restoring iPhone or iPad — Apple ...](https://it-training.apple.com/support/tutorials/course/sup150/)
+- [iPhone 15 Manuals and Downloads - Apple Support](https://support.apple.com/en-us/docs/iphone/300991)
+- [iPhone 16 Manuals and Downloads - Apple Support](https://support.apple.com/en-us/docs/iphone/301045)
+- [iOS 18 Manuals and Downloads - Apple Support](https://support.apple.com/en-us/docs/iphone/pp171)
+- [If you can't update or restore your iPhone or iPod touch](https://support.apple.com/en-in/118106)
+- [If you can't update or restore your iPhone or iPod touch ...](https://support.apple.com/en-us/118106) (2026-12-11)

@@ -8,7 +8,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - **Category:** PHONE | **Platform:** `samsung_oneui` | **Scope:** `samsung_galaxy_a35`
 - **Official Manual / Guide:** [Samsung Galaxy A35 5G A356 User Guide - Consumer Cellular](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_A35_5G_UG_EN.pdf)
-- **Support Page:** [https://www.consumercellular.com/help/videos-and-manuals/galaxy-a35-5g](https://www.consumercellular.com/help/videos-and-manuals/galaxy-a35-5g)
+- **Support Page:** [https://www.samsung.com/ca/support/model/SM-A356WZKAXAC/](https://www.samsung.com/ca/support/model/SM-A356WZKAXAC/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -30,17 +30,16 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Galaxy A35 5G / Samsung Support CA](https://www.samsung.com/ca/support/model/SM-A356WZKAXAC/)
+- [Galaxy A35 5G / Samsung Support Australia](https://www.samsung.com/au/support/model/SM-A356EZKAATS/)
+- [Samsung Galaxy device will not start or is in a boot loop](https://www.samsung.com/us/support/troubleshoot/TSG10013514/)
 - [Samsung Galaxy A35 5G A356 User Guide - Consumer Cellular](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_A35_5G_UG_EN.pdf)
-- [Samsung Galaxy A35 5G User Guide & Manual - Consumer Cellular](https://www.consumercellular.com/help/videos-and-manuals/galaxy-a35-5g)
-- [User manual Samsung Galaxy A35 (English - 169 pages)](https://www.manua.ls/samsung/galaxy-a35/manual)
-- [SAMSUNG GALAXY A35 5G USER MANUAL Pdf Download / ManualsLib](https://www.manualslib.com/manual/3546619/Samsung-Galaxy-A35-5g.html)
-- [Samsung Galaxy A35 5G Manuals / ManualsLib](https://www.manualslib.com/products/Samsung-Galaxy-A35-5g-14168504.html)
 
 ## Samsung Galaxy A55 5G
 
 - **Category:** PHONE | **Platform:** `samsung_oneui` | **Scope:** `samsung_galaxy_a55`
 - **Model codes observed:** SM-F731B, SM-A556BZKCEUE
-- **Official Manual / Guide:** [Samsung Galaxy A55 5G User Manual](https://manuals.plus/asin/B0CYHZ11CM.pdf)
+- **Official Manual / Guide:** [USER MANUAL](https://manuals.coolblue.be/05/samsung-galaxy-a55-256gb-dark-blue-5g.pdf)
 - **Support Page:** [https://www.samsung.com/us/support/answer/ANS10001611/](https://www.samsung.com/us/support/answer/ANS10001611/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
@@ -69,10 +68,9 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ### Sources
 
 - [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
-- [Samsung Galaxy A55 5G User Manual](https://manuals.plus/asin/B0CYHZ11CM.pdf)
-- [User manual Samsung Galaxy A55 (English - 191 pages)](https://www.manua.ls/samsung/galaxy-a55/manual)
-- [Samsung Galaxy A55 User Manual / PDF / Battery Charger ...](https://www.scribd.com/document/727311635/Samsung-Galaxy-A55-5G-User-Manual)
-- [Samsung Galaxy A55 5G Support / How to guides / Three Device ...](https://devicesupport.three.co.uk/guides/device/Samsung/GalaxyA555G/scenario/perform-a-factory-reset-with-buttons)
+- [Wi-Fi Connectivity Issue After One UI 9.0 Update – Galaxy 55](https://community.samsung.com/pk/conversations/galaxy-a/wifi-connectivity-issue-after-one-ui-90-update-galaxy-55/6b0876a552c5656b1b525256) (2026-11-26)
+- [Galaxy A55 5G / Samsung Support Australia](https://www.samsung.com/au/support/model/SM-A556EZKBATS/)
+- [How to Fix Problems After a Software Update - Samsung sa en](https://www.samsung.com/sa_en/support/mobile-devices/problems-after-software-update/) (2026-10-22)
 
 ## Samsung Galaxy M35 5G
 
@@ -107,9 +105,39 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
 - [Galaxy M35 5G (6 GB Memory) / Samsung Support India](https://www.samsung.com/in/support/model/SM-M356BDBBINS/)
-- [Samsung Galaxy M35 5G, M55 5G User Guide / AI Chat & PDF ...](https://manualzz.com/doc/88343641/samsung-sm-m356b-ds-galaxy-m35-5g-user-guide)
-- [User manual Samsung Galaxy M35 5G (English - 151 pages)](https://www.manua.ls/samsung/galaxy-m35-5g/manual)
-- [Samsung Galaxy M35 5G user manual (English - 151 pages)](https://www.manuals.co.uk/samsung/galaxy-m35-5g/manual)
+- [Debloat Your Samsung Galaxy Device Safely Using ADB](https://r2.community.samsung.com/t5/Galaxy-S/Debloat-Your-Samsung-Galaxy-Device-Safely-Using-ADB/td-p/22637215) (2026-08-01)
+
+## Samsung Galaxy S23
+
+- **Category:** PHONE | **Platform:** `samsung_oneui` | **Scope:** `samsung_galaxy_s23`
+- **Model codes observed:** SM-S911B
+- **Official Manual / Guide:** [USER MANUAL - images.samsung.com](https://images.samsung.com/is/content/samsung/assets/fr/support/warranty/refurbished-devices-information-warranty/s23-series-sm-s91x-um-eu-uu-eng-rev-1-1-240417.pdf)
+- **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
+
+### Developer Options & Debugging
+
+1. Open Settings > About phone (or tablet) > Software information.
+2. Tap Build number 7 times and confirm your PIN/pattern.
+3. Open Settings > Developer options and enable USB debugging (or Wireless debugging).
+4. Connect via USB or Wi-Fi pairing, accept the prompt, and disable USB debugging when done.
+
+### Factory Reset
+
+1. Software reset: Settings > General management > Reset > Factory data reset.
+2. Back up photos, contacts, and 2FA apps before erasing.
+
+### Recovery / Fastboot / Hardware Reset
+
+1. Power off completely. Connect USB-C cable to a PC (required on One UI 4+/Exynos/Snapdragon newer models).
+2. Hold Volume Up + Side (Power) button until the Samsung logo appears, then release Side while holding Volume Up.
+
+### Sources
+
+- [USER MANUAL - images.samsung.com](https://images.samsung.com/is/content/samsung/assets/fr/support/warranty/refurbished-devices-information-warranty/s23-series-sm-s91x-um-eu-uu-eng-rev-1-1-240417.pdf)
+- [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
+- [Galaxy S23 User Manual / Samsung US](https://www.samsung.com/us/support/manuals/galaxy-s23-series/)
+- [Samsung Galaxy device will not start or is in a boot loop](https://www.samsung.com/us/support/troubleshoot/TSG10013514/)
+- [Samsung Galaxy S23 / S23+ / S23 Ultra S911 / S916 / S918 User ...](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_S23_Series_User_Guides_English.pdf)
 
 ## Samsung Galaxy S24
 
@@ -139,13 +167,13 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 - [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
 - [S Series User Manuals / Samsung US](https://www.samsung.com/us/support/manuals/s-series/)
 - [Galaxy S24 Series User Manuals / Samsung US](https://www.samsung.com/us/support/manuals/s24-series/)
-- [Phones / Samsung Support US](https://www.samsung.com/us/support/mobile/phones/)
-- [Samsung Galaxy S24 User Manual in American English with ...](https://gadgetguideonline.com/s24/galaxy-s24-user-manual-american-english-android-14/) (2024-01-23)
+- [Solved: Re: DEX broke after an update - Samsung Community](https://eu.community.samsung.com/t5/galaxy-s24-series/dex-broke-after-an-update/m-p/13309447) (2025-09-27)
+- [Re: How to enter recovery mode? - Samsung Community](https://eu.community.samsung.com/t5/galaxy-s24-series/how-to-enter-recovery-mode/m-p/9986007) (2024-06-01)
 
 ## Samsung Galaxy S25
 
 - **Category:** PHONE | **Platform:** `samsung_oneui` | **Scope:** `samsung_galaxy_s25`
-- **Official Manual / Guide:** [Official Samsung Galaxy S25, S25+, and S25 Ultra User Guide](https://gadgetguideonline.com/s25/manual_android15/Samsung_Galaxy_S25_S25_Plus_S25_Ultra_User_Manual_English_international_Android_15_OneUI_7.pdf)
+- **Official Manual / Guide:** [Samsung Galaxy S25 / S25+ / S25 Ultra S931_S936_S938 User Guide](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_S25_Series_UG_EN.pdf)
 - **Support Page:** [https://www.samsung.com/us/support/answer/ANS10001611/](https://www.samsung.com/us/support/answer/ANS10001611/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
@@ -170,9 +198,8 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 - [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
 - [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
-- [Official Samsung Galaxy S25, S25+, and S25 Ultra User Guide](https://gadgetguideonline.com/s25/manual_android15/Samsung_Galaxy_S25_S25_Plus_S25_Ultra_User_Manual_English_international_Android_15_OneUI_7.pdf)
-- [Samsung Galaxy S25 Series User Guide - iFixit](https://www.ifixit.com/Document/BNXuUrouOjtY2tRq/Samsung-Galaxy-S25-Series-User-Guide.pdf)
-- [Samsung Galaxy S25/S25+/S25 Edge/S25 Ultra S931/S936/S937 ...](https://www.att.com/scmsassets/support/wireless/sam-s931-s936-s937-s938-en-ug-os15-051325-final.pdf)
+- [How to reset your Samsung Galaxy with 5 different methods](https://www.samsung.com/ca/support/mobile-devices/reset-your-samsung-galaxy/) (2026-12-08)
+- [Booting your Samsung Galaxy into Safe mode](https://www.samsung.com/ca/support/mobile-devices/safe-mode-on-your-galaxy-device/) (2026-06-03)
 
 ## Samsung Galaxy Tab
 
@@ -203,13 +230,12 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 - [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
 - [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
 - [Tab S10 series new instructions for recovery menu!](https://us.community.samsung.com/t5/Tablets/Tab-S10-series-new-instructions-for-recovery-menu/td-p/3208661) (2025-04-25)
-- [Samsung Galaxy Tab S10 Series X820_X828_X920 User Guide](https://s7.vzw.com/is/content/VerizonWireless/Catalog%20Assets/Devices/Samsung/Galaxy-Tab-S10-plus/user-manual/samsung-galaxy-tab-s10-plus-smx828uzaa-en-ug-os14-091324-final.pdf)
-- [Samsung Galaxy Tab S9 Series X710_X810_X818_X910 User Manual](https://www.att.com/scmsassets/support/wireless/tab-s9-family-en-um-os13-062623-final.pdf)
 
 ## Samsung Galaxy Z Flip
 
 - **Category:** PHONE | **Platform:** `samsung_oneui` | **Scope:** `samsung_galaxy_z_flip`
-- **Official Manual / Guide:** [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
+- **Official Manual / Guide:** [Samsung Galaxy Z Fold6/Z Flip6 F956/F741 User Guide](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_Flip6_Fold6_UG_EN.pdf)
+- **Support Page:** [https://www.samsung.com/ca/support/model/SM-F741WLBAXAC/](https://www.samsung.com/ca/support/model/SM-F741WLBAXAC/)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -231,11 +257,43 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Galaxy Z Flip6 / Samsung Support CA](https://www.samsung.com/ca/support/model/SM-F741WLBAXAC/)
+- [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
 - [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
-- [SAMSUNG GALAXY Z FLIP6 USER MANUAL Pdf Download](https://www.manualslib.com/manual/3497914/Samsung-Galaxy-Z-Flip6.html)
-- [SAMSUNG GALAXY Z FLLIP6 USER MANUAL Pdf Download](https://www.manualslib.com/manual/4249935/Samsung-Galaxy-Z-Fllip6.html)
-- [Apply settings for Android mobile devices / Device management / Google Workspace Help](https://knowledge.workspace.google.com/admin/devices/apply-settings-for-android-mobile-devices)
-- [How to factory reset your Samsung Galaxy Z Flip 6](https://www.androidpolice.com/how-to-factory-reset-samsung-galaxy-z-flip-6/) (2024-07-29)
+- [Z Series User Manuals / Samsung US](https://www.samsung.com/us/support/manuals/z-series/)
+
+## Samsung Galaxy Z Fold
+
+- **Category:** PHONE | **Platform:** `samsung_oneui` | **Scope:** `samsung_galaxy_z_fold`
+- **Model codes observed:** SM-X848U, SM-F971U1
+- **Official Manual / Guide:** [Samsung Galaxy Z Fold6/Z Flip6 F956/F741 User Guide](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_Flip6_Fold6_UG_EN.pdf)
+- **Support Page:** [https://www.samsung.com/ca/support/model/SM-F956WZSAXAC/](https://www.samsung.com/ca/support/model/SM-F956WZSAXAC/)
+- **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
+
+### Developer Options & Debugging
+
+1. Open Settings > About phone (or tablet) > Software information.
+2. Tap Build number 7 times and confirm your PIN/pattern.
+3. Open Settings > Developer options and enable USB debugging (or Wireless debugging).
+4. Connect via USB or Wi-Fi pairing, accept the prompt, and disable USB debugging when done.
+
+### Factory Reset
+
+1. Software reset: Settings > General management > Reset > Factory data reset.
+2. Back up photos, contacts, and 2FA apps before erasing.
+
+### Recovery / Fastboot / Hardware Reset
+
+1. Power off completely. Connect USB-C cable to a PC (required on One UI 4+/Exynos/Snapdragon newer models).
+2. Hold Volume Up + Side (Power) button until the Samsung logo appears, then release Side while holding Volume Up.
+
+### Sources
+
+- [Galaxy Z Fold6 / Samsung Support CA](https://www.samsung.com/ca/support/model/SM-F956WZSAXAC/)
+- [Support Home / Official Samsung Support US](https://www.samsung.com/us/support/)
+- [Access the user manual for your Samsung phone or tablet](https://www.samsung.com/us/support/answer/ANS10001611/)
+- [Manuals & Software / Official Samsung Support US](https://www.samsung.com/us/support/downloads/)
+- [Z Series User Manuals / Samsung US](https://www.samsung.com/us/support/manuals/z-series/)
 
 ## Samsung Tizen TV
 

@@ -5,7 +5,7 @@
 - **Brand:** thomson
 - **Aliases:** Thomson Smart TV, Thomson Google TV, Realtek RTD2841A, Realtek rtd6748, Thomson_4K_RATV3, thomson 43rt1055, thomson 65qg7c14, thomson atv r1, thomson t32rtl6000
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 151 settled-safe · 76 conflict-flagged · 63 do-not-touch · 7 procedures · 4 tested CleanYourTV models
+- **Summary counts:** 144 settled-safe · 76 conflict-flagged · 63 do-not-touch · 7 procedures · 4 tested CleanYourTV models
 - **Manual & recovery guide:** [Thomson Android TV manual](../manuals/thomson.md) · [Official doc](https://support.google.com/googletv/answer/12360626?hl=en)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (151)
+## Settled-Safe Packages (144)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 4 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.apps.channels` | 2 | `adb shell pm disable-user --user 0 com.apps.channels` | `adb shell pm enable --user 0 com.apps.channels` |
 | `com.apps.clear` | 2 | `adb shell pm disable-user --user 0 com.apps.clear` | `adb shell pm enable --user 0 com.apps.clear` |
 | `com.apps.esticker` | 2 | `adb shell pm disable-user --user 0 com.apps.esticker` | `adb shell pm enable --user 0 com.apps.esticker` |
@@ -57,10 +56,11 @@
 | `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
 | `com.apowersoft.mirror.tv` | 3 | `adb shell pm disable-user --user 0 com.apowersoft.mirror.tv` | `adb shell pm enable --user 0 com.apowersoft.mirror.tv` |
 | `com.cvte.gaia.ad.service` | 3 | `adb shell pm disable-user --user 0 com.cvte.gaia.ad.service` | `adb shell pm enable --user 0 com.cvte.gaia.ad.service` |
-| `com.facebook.appmanager` | 3 | `adb shell pm disable-user --user 0 com.facebook.appmanager` | `adb shell pm enable --user 0 com.facebook.appmanager` |
-| `com.facebook.katana` | 3 | `adb shell pm disable-user --user 0 com.facebook.katana` | `adb shell pm enable --user 0 com.facebook.katana` |
+| `com.facebook.services` | 3 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
+| `com.facebook.system` | 3 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
+| `com.google.android.tvtutorials` | 3 | `adb shell pm disable-user --user 0 com.google.android.tvtutorials` | `adb shell pm enable --user 0 com.google.android.tvtutorials` |
 
-_Showing top 40 of 151. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 144. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (76)
 
@@ -141,10 +141,10 @@ _Showing top 40 of 151. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `cytv-android-tv-thomson-android-tv-adb-disable` | `adb_disable` | Android TV 14, Android TV 9, Google TV 14 | `conflict_flagged` | 51 | 26 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
+| `cytv-android-tv-thomson-android-tv-adb-disable` | `adb_disable` | Android TV 14, Android TV 9, Google TV 14 | `conflict_flagged` | 48 | 29 | 2026-12-24 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

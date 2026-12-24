@@ -5,7 +5,7 @@
 - **Brand:** google
 - **Aliases:** ATV
 - **Firmware families:** Android TV
-- **Summary counts:** 164 settled-safe · 76 conflict-flagged · 65 do-not-touch · 6 procedures
+- **Summary counts:** 153 settled-safe · 76 conflict-flagged · 65 do-not-touch · 6 procedures
 - **Manual & recovery guide:** [Android TV (Platform Guide) manual](../manuals/google.md) · [Official doc](https://anexplorer.io/devmode/android/tv)
 
 ## Safety Rules
@@ -15,14 +15,11 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (164)
+## Settled-Safe Packages (153)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 58 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
 | `com.android.providers.calendar` | 13 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
-| `com.android.cts.priv.ctsshim` | 12 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.cts.ctsshim` | 11 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
@@ -35,7 +32,6 @@
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -58,9 +54,13 @@
 | `android.autoinstalls.config.sdmc` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.sdmc` | `adb shell pm enable --user 0 android.autoinstalls.config.sdmc` |
 | `android.autoinstalls.config.sei` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.sei` | `adb shell pm enable --user 0 android.autoinstalls.config.sei` |
 | `com.amazon.avod.thirdpartyclient` | 3 | `adb shell pm disable-user --user 0 com.amazon.avod.thirdpartyclient` | `adb shell pm enable --user 0 com.amazon.avod.thirdpartyclient` |
-| `com.android.companiondevicemanager` | 3 | `adb shell pm disable-user --user 0 com.android.companiondevicemanager` | `adb shell pm enable --user 0 com.android.companiondevicemanager` |
+| `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
+| `com.apowersoft.mirror.tv` | 3 | `adb shell pm disable-user --user 0 com.apowersoft.mirror.tv` | `adb shell pm enable --user 0 com.apowersoft.mirror.tv` |
+| `com.apps.clear` | 3 | `adb shell pm disable-user --user 0 com.apps.clear` | `adb shell pm enable --user 0 com.apps.clear` |
+| `com.apps.function.gdpr` | 3 | `adb shell pm disable-user --user 0 com.apps.function.gdpr` | `adb shell pm enable --user 0 com.apps.function.gdpr` |
+| `com.cvte.gaia.ad.service` | 3 | `adb shell pm disable-user --user 0 com.cvte.gaia.ad.service` | `adb shell pm enable --user 0 com.cvte.gaia.ad.service` |
 
-_Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 153. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (76)
 
@@ -141,9 +141,9 @@ _Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

@@ -4,11 +4,11 @@
 
 Concise synthesized checklists + direct links to official OEM manuals and support documentation. No copyrighted manual prose is copied.
 
-## Motorola Edge / Moto G
+## Motorola Edge / Moto G / Razr
 
 - **Category:** PHONE | **Platform:** `android_generic` | **Scope:** `motorola_phone`
-- **Official Manual / Guide:** [motorola edge 2026](https://help.motorola.com/hc/7176/16/pdf/help-motorola-edge-2026-16-na-en-us.pdf)
-- **Support Page:** [https://en-emea.support.motorola.com/](https://en-emea.support.motorola.com/)
+- **Official Manual / Guide:** [moto g 5G - 2024 - Motorola](https://help.motorola.com/hc/3434/14/pdf/help-moto-g-5g-2024-14-na-en-us.pdf)
+- **Support Page:** [https://en-au.support.motorola.com/app/answers/detail/a_id/181328/~/user-guide-%28html%29---motorola-edge-50](https://en-au.support.motorola.com/app/answers/detail/a_id/181328/~/user-guide-%28html%29---motorola-edge-50)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -30,8 +30,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [User Guide (HTML) - motorola edge 50/ Motorola Support AU](https://en-au.support.motorola.com/app/answers/detail/a_id/181328/~/user-guide-%28html%29---motorola-edge-50)
 - [Motorola Support - Home / Motorola Mobility, Inc.](https://en-emea.support.motorola.com/)
-- [motorola edge 2026](https://help.motorola.com/hc/7176/16/pdf/help-motorola-edge-2026-16-na-en-us.pdf)
-- [Home / Motorola Support US](https://en-us.support.motorola.com/)
-- [Recover unresponsive or slow device - help.motorola.com](https://help.motorola.com/hc/apps/service/lmsa44/en-us/CGT1908243440.html)
-- [How to Fix a Bricked Motorola Phone: Recovery Guide-Dr.Fone](https://drfone.wondershare.com/android-problems/fix-motorola-bricked-phone.html)
+- [User Guide (HTML) - motorola edge 50/ Motorola Support ROE](https://en-emea.support.motorola.com/app/answers/detail/a_id/181358/p/12037)
+- [motorola edge 50 fusion/ Motorola Support ROE](https://en-emea.support.motorola.com/app/product_page/faqs/p/11871)

@@ -5,7 +5,7 @@
 - **Brand:** google
 - **Aliases:** Chromecast with Google TV, CCwGTV
 - **Firmware families:** Google TV, Android TV
-- **Summary counts:** 41 settled-safe · 13 conflict-flagged · 30 do-not-touch · 8 procedures · 2 tested CleanYourTV models
+- **Summary counts:** 38 settled-safe · 13 conflict-flagged · 30 do-not-touch · 8 procedures · 2 tested CleanYourTV models
 - **Manual & recovery guide:** [Chromecast with Google TV manual](../manuals/google.md) · [Official doc](https://support.google.com/chromecast/answer/10070837?hl=en)
 
 ## Safety Rules
@@ -15,16 +15,14 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (41)
+## Settled-Safe Packages (38)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.android.printspooler` | 5 | `adb shell pm disable-user --user 0 com.android.printspooler` | `adb shell pm enable --user 0 com.android.printspooler` |
 | `com.android.tv.feedbackconsent` | 5 | `adb shell pm disable-user --user 0 com.android.tv.feedbackconsent` | `adb shell pm enable --user 0 com.android.tv.feedbackconsent` |
 | `com.google.android.adservices.api` | 5 | `adb shell pm disable-user --user 0 com.google.android.adservices.api` | `adb shell pm enable --user 0 com.google.android.adservices.api` |
 | `com.google.android.ext.adservices.api` | 5 | `adb shell pm disable-user --user 0 com.google.android.ext.adservices.api` | `adb shell pm enable --user 0 com.google.android.ext.adservices.api` |
 | `com.google.android.federatedcompute` | 5 | `adb shell pm disable-user --user 0 com.google.android.federatedcompute` | `adb shell pm enable --user 0 com.google.android.federatedcompute` |
-| `com.google.android.feedback` | 5 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.google.android.ondevicepersonalization.services` | 5 | `adb shell pm disable-user --user 0 com.google.android.ondevicepersonalization.services` | `adb shell pm enable --user 0 com.google.android.ondevicepersonalization.services` |
 | `com.google.android.tv.remotecontrol.logging` | 5 | `adb shell pm disable-user --user 0 com.google.android.tv.remotecontrol.logging` | `adb shell pm enable --user 0 com.google.android.tv.remotecontrol.logging` |
 | `com.google.android.apps.tv.netoscope` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.tv.netoscope` | `adb shell pm enable --user 0 com.google.android.apps.tv.netoscope` |
@@ -41,7 +39,6 @@
 | `com.android.dreams.basic` | 4 | `adb shell pm disable-user --user 0 com.android.dreams.basic` | `adb shell pm enable --user 0 com.android.dreams.basic` |
 | `com.mediatek.androidbox` | 4 | `adb shell pm disable-user --user 0 com.mediatek.androidbox` | `adb shell pm enable --user 0 com.mediatek.androidbox` |
 | `com.mediatek.tv.retaildemo` | 4 | `adb shell pm disable-user --user 0 com.mediatek.tv.retaildemo` | `adb shell pm enable --user 0 com.mediatek.tv.retaildemo` |
-| `com.android.cts.priv.ctsshim` | 3 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.managedprovisioning` | 3 | `adb shell pm disable-user --user 0 com.android.managedprovisioning` | `adb shell pm enable --user 0 com.android.managedprovisioning` |
 | `com.android.nearby.halfsheet` | 3 | `adb shell pm disable-user --user 0 com.android.nearby.halfsheet` | `adb shell pm enable --user 0 com.android.nearby.halfsheet` |
 | `com.apps.wifihotspot` | 3 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
@@ -59,8 +56,7 @@
 | `com.jmgo.spider` | 2 | `adb shell pm disable-user --user 0 com.jmgo.spider` | `adb shell pm enable --user 0 com.jmgo.spider` |
 | `com.mediatek.tv.launcher.partner` | 2 | `adb shell pm disable-user --user 0 com.mediatek.tv.launcher.partner` | `adb shell pm enable --user 0 com.mediatek.tv.launcher.partner` |
 | `com.oem.qa` | 2 | `adb shell pm disable-user --user 0 com.oem.qa` | `adb shell pm enable --user 0 com.oem.qa` |
-
-_Showing top 40 of 41. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+| `com.sdt.producttest` | 2 | `adb shell pm disable-user --user 0 com.sdt.producttest` | `adb shell pm enable --user 0 com.sdt.producttest` |
 
 ## Conflict-Flagged Packages — Sources Disagree (13)
 
@@ -122,8 +118,8 @@ _Showing top 40 of 41. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `google-tv-chromecast-google-tv-adb-disable` | `adb_disable` | Android 13 | `risky` | 42 | 9 | 2026-12-23 |
 | `google-tv-chromecast-google-tv-launcher-replace` | `launcher_replace` | unspecified | `safe` | 1 | 3 | 2026-12-23 |
 | `google-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11, Android TV 11 | `risky` | 4 | 16 | 2026-12-23 |
-| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `risky` | 176 | 34 | 2026-12-23 |
 | `google-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 1 | 2026-12-23 |
 | `google-tv-all-launcher-replace` | `launcher_replace` | Android TV 11, Android TV 14 | `safe` | 1 | 4 | 2026-12-23 |
+| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 166 | 44 | 2026-12-23 |
 | `google-tv-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `google-tv-all-rollback` | `rollback` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |

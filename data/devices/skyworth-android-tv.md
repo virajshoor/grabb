@@ -5,7 +5,7 @@
 - **Brand:** skyworth
 - **Aliases:** Skyworth TV, Skyworth Google TV, 1 GB, Amlogic HP46B, HiSilicon Hi3751V350, METZ 2K TV, MediaTek MT5886, MediaTek m5621, MediaTek m7332, SW4H_FF, Skyworth RG_HS352, Skyworth SW3H_ATV, Skyworth SW3_ATV, Skyworth SW6H, byintek t5 max, byintek u4, gadnic proj100w, kodak 55ca0909
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 178 settled-safe · 80 conflict-flagged · 86 do-not-touch · 7 procedures · 30 tested CleanYourTV models
+- **Summary counts:** 171 settled-safe · 80 conflict-flagged · 86 do-not-touch · 7 procedures · 30 tested CleanYourTV models
 - **Manual & recovery guide:** [Skyworth / Coocaa Android TV manual](../manuals/skyworth.md) · [Official doc](https://coocaa.eu/support/downloads/user-manuals-1)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (178)
+## Settled-Safe Packages (171)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 26 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.smartdevice.leanbacklauncher.customizer` | 17 | `adb shell pm disable-user --user 0 com.smartdevice.leanbacklauncher.customizer` | `adb shell pm enable --user 0 com.smartdevice.leanbacklauncher.customizer` |
 | `com.android.adservices.api` | 11 | `adb shell pm disable-user --user 0 com.android.adservices.api` | `adb shell pm enable --user 0 com.android.adservices.api` |
 | `com.smartdevice.aftersale` | 10 | `adb shell pm disable-user --user 0 com.smartdevice.aftersale` | `adb shell pm enable --user 0 com.smartdevice.aftersale` |
@@ -41,7 +40,6 @@
 | `com.oemservice` | 4 | `adb shell pm disable-user --user 0 com.oemservice` | `adb shell pm enable --user 0 com.oemservice` |
 | `com.smartdevice.acr.recommendation` | 4 | `adb shell pm disable-user --user 0 com.smartdevice.acr.recommendation` | `adb shell pm enable --user 0 com.smartdevice.acr.recommendation` |
 | `android.autoinstalls.config.google.gtvpai` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.google.gtvpai` | `adb shell pm enable --user 0 android.autoinstalls.config.google.gtvpai` |
-| `com.android.settings.intelligence` | 3 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.sharedstoragebackup` | 3 | `adb shell pm disable-user --user 0 com.android.sharedstoragebackup` | `adb shell pm enable --user 0 com.android.sharedstoragebackup` |
 | `com.google.android.leanbacklauncher.recommendations` | 3 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.sdt.deviceinfo` | 3 | `adb shell pm disable-user --user 0 com.sdt.deviceinfo` | `adb shell pm enable --user 0 com.sdt.deviceinfo` |
@@ -59,8 +57,10 @@
 | `com.smartdevice.speedchannels` | 2 | `adb shell pm disable-user --user 0 com.smartdevice.speedchannels` | `adb shell pm enable --user 0 com.smartdevice.speedchannels` |
 | `com.tianci.ad` | 2 | `adb shell pm disable-user --user 0 com.tianci.ad` | `adb shell pm enable --user 0 com.tianci.ad` |
 | `com.vestel.vestelreporter` | 7 | `adb shell pm disable-user --user 0 com.vestel.vestelreporter` | `adb shell pm enable --user 0 com.vestel.vestelreporter` |
+| `com.zeasn.services.general` | 7 | `adb shell pm disable-user --user 0 com.zeasn.services.general` | `adb shell pm enable --user 0 com.zeasn.services.general` |
+| `com.android.egg` | 6 | `adb shell pm disable-user --user 0 com.android.egg` | `adb shell pm enable --user 0 com.android.egg` |
 
-_Showing top 40 of 178. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 171. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (80)
 
@@ -141,10 +141,10 @@ _Showing top 40 of 178. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `cytv-android-tv-skyworth-android-tv-adb-disable` | `adb_disable` | Android 10, Android 13, Android TV 10 | `conflict_flagged` | 113 | 65 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
+| `cytv-android-tv-skyworth-android-tv-adb-disable` | `adb_disable` | Android 10, Android 13, Android TV 10 | `conflict_flagged` | 108 | 70 | 2026-12-24 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

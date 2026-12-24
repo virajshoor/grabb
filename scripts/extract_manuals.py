@@ -26,6 +26,7 @@ OEM_HOSTS = (
     "seenebula.com", "xgimi.com", "haier.com", "skyworth.com", "thomson.tv",
     "homatics.com", "mecool.com", "streamview.com", "strong-eu.com", "tivo.com",
     "vutvs.com", "insigniaproducts.com",
+    "oppo.com", "realme.com", "vivo.com", "iqoo.com", "honor.com", "asus.com",
 )
 MODEL_NUM_RE = re.compile(
     r"\b(?:SM-[A-Z]\d{3}[A-Z0-9]*|AFT[A-Z0-9]{3,8}|OLED\d{2}[A-Z0-9]+|QN\d{2}[A-Z0-9]+|"
@@ -176,6 +177,7 @@ BRAND_LABELS = {
     "mecool": "Mecool", "nokia": "Nokia", "strong": "Strong", "tivo": "TiVo",
     "vu": "Vu", "lg": "LG", "samsung": "Samsung", "nothing": "Nothing",
     "motorola": "Motorola", "apple": "Apple",
+    "oppo": "OPPO", "realme": "Realme", "vivo": "Vivo / iQOO", "honor": "Honor", "asus": "ASUS",
 }
 
 DEVICE_NAMES = {
@@ -219,22 +221,31 @@ DEVICE_NAMES = {
     "samsung_tizen_tv": "Samsung Tizen TV",
     "samsung_galaxy_s24": "Samsung Galaxy S24",
     "samsung_galaxy_s25": "Samsung Galaxy S25",
+    "samsung_galaxy_s23": "Samsung Galaxy S23",
     "samsung_galaxy_a55": "Samsung Galaxy A55 5G",
     "samsung_galaxy_a35": "Samsung Galaxy A35 5G",
     "samsung_galaxy_m35": "Samsung Galaxy M35 5G",
+    "samsung_galaxy_z_fold": "Samsung Galaxy Z Fold",
     "samsung_galaxy_z_flip": "Samsung Galaxy Z Flip",
     "samsung_galaxy_tab": "Samsung Galaxy Tab",
     "xiaomi_14": "Xiaomi 14",
+    "xiaomi_15": "Xiaomi 15",
     "redmi_note_13": "Redmi Note 13",
     "redmi_note_14": "Redmi Note 14",
     "redmi_13c": "Redmi 13C",
     "poco_x6": "POCO X6 / X6 Pro",
+    "poco_x7": "POCO X7 / X7 Pro",
     "poco_f6": "POCO F6",
     "google_pixel": "Google Pixel (8 / 9 Series)",
     "oneplus_phone": "OnePlus (12 / 13 Series)",
     "nothing_phone": "Nothing Phone (2 / 2a / 3a)",
-    "motorola_phone": "Motorola Edge / Moto G",
+    "motorola_phone": "Motorola Edge / Moto G / Razr",
     "sony_xperia": "Sony Xperia",
+    "oppo_coloros": "OPPO ColorOS (Find / Reno)",
+    "realme_ui": "Realme UI (GT / Narzo)",
+    "vivo_funtouch_os": "Vivo / iQOO (Funtouch OS)",
+    "honor_magicos": "Honor MagicOS",
+    "asus_phone": "ASUS Zenfone / ROG Phone",
     "apple_iphone": "Apple iPhone",
 }
 
@@ -304,6 +315,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--searches", type=Path, default=Path("data/manual_searches.jsonl"))
     parser.add_argument("--scraped", type=Path, default=Path("data/scraped_manuals.jsonl"))
+    parser.add_argument("--extra-searches", type=Path, default=None, help="Optional extra phone searches JSONL to merge manual/OEM links from")
+    parser.add_argument("--extra-scraped", type=Path, default=None, help="Optional extra phone scraped JSONL to enrich quirks/model numbers")
     parser.add_argument("--cytv-bundle", type=Path, default=Path("data/cleanyourtv_bundle.json"))
     parser.add_argument("--out", type=Path, default=Path("data/manuals_bundle.json"))
     args = parser.parse_args()
@@ -317,10 +330,82 @@ def main() -> int:
         except Exception:
             cytv_hints = {}
 
+    # Index primary searches by device_scope so extra phone searches can enrich or add brand/model manuals
+    by_scope: Dict[str, dict] = {}
+    for srec in searches:
+        sc = str(srec.get("device_scope") or "")
+        if sc:
+            by_scope[sc] = dict(srec, results=list(srec.get("results") or []))
+
+    PHONE_DEVICE_META: Dict[str, Tuple[str, str, str]] = {
+        "Samsung Galaxy S25": ("samsung_galaxy_s25", "samsung_oneui", "samsung"),
+        "Samsung Galaxy S24": ("samsung_galaxy_s24", "samsung_oneui", "samsung"),
+        "Samsung Galaxy S23": ("samsung_galaxy_s23", "samsung_oneui", "samsung"),
+        "Samsung Galaxy A55": ("samsung_galaxy_a55", "samsung_oneui", "samsung"),
+        "Samsung Galaxy A35": ("samsung_galaxy_a35", "samsung_oneui", "samsung"),
+        "Samsung Galaxy M35": ("samsung_galaxy_m35", "samsung_oneui", "samsung"),
+        "Samsung Galaxy Z Fold": ("samsung_galaxy_z_fold", "samsung_oneui", "samsung"),
+        "Samsung Galaxy Z Flip": ("samsung_galaxy_z_flip", "samsung_oneui", "samsung"),
+        "Samsung Galaxy Tab": ("samsung_galaxy_tab", "samsung_oneui", "samsung"),
+        "Xiaomi 15": ("xiaomi_15", "xiaomi_hyperos", "xiaomi"),
+        "Xiaomi 14": ("xiaomi_14", "xiaomi_hyperos", "xiaomi"),
+        "Redmi Note 14": ("redmi_note_14", "xiaomi_hyperos", "xiaomi"),
+        "Redmi Note 13": ("redmi_note_13", "xiaomi_hyperos", "xiaomi"),
+        "Redmi 13C": ("redmi_13c", "xiaomi_hyperos", "xiaomi"),
+        "POCO X7": ("poco_x7", "xiaomi_hyperos", "xiaomi"),
+        "POCO X6": ("poco_x6", "xiaomi_hyperos", "xiaomi"),
+        "POCO F6": ("poco_f6", "xiaomi_hyperos", "xiaomi"),
+        "Google Pixel": ("google_pixel", "android_generic", "google"),
+        "OnePlus Phone": ("oneplus_phone", "android_generic", "oneplus"),
+        "Motorola Phone": ("motorola_phone", "android_generic", "motorola"),
+        "Nothing Phone": ("nothing_phone", "android_generic", "nothing"),
+        "Sony Xperia": ("sony_xperia", "android_generic", "sony"),
+        "OPPO ColorOS": ("oppo_coloros", "android_generic", "oppo"),
+        "Realme UI": ("realme_ui", "android_generic", "realme"),
+        "Vivo Funtouch OS": ("vivo_funtouch_os", "android_generic", "vivo"),
+        "Honor MagicOS": ("honor_magicos", "android_generic", "honor"),
+        "ASUS Phone": ("asus_phone", "android_generic", "asus"),
+        "Apple iPhone": ("apple_iphone", "ios", "apple"),
+    }
+
+    if args.extra_searches and args.extra_searches.exists():
+        for rec in load_jsonl(args.extra_searches):
+            dev = str(rec.get("device") or "")
+            qtxt = str(rec.get("query") or "")
+            if dev not in PHONE_DEVICE_META:
+                continue
+            # Only merge manual / recovery / official support queries or OEM-hosted hits
+            is_manual_q = bool(re.search(r"manual|user guide|help guide|recovery mode|factory reset|developer options|usb debugging|support\.", qtxt, re.I))
+            scope, plat, brand = PHONE_DEVICE_META[dev]
+            if scope not in by_scope:
+                by_scope[scope] = {
+                    "device_scope": scope,
+                    "platform": plat,
+                    "brand": brand,
+                    "category": "phone",
+                    "results": [],
+                }
+            for r in rec.get("results") or []:
+                u = str(r.get("url") or "")
+                if is_manual_q or is_oem_host(u):
+                    by_scope[scope]["results"].append(r)
+
     scraped_by_scope: Dict[str, List[dict]] = defaultdict(list)
     for rec in scraped:
         if rec.get("markdown") and not rec.get("error"):
             scraped_by_scope[str(rec.get("device_scope") or "")].append(rec)
+
+    if args.extra_scraped and args.extra_scraped.exists():
+        for rec in load_jsonl(args.extra_scraped):
+            if not rec.get("markdown"):
+                continue
+            for dev in rec.get("devices") or []:
+                if dev in PHONE_DEVICE_META:
+                    scope = PHONE_DEVICE_META[dev][0]
+                    if is_oem_host(str(rec.get("canonical_url") or rec.get("url") or "")) or len(scraped_by_scope[scope]) < 6:
+                        scraped_by_scope[scope].append(rec)
+
+    searches = list(by_scope.values())
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     manuals_out: List[dict] = []

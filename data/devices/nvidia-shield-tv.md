@@ -5,7 +5,7 @@
 - **Brand:** nvidia
 - **Aliases:** Shield TV
 - **Firmware families:** Android TV
-- **Summary counts:** 176 settled-safe · 77 conflict-flagged · 64 do-not-touch · 9 procedures · 4 tested CleanYourTV models
+- **Summary counts:** 166 settled-safe · 77 conflict-flagged · 64 do-not-touch · 9 procedures · 4 tested CleanYourTV models
 - **Manual & recovery guide:** [NVIDIA Shield TV manual](../manuals/nvidia.md) · [Official doc](https://www.nvidia.com/en-us/shield/support/shield-tv/)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (176)
+## Settled-Safe Packages (166)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -28,14 +28,12 @@
 | `com.nvidia.factorysyschecker` | 4 | `adb shell pm disable-user --user 0 com.nvidia.factorysyschecker` | `adb shell pm enable --user 0 com.nvidia.factorysyschecker` |
 | `com.nvidia.shield.beta` | 4 | `adb shell pm disable-user --user 0 com.nvidia.shield.beta` | `adb shell pm enable --user 0 com.nvidia.shield.beta` |
 | `com.nvidia.shield.welcome` | 4 | `adb shell pm disable-user --user 0 com.nvidia.shield.welcome` | `adb shell pm enable --user 0 com.nvidia.shield.welcome` |
-| `com.android.cts.priv.ctsshim` | 3 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.dynsystem` | 3 | `adb shell pm disable-user --user 0 com.android.dynsystem` | `adb shell pm enable --user 0 com.android.dynsystem` |
 | `com.nvidia.developerwidget` | 3 | `adb shell pm disable-user --user 0 com.nvidia.developerwidget` | `adb shell pm enable --user 0 com.nvidia.developerwidget` |
 | `com.nvidia.factory` | 3 | `adb shell pm disable-user --user 0 com.nvidia.factory` | `adb shell pm enable --user 0 com.nvidia.factory` |
 | `com.nvidia.tegraprofiler.security` | 3 | `adb shell pm disable-user --user 0 com.nvidia.tegraprofiler.security` | `adb shell pm enable --user 0 com.nvidia.tegraprofiler.security` |
 | `com.android.hotspot2.osulogin` | 2 | `adb shell pm disable-user --user 0 com.android.hotspot2.osulogin` | `adb shell pm enable --user 0 com.android.hotspot2.osulogin` |
 | `com.imdbtv.livingroom` | 2 | `adb shell pm disable-user --user 0 com.imdbtv.livingroom` | `adb shell pm enable --user 0 com.imdbtv.livingroom` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
 | `com.android.providers.calendar` | 13 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
@@ -47,7 +45,6 @@
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -59,8 +56,11 @@
 | `com.android.printservice.recommendation` | 4 | `adb shell pm disable-user --user 0 com.android.printservice.recommendation` | `adb shell pm enable --user 0 com.android.printservice.recommendation` |
 | `com.apps.channels` | 4 | `adb shell pm disable-user --user 0 com.apps.channels` | `adb shell pm enable --user 0 com.apps.channels` |
 | `com.apps.eshow` | 4 | `adb shell pm disable-user --user 0 com.apps.eshow` | `adb shell pm enable --user 0 com.apps.eshow` |
+| `com.apps.wifihotspot` | 4 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
+| `com.cvte.tv.weather` | 4 | `adb shell pm disable-user --user 0 com.cvte.tv.weather` | `adb shell pm enable --user 0 com.cvte.tv.weather` |
+| `com.cvte.wonder.cloud.service` | 4 | `adb shell pm disable-user --user 0 com.cvte.wonder.cloud.service` | `adb shell pm enable --user 0 com.cvte.wonder.cloud.service` |
 
-_Showing top 40 of 176. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 166. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (77)
 
@@ -144,9 +144,9 @@ _Showing top 40 of 176. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | `android-tv-nvidia-shield-tv-adb-disable` | `adb_disable` | Android 11, Android TV 11 | `risky` | 24 | 17 | 2026-12-23 |
 | `android-tv-nvidia-shield-tv-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 1 | 0 | 2026-12-23 |
 | `android-tv-nvidia-shield-tv-launcher-replace` | `launcher_replace` | Android 11, Android TV 11 | `do_not_touch` | 0 | 4 | 2026-12-23 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

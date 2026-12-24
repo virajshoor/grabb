@@ -16,7 +16,8 @@ WEIGHTS = dict(github_issue=1.3, measured_db=1.2, github_list=1.1, xda_thread=1.
                reddit_wiki=1., oem_doc=1., reddit_thread=.8, qa_thread=.8, tech_blog=.6)
 FAMILIES = dict(android_tv=["Android TV"], google_tv=["Google TV", "Android TV"],
                 samsung_oneui=["One UI"], fire_tv=["Fire OS"],
-                xiaomi_hyperos=["HyperOS", "MIUI"], android_generic=["Android"])
+                xiaomi_hyperos=["HyperOS", "MIUI"], android_generic=["Android"],
+                ios=["iOS"])
 MODELS = {
     "android_tv": ["Google:Android TV:ATV", "Xiaomi:Xiaomi TV:Mi TV",
                    "Nvidia:Nvidia Shield TV:Shield TV", "Xiaomi:Mi Box S:Xiaomi Box S"],
@@ -29,14 +30,29 @@ MODELS = {
                 "Insignia:Insignia Fire TV:Insignia TV", "Toshiba:Toshiba Fire TV:Toshiba TV",
                 "Amazon:Fire OS 7:FireOS 7", "Amazon:Fire OS 8:FireOS 8"],
     "samsung_oneui": [f"Samsung:Samsung Galaxy {m}:Galaxy {m}:{m}" for m in
-                      ("S24", "S25", "A55", "A35", "M35", "Z Flip", "Tab")] +
+                      ("S24", "S25", "S23", "A55", "A35", "M35", "Z Fold", "Z Flip", "Tab")] +
                      [f"Samsung:Samsung One UI {v}:One UI {v}:OneUI {v}" for v in (6, 7)],
     "xiaomi_hyperos": ["Xiaomi:Xiaomi HyperOS:HyperOS", "Xiaomi:Redmi Note 13:RN13",
                        "Xiaomi:Redmi Note 14:RN14", "Xiaomi:POCO X6:Pocophone X6",
+                       "Xiaomi:POCO X7:POCO X7 Pro:Pocophone X7",
                        "Xiaomi:POCO F6:Pocophone F6", "Xiaomi:Xiaomi 14:Mi 14",
+                       "Xiaomi:Xiaomi 15:Mi 15",
                        "Xiaomi:Redmi 13C:Xiaomi Redmi 13C", "Xiaomi:MIUI 14:MIUI14",
                        "Xiaomi:HyperOS 2:HyperOS2"],
-    "android_generic": ["Generic:Android Generic:Generic Android"],
+    "android_generic": [
+        "Generic:Android Generic:Generic Android",
+        "Google:Google Pixel:Pixel:Pixel 8:Pixel 9:Pixel 9 Pro:Pixel 8a:Pixel 9a",
+        "OnePlus:OnePlus Phone:OnePlus:OxygenOS:OnePlus 12:OnePlus 13:OnePlus Nord",
+        "Motorola:Motorola Phone:Motorola:Moto G:Motorola Edge:Motorola Razr:Hello UI:MyUX",
+        "Nothing:Nothing Phone:Nothing:Nothing OS:CMF Phone",
+        "Sony:Sony Xperia:Xperia:Xperia 1:Xperia 5:Xperia 10",
+        "OPPO:OPPO ColorOS:OPPO:ColorOS:OPPO Find:OPPO Reno",
+        "Realme:Realme UI:Realme:Realme GT:Narzo",
+        "Vivo:Vivo Funtouch OS:Vivo:iQOO:Funtouch OS:OriginOS",
+        "Honor:Honor MagicOS:Honor:MagicOS",
+        "ASUS:ASUS Phone:ASUS:Zenfone:ROG Phone",
+    ],
+    "ios": ["Apple:Apple iPhone:iPhone:iOS 18"],
 }
 
 
@@ -91,7 +107,12 @@ def source(page):
         kind = "measured_db"
     elif matches("stackexchange.com", "stackoverflow.com", "avsforum.com"):
         kind = "qa_thread"
-    elif matches("support.google.com", "support.tcl.com", "sony.com", "samsung.com", "mi.com", "amazon.com") or "oem" in tier:
+    elif matches(
+        "support.google.com", "support.tcl.com", "sony.com", "helpguide.sony.net",
+        "samsung.com", "mi.com", "po.co", "amazon.com", "oneplus.com", "motorola.com",
+        "nothing.tech", "oppo.com", "realme.com", "vivo.com", "iqoo.com",
+        "honor.com", "asus.com", "support.apple.com",
+    ) or "oem" in tier:
         kind = "oem_doc"
     else:
         kind = tier if tier in WEIGHTS else "tech_blog"
@@ -139,6 +160,8 @@ CORE_PROTECTED_NEVER_TOUCH = {
     "com.android.vending",
     "com.google.android.gms",
     "com.google.android.gsf",
+    "com.xiaomi.finddevice",
+    "com.miui.securitycenter",
 }
 CORE_PROTECTED_CAUTION = {
     "com.google.android.leanbacklauncher",
@@ -155,8 +178,15 @@ FEATURE_BREAK_PATTERNS = [
     (r"hdmi|cec", "HDMI-CEC control"),
     (r"keyboard|inputmethod|gboard", "On-screen keyboard input"),
     (r"webview", "In-app web views and sign-in screens"),
-    (r"knox|banking|play integrity|safetynet|wallet", "Banking apps / Knox / Play Integrity"),
+    (r"knox|banking|play integrity|safetynet|wallet|secure folder|samsung pass", "Banking apps / Knox / Play Integrity"),
     (r"notification|push|gesture", "Notifications or system gestures"),
+    (r"rcs|carrier services|google messages", "RCS / Carrier Services messaging"),
+    (r"volte|vowifi|wi-?fi calling|\bims\b", "VoLTE / Wi-Fi Calling / IMS"),
+    (r"fingerprint|biometric|lock\s*screen", "Fingerprint / lock screen"),
+    (r"android auto|quick share|link to windows|dex|ready for|smart connect", "Android Auto / Quick Share / desktop mode"),
+    (r"call screen|now playing|live caption|glyph|moto actions|airtriggers|side sense", "OEM smart features / hardware gestures"),
+    (r"camera|photos|gallery", "Camera or gallery features"),
+    (r"finddevice|securitycenter", "Xiaomi Find Device / Security Center bootloop lock"),
     (r"play store|vending|appstore", "App store / updates"),
     (r"ota|system update", "System OTA updates"),
     (r"bluetooth|pairing", "Bluetooth / accessory pairing"),
@@ -171,9 +201,18 @@ def clean_firmware_token(raw):
         (r"^android\s*tv\s*(\d+)(?:\.\d+)?$", 9, 15, "Android TV"),
         (r"^google\s*tv\s*(\d+)(?:\.\d+)?$", 11, 15, "Google TV"),
         (r"^fire\s*os\s*(\d+)(?:\.\d+)?$", 5, 8, "Fire OS"),
-        (r"^one\s*ui\s*(\d+(?:\.\d+)?)$", 4, 7, "One UI"),
+        (r"^one\s*ui\s*(\d+(?:\.\d+)?)$", 4, 8, "One UI"),
         (r"^miui\s*(\d+)$", 12, 14, "MIUI"),
-        (r"^hyper\s*os\s*(\d+(?:\.\d+)?)$", 1, 2, "HyperOS"),
+        (r"^hyper\s*os\s*(\d+(?:\.\d+)?)$", 1, 3, "HyperOS"),
+        (r"^oxygen\s*os\s*(\d+(?:\.\d+)?)$", 11, 16, "OxygenOS"),
+        (r"^nothing\s*os\s*(\d+(?:\.\d+)?)$", 1, 4, "Nothing OS"),
+        (r"^color\s*os\s*(\d+(?:\.\d+)?)$", 12, 16, "ColorOS"),
+        (r"^realme\s*ui\s*(\d+(?:\.\d+)?)$", 3, 7, "Realme UI"),
+        (r"^funtouch\s*os\s*(\d+(?:\.\d+)?)$", 12, 16, "Funtouch OS"),
+        (r"^origin\s*os\s*(\d+(?:\.\d+)?)$", 3, 6, "OriginOS"),
+        (r"^magic\s*os\s*(\d+(?:\.\d+)?)$", 7, 10, "MagicOS"),
+        (r"^hello\s*ui\s*(\d+(?:\.\d+)?)$", 1, 16, "Hello UI"),
+        (r"^ios\s*(\d+(?:\.\d+)?)$", 15, 20, "iOS"),
         (r"^android\s*(\d+)$", 10, 16, "Android"),
     ]
     for pat, lo, hi, label in checks:
@@ -401,16 +440,244 @@ def run(path):
                             if tip not in d["pitfalls"] and len(d["pitfalls"]) < 8:
                                 d["pitfalls"].append(tip)
     procs = list(procedures(groups, evidence, sources))
+    trouble = extract_phone_troubleshooting(sources, evidence)
     conflicts = sorted(k for k, v in votes.items() if "safe" in v and len(v) > 1)
     counts = Counter(e["verdict"] for e in evidence)
     report = ["# Corpus extraction", "", f"- Pages kept {len(sources)} of {len(pages)}",
               *[f"- Skipped {n} ({why})" for why, n in sorted(skipped.items())],
               f"- Distinct packages {len({e['package_id'] for e in evidence})}",
-              f"- Evidence rows {len(evidence)}", f"- Procedures {len(procs)}", "", "## Verdicts", "",
+              f"- Evidence rows {len(evidence)}", f"- Procedures {len(procs)}",
+              f"- Troubleshooting entries {len(trouble)}", "", "## Verdicts", "",
               *[f"- {v} {counts[v]}" for v in RULES], "", f"## Preliminary conflicts ({len(conflicts)})", "",
               *["- " + " / ".join(k) + " — " + ", ".join(sorted(votes[k])) for k in conflicts]]
     return dict(devices=list(devices.values()), sources=list(sources.values()), package_evidence=evidence,
-                procedures=procs), "\n".join(report) + "\n"
+                procedures=procs, troubleshooting=trouble), "\n".join(report) + "\n"
+
+
+PHONE_TROUBLE_SPECS = [
+    (
+        "phone-samsung-knox-banking-play-integrity",
+        "Samsung banking apps, Samsung Wallet, Secure Folder, or Play Integrity broken after debloat",
+        "banking_knox",
+        ["samsung"],
+        ["samsung_oneui"],
+        r"knox|samsung wallet|samsung pass|secure folder|play integrity|banking",
+        "Banking apps, Samsung Wallet, Samsung Pass, or Secure Folder refuse to open or fail Play Integrity checks.",
+        "Knox attestation, KLMS/SKMS agent, or Google Play Services/Play Store helper packages were disabled.",
+        [
+            "Re-enable Knox/Wallet/Play helpers via `adb shell pm enable --user 0 <pkg>` (or `cmd package install-existing --user 0 <pkg>` if uninstalled).",
+            "Keep `com.google.android.gms`, `com.google.android.gsf`, `com.android.vending`, and Samsung Knox/Pass packages enabled.",
+            "Reboot and verify Play Integrity / banking login before making any further changes.",
+        ],
+        ["com.google.android.gms", "com.android.vending", "com.samsung.android.knox.containercore", "com.samsung.android.samsungpass"],
+    ),
+    (
+        "phone-xiaomi-finddevice-securitycenter-bootloop",
+        "Xiaomi / Redmi / POCO bootloop after disabling Find Device or MIUI Security Center",
+        "bootloop",
+        ["xiaomi", "redmi", "poco"],
+        ["xiaomi_hyperos"],
+        r"finddevice|securitycenter|xiaomi.*bootloop|hyperos.*bootloop|miui.*bootloop",
+        "Phone hangs on the Xiaomi/HyperOS/POCO boot logo or reboots into Mi Recovery after ADB debloating.",
+        "`com.xiaomi.finddevice` or `com.miui.securitycenter` (both load-bearing on MIUI/HyperOS) was disabled or uninstalled.",
+        [
+            "If ADB still responds briefly during boot, run `adb shell cmd package install-existing --user 0 com.xiaomi.finddevice` and `com.miui.securitycenter`, then `pm enable`.",
+            "If ADB is unreachable, enter Mi Recovery (Power + Volume Up) and restore via Mi Assistant or Factory Data Reset.",
+            "Never disable `com.xiaomi.finddevice` or `com.miui.securitycenter` on MIUI/HyperOS.",
+        ],
+        ["com.xiaomi.finddevice", "com.miui.securitycenter"],
+    ),
+    (
+        "phone-xiaomi-hyperos-gestures-notifications",
+        "Xiaomi / POCO HyperOS delayed notifications or broken full-screen gestures",
+        "notifications_gestures",
+        ["xiaomi", "redmi", "poco"],
+        ["xiaomi_hyperos"],
+        r"hyperos.*(notification|gesture)|miui.*(notification|gesture)|poco.*launcher.*gesture",
+        "Push notifications arrive late or system navigation gestures stop working after debloating or changing launchers.",
+        "System launcher (`com.miui.home` / `com.mi.android.globallauncher`) or battery/push helper services were disabled.",
+        [
+            "Re-enable the stock launcher (`adb shell pm enable --user 0 com.miui.home` or `com.mi.android.globallauncher`) to restore HyperOS navigation gestures.",
+            "Do not disable `com.miui.powerkeeper` without checking notification delivery; set messaging apps to No Restrictions in Battery settings.",
+            "Reboot after re-enabling stock launcher or notification services.",
+        ],
+        ["com.miui.home", "com.mi.android.globallauncher", "com.miui.powerkeeper"],
+    ),
+    (
+        "phone-pixel-call-screening-intelligence",
+        "Google Pixel Call Screening, Now Playing, or Live Caption stopped working",
+        "oem_features",
+        ["google"],
+        ["android_generic"],
+        r"call screen|now playing|live caption|system intelligence|private compute|pixel.*debloat",
+        "Pixel Call Screening, Now Playing, Live Caption, or Smart Reply stop working after ADB debloat.",
+        "Android System Intelligence (`com.google.android.as`) or Private Compute Services (`com.google.android.as.oss`) was disabled.",
+        [
+            "Run `adb shell pm enable --user 0 com.google.android.as` and `adb shell pm enable --user 0 com.google.android.as.oss`.",
+            "Reboot and re-verify Call Screening / Live Caption toggles inside Phone and Sound settings.",
+        ],
+        ["com.google.android.as", "com.google.android.as.oss"],
+    ),
+    (
+        "phone-android-rcs-carrier-services",
+        "RCS chat / Google Messages stuck connecting or failing after debloat",
+        "messaging_network",
+        ["all"],
+        ["android_generic", "samsung_oneui", "xiaomi_hyperos"],
+        r"\brcs\b|carrier services|google messages",
+        "RCS chat in Google Messages stays stuck on Setting Up / Connecting or fails to send.",
+        "Carrier Services (`com.google.android.ims`) or IMS/Play Services helpers were disabled.",
+        [
+            "Re-enable Carrier Services (`adb shell pm enable --user 0 com.google.android.ims`) and confirm Google Play Services (`com.google.android.gms`) is enabled.",
+            "Clear cache of Google Messages, toggle RCS off and back on, and reboot.",
+        ],
+        ["com.google.android.ims", "com.google.android.gms"],
+    ),
+    (
+        "phone-android-volte-vowifi-ims",
+        "VoLTE or Wi-Fi Calling (VoWiFi) disappeared after phone debloat",
+        "messaging_network",
+        ["all"],
+        ["android_generic", "samsung_oneui", "xiaomi_hyperos"],
+        r"volte|vowifi|wi-?fi calling|\bims\b",
+        "VoLTE icon vanishes, calls drop to 2G/3G, or Wi-Fi Calling toggle disappears.",
+        "OEM IMS, carrier config, or telephony entitlement packages were disabled.",
+        [
+            "Re-enable IMS and carrier entitlement packages from your `rollback.sh` backup.",
+            "Check `adb shell pm list packages -d --user 0 | grep -iE 'ims|carrier|epdg|wfc'` and re-enable any disabled telephony helpers.",
+            "Toggle Airplane Mode on/off or reboot.",
+        ],
+        ["com.android.phone", "com.google.android.ims"],
+    ),
+    (
+        "phone-android-webview-auto-signin",
+        "Apps crash on login screens or Android Auto fails after debloat",
+        "app_crashes",
+        ["all"],
+        ["android_generic", "samsung_oneui", "xiaomi_hyperos"],
+        r"webview|android auto|autofill",
+        "Banking/email apps crash when opening sign-in screens or Android Auto disconnects immediately.",
+        "Android System WebView (`com.google.android.webview`), Chrome, or Android Auto (`com.google.android.projection.gearhead`) was disabled.",
+        [
+            "Re-enable WebView: `adb shell pm enable --user 0 com.google.android.webview`.",
+            "For Android Auto, re-enable `com.google.android.projection.gearhead` and `com.google.android.tts`.",
+            "Reboot and verify WebView implementation in Settings > Developer options > WebView implementation.",
+        ],
+        ["com.google.android.webview", "com.google.android.projection.gearhead"],
+    ),
+    (
+        "phone-oneplus-oppo-realme-oplus-permissions",
+        "OnePlus / OPPO / Realme ADB permission errors, broken gestures, or delayed notifications",
+        "oem_features",
+        ["oneplus", "oppo", "realme"],
+        ["android_generic"],
+        r"oxygenos|coloros|realme ui|permission monitoring|com\.oplus|com\.heytap",
+        "ADB returns SecurityException on `pm disable-user`, or OxygenOS/ColorOS gestures, fingerprint, or notifications break.",
+        "Disable Permission Monitoring was not toggled in Developer options, or core `com.oplus.*` system/launcher packages were disabled.",
+        [
+            "In Settings > Developer options, enable 'Disable permission monitoring' (or 'USB debugging (Security settings)') before running ADB commands.",
+            "Re-enable stock launcher/system OPlus packages via `adb shell pm enable --user 0 <pkg>` if gestures or Settings crash.",
+            "Keep `com.oplus.battery` / core telephony services enabled to avoid notification failures.",
+        ],
+        ["com.oplus.launcher", "com.android.launcher"],
+    ),
+    (
+        "phone-motorola-actions-readyfor-glance",
+        "Motorola Moto Actions, Smart Connect (Ready For), or lock screen broken after debloat",
+        "oem_features",
+        ["motorola"],
+        ["android_generic"],
+        r"moto actions|ready for|smart connect|motorola.*debloat|com\.motorola",
+        "Chop-for-flashlight, twist-for-camera, Peek Display, or Ready For / Smart Connect stop working.",
+        "`com.motorola.actions`, `com.motorola.moto`, or Smart Connect helper packages were disabled.",
+        [
+            "Re-enable `com.motorola.actions` and `com.motorola.moto` via `adb shell pm enable --user 0 <pkg>`.",
+            "Only disable carrier/ad packages such as Live Lock Screen / Glance / AppBox rather than core `com.motorola.*` UX services.",
+        ],
+        ["com.motorola.actions", "com.motorola.moto"],
+    ),
+    (
+        "phone-nothing-glyph-launcher",
+        "Nothing OS Glyph Interface, Essential Notifications, or widgets broken after debloat",
+        "oem_features",
+        ["nothing"],
+        ["android_generic"],
+        r"nothing os|glyph|nothing.*debloat|com\.nothing",
+        "Glyph LED patterns, Essential Notifications, or Nothing widgets stop responding.",
+        "Core `com.nothing.*` Glyph or Nothing Launcher packages were disabled.",
+        [
+            "Run `adb shell pm list packages -d --user 0 | grep -i nothing` and re-enable affected `com.nothing.*` packages with `pm enable --user 0`.",
+            "Reboot the phone to re-initialize the Glyph service.",
+        ],
+        ["com.nothing.launcher"],
+    ),
+    (
+        "phone-sony-xperia-pro-apps-sidesense",
+        "Sony Xperia Photography/Video Pro, Side Sense, or audio enhancements broken",
+        "oem_features",
+        ["sony"],
+        ["android_generic"],
+        r"xperia|side sense|photography pro|cinema pro|dsee",
+        "Sony Pro camera apps, Side Sense bar, or DSEE/Dolby audio toggles disappear or crash.",
+        "Sony camera/audio framework or Side Sense system packages were disabled.",
+        [
+            "Re-enable disabled `com.sonymobile.*` packages from your `rollback.sh` script.",
+            "If bootlooped, use Sony Xperia Companion Software Repair on a computer.",
+        ],
+        [],
+    ),
+    (
+        "phone-vivo-honor-asus-oem-quirks",
+        "Vivo / iQOO, Honor MagicOS, or ASUS Zenfone/ROG Phone feature breakage after debloat",
+        "oem_features",
+        ["vivo", "honor", "asus"],
+        ["android_generic"],
+        r"funtouch|originos|magicos|airtriggers|armoury crate|com\.vivo|com\.hihonor|com\.asus",
+        "Background notifications stop, AirTriggers/Game Genie fail on ROG Phone, or MagicOS/Funtouch system UI crashes.",
+        "OEM-specific middleware (`com.vivo.*`, `com.hihonor.*`, `com.asus.*`) was disabled alongside ad bloat.",
+        [
+            "Re-enable the affected OEM package via `adb shell pm enable --user 0 <pkg>` and reboot.",
+            "On Vivo/Honor, leave core security/system launcher services enabled and disable only ad stores (V-Appstore/Hot Apps/App Market).",
+        ],
+        [],
+    ),
+]
+
+
+def extract_phone_troubleshooting(sources, evidence):
+    """Emit source-backed phone troubleshooting entries whenever matching pages or evidence exist."""
+    entries = []
+    source_list = list(sources.values())
+    for slug, title, cat, brands, plats, pat, symptom, cause, fixes, related in PHONE_TROUBLE_SPECS:
+        rx = re.compile(pat, re.I)
+        matched_urls = []
+        for s in source_list:
+            hay = f"{s.get('title', '')} {s.get('url', '')} {s.get('section', '')}"
+            if rx.search(hay):
+                matched_urls.append(s["url"])
+                if len(matched_urls) >= 3:
+                    break
+        if not matched_urls:
+            for e in evidence:
+                if rx.search(f"{e.get('package_id', '')} {e.get('breaks_what', '')} {e.get('excerpt', '')}"):
+                    if e["source_url"] not in matched_urls:
+                        matched_urls.append(e["source_url"])
+                    if len(matched_urls) >= 3:
+                        break
+        if matched_urls:
+            entries.append({
+                "slug": slug,
+                "title": title,
+                "category": cat,
+                "brands": brands,
+                "platforms": plats,
+                "symptom": symptom,
+                "cause": cause,
+                "fix_steps": fixes,
+                "related_packages": related,
+                "source_url": matched_urls[0],
+            })
+    return entries
 
 
 if __name__ == "__main__":

@@ -10,6 +10,11 @@ data/cleanyourtv_bundle.json
 data/manuals_bundle.json
 data/manual_searches.jsonl
 data/scraped_manuals.jsonl
+data/phone_raw_searches.jsonl
+data/phone_scraped_pages.jsonl
+data/phone_scraped_pages/
+data/phone_extracted_bundle.json
+data/phone_manuals_bundle.json
 .DS_Store
 *.log
 .env

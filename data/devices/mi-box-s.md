@@ -5,7 +5,7 @@
 - **Brand:** xiaomi
 - **Aliases:** Xiaomi Box S
 - **Firmware families:** Android TV
-- **Summary counts:** 164 settled-safe · 93 conflict-flagged · 76 do-not-touch · 11 procedures · 5 tested CleanYourTV models
+- **Summary counts:** 155 settled-safe · 93 conflict-flagged · 76 do-not-touch · 11 procedures · 5 tested CleanYourTV models
 - **Manual & recovery guide:** [Xiaomi Mi Box S manual](../manuals/xiaomi.md) · [Official doc](https://manuals.plus/asin/B0C817VD2T.pdf)
 
 ## Safety Rules
@@ -15,12 +15,11 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (164)
+## Settled-Safe Packages (155)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.miui.tv.analytics` | 8 | `adb shell pm disable-user --user 0 com.miui.tv.analytics` | `adb shell pm enable --user 0 com.miui.tv.analytics` |
-| `com.google.android.feedback` | 6 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.xiaomi.statistic` | 6 | `adb shell pm disable-user --user 0 com.xiaomi.statistic` | `adb shell pm enable --user 0 com.xiaomi.statistic` |
 | `com.miui.player` | 4 | `adb shell pm disable-user --user 0 com.miui.player` | `adb shell pm enable --user 0 com.miui.player` |
 | `com.miui.videoplayer` | 4 | `adb shell pm disable-user --user 0 com.miui.videoplayer` | `adb shell pm enable --user 0 com.miui.videoplayer` |
@@ -34,9 +33,7 @@
 | `com.xiaomi.gamecenter.sdk.service.mibox` | 2 | `adb shell pm disable-user --user 0 com.xiaomi.gamecenter.sdk.service.mibox` | `adb shell pm enable --user 0 com.xiaomi.gamecenter.sdk.service.mibox` |
 | `com.xiaomi.mitv.shop` | 2 | `adb shell pm disable-user --user 0 com.xiaomi.mitv.shop` | `adb shell pm enable --user 0 com.xiaomi.mitv.shop` |
 | `tv.alphonso.alphonso_eula` | 2 | `adb shell pm disable-user --user 0 tv.alphonso.alphonso_eula` | `adb shell pm enable --user 0 tv.alphonso.alphonso_eula` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
 | `com.android.providers.calendar` | 13 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
-| `com.android.cts.priv.ctsshim` | 12 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.cts.ctsshim` | 11 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `tv.anoki.acr.controller` | 9 | `adb shell pm disable-user --user 0 tv.anoki.acr.controller` | `adb shell pm enable --user 0 tv.anoki.acr.controller` |
@@ -47,7 +44,6 @@
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -59,8 +55,12 @@
 | `com.apps.channels` | 4 | `adb shell pm disable-user --user 0 com.apps.channels` | `adb shell pm enable --user 0 com.apps.channels` |
 | `com.apps.eshow` | 4 | `adb shell pm disable-user --user 0 com.apps.eshow` | `adb shell pm enable --user 0 com.apps.eshow` |
 | `com.apps.wifihotspot` | 4 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
+| `com.cvte.tv.weather` | 4 | `adb shell pm disable-user --user 0 com.cvte.tv.weather` | `adb shell pm enable --user 0 com.cvte.tv.weather` |
+| `com.cvte.wonder.cloud.service` | 4 | `adb shell pm disable-user --user 0 com.cvte.wonder.cloud.service` | `adb shell pm enable --user 0 com.cvte.wonder.cloud.service` |
+| `com.google.android.backuptransport` | 4 | `adb shell pm disable-user --user 0 com.google.android.backuptransport` | `adb shell pm enable --user 0 com.google.android.backuptransport` |
+| `com.htc.hyk_test` | 4 | `adb shell pm disable-user --user 0 com.htc.hyk_test` | `adb shell pm enable --user 0 com.htc.hyk_test` |
 
-_Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 155. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (93)
 
@@ -142,13 +142,13 @@ _Showing top 40 of 164. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `android-tv-mi-box-s-launcher-replace` | `launcher_replace` | Android TV 9, HyperOS 2 | `safe` | 1 | 3 | 2026-12-23 |
-| `android-tv-mi-box-s-adb-disable` | `adb_disable` | Android TV 9, Google TV 11, HyperOS 2 | `conflict_flagged` | 22 | 32 | 2026-12-23 |
-| `android-tv-mi-box-s-ad-telemetry-removal` | `ad_telemetry_removal` | Android 12, Android TV 9, Google TV 11 | `conflict_flagged` | 9 | 6 | 2026-12-23 |
-| `android-tv-mi-box-s-adb-uninstall-user0` | `adb_uninstall_user0` | Android TV 9 | `conflict_flagged` | 46 | 8 | 2026-12-23 |
+| `android-tv-mi-box-s-adb-disable` | `adb_disable` | Android TV 9, Google TV 11, HyperOS 2 | `conflict_flagged` | 17 | 37 | 2026-12-23 |
+| `android-tv-mi-box-s-ad-telemetry-removal` | `ad_telemetry_removal` | Android 12, Android TV 9, Google TV 11 | `conflict_flagged` | 7 | 8 | 2026-12-23 |
+| `android-tv-mi-box-s-adb-uninstall-user0` | `adb_uninstall_user0` | Android TV 9 | `conflict_flagged` | 36 | 18 | 2026-12-23 |
 | `android-tv-mi-box-s-rollback` | `rollback` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

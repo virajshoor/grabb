@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S25",
+    "query": "Samsung Galaxy S25 One UI 7 debloat ADB safe packages list XDA"
+  },
+  {
+    "id": 2,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S25",
+    "query": "Samsung Galaxy S25 packages not to disable bootloop warning"
+  },
+  {
+    "id": 3,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S25",
+    "query": "Samsung Galaxy S25 remove Samsung bloatware without root ADB"
+  },
+  {
+    "id": 4,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S25",
+    "query": "Samsung Galaxy S25 official user manual PDF support samsung.com"
+  },
+  {
+    "id": 5,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S25",
+    "query": "Samsung Galaxy S25 recovery mode factory reset buttons guide"
+  },
+  {
+    "id": 6,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S24",
+    "query": "Samsung Galaxy S24 Ultra One UI 7 debloat safe list XDA reddit"
+  },
+  {
+    "id": 7,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S24",
+    "query": "Samsung Galaxy S24 debloat broke Knox Samsung Wallet Play Integrity fix"
+  },
+  {
+    "id": 8,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S24",
+    "query": "Samsung Galaxy S24 debloat broke Galaxy AI DeX Good Lock fix"
+  },
+  {
+    "id": 9,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S24",
+    "query": "Samsung Galaxy S24 debloat broke RCS notifications VoWiFi fix"
+  },
+  {
+    "id": 10,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S24",
+    "query": "Samsung Galaxy S24 restore disabled packages pm enable recovery"
+  },
+  {
+    "id": 11,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S23",
+    "query": "Samsung Galaxy S23 One UI 6 7 debloat safe ADB packages XDA"
+  },
+  {
+    "id": 12,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S23",
+    "query": "Samsung Galaxy S23 debloat bootloop packages never disable"
+  },
+  {
+    "id": 13,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S23",
+    "query": "Samsung Galaxy S23 remove telemetry ads ADB packages"
+  },
+  {
+    "id": 14,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy S23",
+    "query": "Samsung Galaxy S23 official user manual support samsung.com"
+  },
+  {
+    "id": 15,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy A55",
+    "query": "Samsung Galaxy A55 One UI 7 debloat safe packages list XDA"
+  },
+  {
+    "id": 16,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy A55",
+    "query": "Samsung Galaxy A55 debloat broke settings WiFi notifications fix"
+  },
+  {
+    "id": 17,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy A55",
+    "query": "Samsung Galaxy A55 official user manual support samsung.com"
+  },
+  {
+    "id": 18,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy A35",
+    "query": "Samsung Galaxy A35 debloat ADB safe packages list reddit XDA"
+  },
+  {
+    "id": 19,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy A35",
+    "query": "Samsung Galaxy A35 packages never disable bootloop warning"
+  },
+  {
+    "id": 20,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy A35",
+    "query": "Samsung Galaxy A35 official user manual support samsung.com"
+  },
+  {
+    "id": 21,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy M35",
+    "query": "Samsung Galaxy M35 debloat ADB safe list remove AppCloud Glance"
+  },
+  {
+    "id": 22,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy M35",
+    "query": "Samsung Galaxy M35 official user manual recovery mode samsung.com"
+  },
+  {
+    "id": 23,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Z Fold",
+    "query": "Samsung Galaxy Z Fold 6 debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 24,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Z Fold",
+    "query": "Samsung Galaxy Z Fold debloat broke cover screen Flex Mode DeX fix"
+  },
+  {
+    "id": 25,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Z Fold",
+    "query": "Samsung Galaxy Z Fold 6 official user manual support samsung.com"
+  },
+  {
+    "id": 26,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Z Flip",
+    "query": "Samsung Galaxy Z Flip 6 debloat safe ADB packages cover screen warning"
+  },
+  {
+    "id": 27,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Z Flip",
+    "query": "Samsung Galaxy Z Flip 6 official user manual support samsung.com"
+  },
+  {
+    "id": 28,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Tab",
+    "query": "Samsung Galaxy Tab S9 S10 debloat safe ADB packages S Pen DeX warning"
+  },
+  {
+    "id": 29,
+    "section": "Samsung phones",
+    "device": "Samsung Galaxy Tab",
+    "query": "Samsung Galaxy Tab S9 S10 official user manual support samsung.com"
+  },
+  {
+    "id": 30,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 debloat safe packages list github XDA"
+  },
+  {
+    "id": 31,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 disable telemetry Bixby Game Optimizing Service ADB"
+  },
+  {
+    "id": 32,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 packages not to remove bootloop Knox warning"
+  },
+  {
+    "id": 33,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 remove Aura AppCloud ironSource carrier bloat ADB"
+  },
+  {
+    "id": 34,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 debloat broke Quick Share Link to Windows fix"
+  },
+  {
+    "id": 35,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 debloat broke Modes and Routines Good Lock fix"
+  },
+  {
+    "id": 36,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 disable software update OTA ADB packages warning"
+  },
+  {
+    "id": 37,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 7 USB debugging developer options official guide"
+  },
+  {
+    "id": 38,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI 6 debloat broke fingerprint lock screen recovery"
+  },
+  {
+    "id": 39,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI debloat broke Secure Folder Samsung Pass fix"
+  },
+  {
+    "id": 40,
+    "section": "Samsung phones",
+    "device": "Samsung One UI 7",
+    "query": "Samsung One UI debloat github safe list pm disable-user"
+  },
+  {
+    "id": 41,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 15",
+    "query": "Xiaomi 15 HyperOS 2 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 42,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 15",
+    "query": "Xiaomi 15 packages never disable bootloop warning HyperOS"
+  },
+  {
+    "id": 43,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 15",
+    "query": "Xiaomi 15 official user manual support mi.com"
+  },
+  {
+    "id": 44,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 14",
+    "query": "Xiaomi 14 HyperOS 2 debloat safe packages list XDA github"
+  },
+  {
+    "id": 45,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 14",
+    "query": "Xiaomi 14 debloat bootloop com.xiaomi.finddevice security center warning"
+  },
+  {
+    "id": 46,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 14",
+    "query": "Xiaomi 14 debloat broke notifications gestures launcher fix"
+  },
+  {
+    "id": 47,
+    "section": "Xiaomi phones",
+    "device": "Xiaomi 14",
+    "query": "Xiaomi 14 official user manual recovery mode mi.com"
+  },
+  {
+    "id": 48,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 14",
+    "query": "Redmi Note 14 HyperOS debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 49,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 14",
+    "query": "Redmi Note 14 remove ads MSA daemon GetApps Glance ADB"
+  },
+  {
+    "id": 50,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 14",
+    "query": "Redmi Note 14 debloat bootloop packages never disable warning"
+  },
+  {
+    "id": 51,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 14",
+    "query": "Redmi Note 14 debloat broke notifications WiFi settings fix"
+  },
+  {
+    "id": 52,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 14",
+    "query": "Redmi Note 14 official user manual support mi.com"
+  },
+  {
+    "id": 53,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 13",
+    "query": "Redmi Note 13 HyperOS 2 safe debloat packages list XDA github"
+  },
+  {
+    "id": 54,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 13",
+    "query": "Redmi Note 13 debloat bootloop recovery Mi Assistant factory reset"
+  },
+  {
+    "id": 55,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 13",
+    "query": "Redmi Note 13 remove ads telemetry ADB pm disable-user"
+  },
+  {
+    "id": 56,
+    "section": "Xiaomi phones",
+    "device": "Redmi Note 13",
+    "query": "Redmi Note 13 official user manual support mi.com"
+  },
+  {
+    "id": 57,
+    "section": "Xiaomi phones",
+    "device": "Redmi 13C",
+    "query": "Redmi 13C HyperOS debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 58,
+    "section": "Xiaomi phones",
+    "device": "Redmi 13C",
+    "query": "Redmi 13C remove bloatware ads without root ADB"
+  },
+  {
+    "id": 59,
+    "section": "Xiaomi phones",
+    "device": "Redmi 13C",
+    "query": "Redmi 13C official user manual recovery mode mi.com"
+  },
+  {
+    "id": 60,
+    "section": "Xiaomi phones",
+    "device": "POCO X7",
+    "query": "POCO X7 Pro HyperOS 2 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 61,
+    "section": "Xiaomi phones",
+    "device": "POCO X7",
+    "query": "POCO X7 Pro remove ads bloatware ADB packages warning"
+  },
+  {
+    "id": 62,
+    "section": "Xiaomi phones",
+    "device": "POCO X7",
+    "query": "POCO X7 Pro official user manual support po.co mi.com"
+  },
+  {
+    "id": 63,
+    "section": "Xiaomi phones",
+    "device": "POCO X6",
+    "query": "POCO X6 Pro HyperOS 2 safe debloat ADB packages list XDA"
+  },
+  {
+    "id": 64,
+    "section": "Xiaomi phones",
+    "device": "POCO X6",
+    "query": "POCO X6 debloat broke gestures POCO Launcher notifications fix"
+  },
+  {
+    "id": 65,
+    "section": "Xiaomi phones",
+    "device": "POCO X6",
+    "query": "POCO X6 official user manual support po.co mi.com"
+  },
+  {
+    "id": 66,
+    "section": "Xiaomi phones",
+    "device": "POCO F6",
+    "query": "POCO F6 Pro HyperOS 2 safe debloat ADB packages list XDA github"
+  },
+  {
+    "id": 67,
+    "section": "Xiaomi phones",
+    "device": "POCO F6",
+    "query": "POCO F6 debloat bootloop packages never remove warning"
+  },
+  {
+    "id": 68,
+    "section": "Xiaomi phones",
+    "device": "POCO F6",
+    "query": "POCO F6 official user manual support po.co mi.com"
+  },
+  {
+    "id": 69,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 debloat safe packages list github XDA"
+  },
+  {
+    "id": 70,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 packages never disable bootloop com.miui.securitycenter"
+  },
+  {
+    "id": 71,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 remove MSA daemon analytics telemetry ADB"
+  },
+  {
+    "id": 72,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 debloat broke full screen gestures third party launcher fix"
+  },
+  {
+    "id": 73,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 debloat broke delayed push notifications Battery Saver fix"
+  },
+  {
+    "id": 74,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 debloat broke Second Space Dual Apps Mi Cloud fix"
+  },
+  {
+    "id": 75,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "HyperOS 2 restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 76,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "Xiaomi HyperOS debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 77,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "Xiaomi HyperOS disable GetApps Wallpaper Carousel App Vault ADB"
+  },
+  {
+    "id": 78,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "Xiaomi HyperOS USB debugging security settings developer options guide"
+  },
+  {
+    "id": 79,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "MIUI 14 HyperOS debloat github safe package list"
+  },
+  {
+    "id": 80,
+    "section": "Xiaomi phones",
+    "device": "HyperOS 2",
+    "query": "Xiaomi HyperOS bootloop recovery wipe data without losing data ADB"
+  },
+  {
+    "id": 81,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 9 Android 15 debloat ADB safe packages list XDA"
+  },
+  {
+    "id": 82,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 9 Pro debloat remove telemetry AI Core ADB reddit"
+  },
+  {
+    "id": 83,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 8 8a debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 84,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 7 8 9 packages never disable bootloop warning"
+  },
+  {
+    "id": 85,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat remove bloatware without root ADB github"
+  },
+  {
+    "id": 86,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel disable Android System Intelligence Private Compute Services ADB"
+  },
+  {
+    "id": 87,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel disable Google telemetry Digital Wellbeing Device Personalization ADB"
+  },
+  {
+    "id": 88,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel disable Pixel Tips SafetyHub Personal Safety ADB warning"
+  },
+  {
+    "id": 89,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke Call Screening Now Playing Live Caption fix"
+  },
+  {
+    "id": 90,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke RCS Carrier Services Google Messages fix"
+  },
+  {
+    "id": 91,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke Play Integrity Google Wallet banking fix"
+  },
+  {
+    "id": 92,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke Pixel Launcher recent apps gestures fix"
+  },
+  {
+    "id": 93,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke WiFi Bluetooth Android Auto fix"
+  },
+  {
+    "id": 94,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke camera Google Photos Magic Editor fix"
+  },
+  {
+    "id": 95,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat bootloop recovery rescue mode ADB sideload"
+  },
+  {
+    "id": 96,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 97,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel Android 15 safe debloat list forum XDA"
+  },
+  {
+    "id": 98,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel Android 16 safe debloat ADB packages warning"
+  },
+  {
+    "id": 99,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel disable OTA system updates ADB packages"
+  },
+  {
+    "id": 100,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel replace launcher ADB debloat gestures warning"
+  },
+  {
+    "id": 101,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel degoogle ADB packages without custom ROM reddit"
+  },
+  {
+    "id": 102,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel remove Google Assistant Gemini app ADB packages"
+  },
+  {
+    "id": 103,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke Emergency SOS notifications fix"
+  },
+  {
+    "id": 104,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke Settings app permissions crash fix"
+  },
+  {
+    "id": 105,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 9 official user manual help support.google.com"
+  },
+  {
+    "id": 106,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 8 official user manual help support.google.com"
+  },
+  {
+    "id": 107,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel factory reset recovery mode official guide support.google.com"
+  },
+  {
+    "id": 108,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel enable USB debugging developer options OEM unlocking guide"
+  },
+  {
+    "id": 109,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel 9a debloat safe packages list reddit XDA"
+  },
+  {
+    "id": 110,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel Tablet debloat safe ADB packages list"
+  },
+  {
+    "id": 111,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat github safe list pm disable-user"
+  },
+  {
+    "id": 112,
+    "section": "Google Pixel phones",
+    "device": "Google Pixel",
+    "query": "Google Pixel debloat broke VoLTE WiFi calling IMS fix"
+  },
+  {
+    "id": 113,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus 13 OxygenOS 15 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 114,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus 12 OxygenOS 14 15 debloat safe packages list XDA github"
+  },
+  {
+    "id": 115,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus 12R 13R OxygenOS debloat safe ADB packages list"
+  },
+  {
+    "id": 116,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus Nord 4 Nord CE 4 debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 117,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS 15 packages never disable bootloop warning"
+  },
+  {
+    "id": 118,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS 14 packages not to disable debloat warning"
+  },
+  {
+    "id": 119,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus remove HeyTap OPlus Shelf bloatware ADB packages"
+  },
+  {
+    "id": 120,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus disable telemetry analytics HeyTap Cloud ADB"
+  },
+  {
+    "id": 121,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus remove Global Search Lock Screen Magazine ads ADB"
+  },
+  {
+    "id": 122,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke fingerprint Alert Slider gestures fix"
+  },
+  {
+    "id": 123,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke notifications battery optimization fix"
+  },
+  {
+    "id": 124,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke Settings app launcher crash fix"
+  },
+  {
+    "id": 125,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke WiFi Bluetooth VoLTE fix"
+  },
+  {
+    "id": 126,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 127,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke camera gallery Quick Share fix"
+  },
+  {
+    "id": 128,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat bootloop bricked recovery mode fix"
+  },
+  {
+    "id": 129,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 130,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus disable OTA updates com.oplus.ota ADB warning"
+  },
+  {
+    "id": 131,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus replace launcher OxygenOS gestures ADB warning"
+  },
+  {
+    "id": 132,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS 15 safe debloat github repository list"
+  },
+  {
+    "id": 133,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke Clone Phone O-Roaming fix"
+  },
+  {
+    "id": 134,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke Always On Display Zen Space fix"
+  },
+  {
+    "id": 135,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS debloat broke App Lock Hidden Space fix"
+  },
+  {
+    "id": 136,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus 11 OxygenOS 14 15 debloat safe ADB packages XDA"
+  },
+  {
+    "id": 137,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus Open OxygenOS debloat safe ADB packages warning"
+  },
+  {
+    "id": 138,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus 13 official user manual support oneplus.com"
+  },
+  {
+    "id": 139,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus 12 official user manual support oneplus.com"
+  },
+  {
+    "id": 140,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus Nord 4 official user manual support oneplus.com"
+  },
+  {
+    "id": 141,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus recovery mode factory reset buttons official guide"
+  },
+  {
+    "id": 142,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus enable USB debugging developer options OxygenOS guide"
+  },
+  {
+    "id": 143,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus OxygenOS remove com.heytap com.oplus telemetry list"
+  },
+  {
+    "id": 144,
+    "section": "OnePlus phones",
+    "device": "OnePlus Phone",
+    "query": "OnePlus debloat forum safe list XDA reddit"
+  },
+  {
+    "id": 145,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Edge 50 Pro Ultra debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 146,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Moto G Power G Stylus 2024 2025 debloat safe ADB packages"
+  },
+  {
+    "id": 147,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Razr 50 40 Ultra debloat safe ADB packages cover screen warning"
+  },
+  {
+    "id": 148,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Hello UI Android 14 15 debloat safe packages list XDA"
+  },
+  {
+    "id": 149,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola MyUX debloat safe ADB packages list github reddit"
+  },
+  {
+    "id": 150,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola remove Live Lock Screen Glance Taboola bloatware ADB"
+  },
+  {
+    "id": 151,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola remove Moto App Manager Mobile Services carrier bloat ADB"
+  },
+  {
+    "id": 152,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola disable telemetry Motorola Privacy Feedback ADB packages"
+  },
+  {
+    "id": 153,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola packages never disable bootloop warning com.motorola"
+  },
+  {
+    "id": 154,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke Moto Actions chop flashlight twist camera fix"
+  },
+  {
+    "id": 155,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke Ready For Smart Connect desktop mode fix"
+  },
+  {
+    "id": 156,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke WiFi Bluetooth notifications fix"
+  },
+  {
+    "id": 157,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke settings app launcher gestures fix"
+  },
+  {
+    "id": 158,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke fingerprint lock screen recovery fix"
+  },
+  {
+    "id": 159,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat bootloop bricked recovery mode factory reset"
+  },
+  {
+    "id": 160,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 161,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola disable OTA updates ADB packages warning"
+  },
+  {
+    "id": 162,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola replace launcher ADB debloat gestures warning"
+  },
+  {
+    "id": 163,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke Dolby Atmos Moto Display Peek Display fix"
+  },
+  {
+    "id": 164,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 165,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Edge 50 official user manual support motorola.com"
+  },
+  {
+    "id": 166,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Moto G 2024 2025 official user manual support motorola.com"
+  },
+  {
+    "id": 167,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola Razr official user manual support motorola.com"
+  },
+  {
+    "id": 168,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola factory reset recovery mode button combo official guide"
+  },
+  {
+    "id": 169,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola enable USB debugging developer options official guide"
+  },
+  {
+    "id": 170,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola ThinkPhone debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 171,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola debloat github safe package list pm disable-user"
+  },
+  {
+    "id": 172,
+    "section": "Motorola phones",
+    "device": "Motorola Phone",
+    "query": "Motorola remove AppBox Digital Turbine ironSource ADB packages"
+  },
+  {
+    "id": 173,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 2 Nothing OS 3.0 debloat ADB safe packages list XDA"
+  },
+  {
+    "id": 174,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 2a Plus Nothing OS debloat safe ADB packages reddit"
+  },
+  {
+    "id": 175,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 3a Pro Nothing OS 3 debloat safe ADB packages"
+  },
+  {
+    "id": 176,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "CMF Phone 1 Nothing OS debloat safe ADB packages list XDA reddit"
+  },
+  {
+    "id": 177,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS 2.6 3.0 packages never disable bootloop warning"
+  },
+  {
+    "id": 178,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS remove bloatware Google apps telemetry without root ADB"
+  },
+  {
+    "id": 179,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat broke Glyph Interface Essential Notifications fix"
+  },
+  {
+    "id": 180,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat broke Nothing Launcher widgets gestures fix"
+  },
+  {
+    "id": 181,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat broke settings app WiFi Bluetooth fix"
+  },
+  {
+    "id": 182,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat broke camera gallery recorder fix"
+  },
+  {
+    "id": 183,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 184,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat bootloop recovery mode fastboot fix"
+  },
+  {
+    "id": 185,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 186,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS disable OTA updates telemetry ADB packages"
+  },
+  {
+    "id": 187,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS replace launcher ADB debloat warning"
+  },
+  {
+    "id": 188,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 1 Nothing OS debloat safe ADB packages XDA"
+  },
+  {
+    "id": 189,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone debloat github safe list pm disable-user"
+  },
+  {
+    "id": 190,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS debloat broke lock screen fingerprint AOD fix"
+  },
+  {
+    "id": 191,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 2 official user guide support nothing.tech"
+  },
+  {
+    "id": 192,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 2a official user guide support nothing.tech"
+  },
+  {
+    "id": 193,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone 3a official user guide support nothing.tech"
+  },
+  {
+    "id": 194,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone factory reset recovery mode buttons official guide"
+  },
+  {
+    "id": 195,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing Phone enable USB debugging developer options guide"
+  },
+  {
+    "id": 196,
+    "section": "Nothing phones",
+    "device": "Nothing Phone",
+    "query": "Nothing OS disable Essential Space AI features ADB packages"
+  },
+  {
+    "id": 197,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia 1 VI V debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 198,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia 5 V 10 VI debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 199,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia Android 14 15 safe debloat packages list github"
+  },
+  {
+    "id": 200,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia packages never disable bootloop warning"
+  },
+  {
+    "id": 201,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia remove bloatware Facebook LinkedIn Bravia Core ADB"
+  },
+  {
+    "id": 202,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia disable telemetry Sony analytics ADB packages"
+  },
+  {
+    "id": 203,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat broke Photography Pro Cinema Pro Video Pro fix"
+  },
+  {
+    "id": 204,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat broke Side Sense Game Enhancer Creator Mode fix"
+  },
+  {
+    "id": 205,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat broke Dolby Atmos DSEE Ultimate audio fix"
+  },
+  {
+    "id": 206,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat broke settings WiFi Bluetooth notifications fix"
+  },
+  {
+    "id": 207,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat broke fingerprint launcher gestures fix"
+  },
+  {
+    "id": 208,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat bootloop bricked Xperia Companion recovery fix"
+  },
+  {
+    "id": 209,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 210,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia disable OTA updates ADB packages warning"
+  },
+  {
+    "id": 211,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 212,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia 1 VI official Help Guide manual helpguide.sony.net"
+  },
+  {
+    "id": 213,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia 5 V official Help Guide manual helpguide.sony.net"
+  },
+  {
+    "id": 214,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia 10 VI official Help Guide manual helpguide.sony.net"
+  },
+  {
+    "id": 215,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia factory reset recovery mode official guide sony.com"
+  },
+  {
+    "id": 216,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia enable USB debugging developer options guide"
+  },
+  {
+    "id": 217,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia debloat safe list XDA forum"
+  },
+  {
+    "id": 218,
+    "section": "Sony Xperia phones",
+    "device": "Sony Xperia",
+    "query": "Sony Xperia remove carrier bloatware ADB pm disable-user"
+  },
+  {
+    "id": 219,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS 14 15 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 220,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO Find X7 X8 Pro ColorOS debloat safe ADB packages list"
+  },
+  {
+    "id": 221,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO Reno 12 13 ColorOS debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 222,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS packages never disable bootloop warning com.oplus"
+  },
+  {
+    "id": 223,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS remove HeyTap App Market Hot Apps ads ADB"
+  },
+  {
+    "id": 224,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS disable telemetry Global Search Lockscreen Magazine ADB"
+  },
+  {
+    "id": 225,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat broke notifications background apps fix"
+  },
+  {
+    "id": 226,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat broke gestures launcher settings app fix"
+  },
+  {
+    "id": 227,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat broke WiFi Bluetooth fingerprint fix"
+  },
+  {
+    "id": 228,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 229,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat bootloop recovery mode factory reset fix"
+  },
+  {
+    "id": 230,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 231,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS disable OTA software updates ADB warning"
+  },
+  {
+    "id": 232,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat github safe list pm disable-user"
+  },
+  {
+    "id": 233,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS USB debugging permission monitoring developer options"
+  },
+  {
+    "id": 234,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO Find X8 official user manual support oppo.com"
+  },
+  {
+    "id": 235,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO Reno 12 13 official user manual support oppo.com"
+  },
+  {
+    "id": 236,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO phone factory reset recovery mode official support oppo.com"
+  },
+  {
+    "id": 237,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS remove Glance FinShell Pay bloatware ADB"
+  },
+  {
+    "id": 238,
+    "section": "OPPO phones",
+    "device": "OPPO ColorOS",
+    "query": "OPPO ColorOS debloat broke Quick Share O-Share Clone Phone fix"
+  },
+  {
+    "id": 239,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI 5 6 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 240,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme GT 6 GT 7 Pro debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 241,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme 12 13 Pro Narzo debloat safe ADB packages list"
+  },
+  {
+    "id": 242,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI packages never disable bootloop warning com.oplus com.heytap"
+  },
+  {
+    "id": 243,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI remove ads Glance App Market Hot Games Hot Apps ADB"
+  },
+  {
+    "id": 244,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI disable telemetry HeyTap analytics FinShell ADB"
+  },
+  {
+    "id": 245,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI debloat broke notifications settings launcher fix"
+  },
+  {
+    "id": 246,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI debloat broke WiFi fingerprint gestures fix"
+  },
+  {
+    "id": 247,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI debloat bootloop recovery mode factory reset fix"
+  },
+  {
+    "id": 248,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 249,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI disable OTA updates ADB packages warning"
+  },
+  {
+    "id": 250,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI debloat github safe package list pm disable-user"
+  },
+  {
+    "id": 251,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 252,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme GT 6 official user manual support realme.com"
+  },
+  {
+    "id": 253,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme phone factory reset recovery mode official guide realme.com"
+  },
+  {
+    "id": 254,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme enable USB debugging developer options disable permission monitoring"
+  },
+  {
+    "id": 255,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme UI debloat broke battery optimization Game Space fix"
+  },
+  {
+    "id": 256,
+    "section": "Realme phones",
+    "device": "Realme UI",
+    "query": "Realme remove bloatware without root ADB XDA"
+  },
+  {
+    "id": 257,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo Funtouch OS 14 15 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 258,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo X100 X200 Pro OriginOS Funtouch debloat safe ADB packages"
+  },
+  {
+    "id": 259,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "iQOO 12 13 Neo 9 Funtouch OS debloat safe ADB packages list XDA"
+  },
+  {
+    "id": 260,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo Funtouch OS packages never disable bootloop warning com.vivo"
+  },
+  {
+    "id": 261,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo remove V-Appstore Hot Apps Hot Games Browser ads ADB"
+  },
+  {
+    "id": 262,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo disable telemetry analytics iManager EasyShare ADB warning"
+  },
+  {
+    "id": 263,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo Funtouch OS debloat broke notifications launcher gestures fix"
+  },
+  {
+    "id": 264,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo Funtouch OS debloat broke settings WiFi fingerprint fix"
+  },
+  {
+    "id": 265,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo Funtouch OS debloat bootloop recovery mode factory reset fix"
+  },
+  {
+    "id": 266,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo restore disabled packages pm enable rollback ADB"
+  },
+  {
+    "id": 267,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo disable OTA updates ADB packages warning"
+  },
+  {
+    "id": 268,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo OriginOS debloat safe ADB packages list XDA github"
+  },
+  {
+    "id": 269,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo Funtouch OS debloat broke banking apps Play Integrity fix"
+  },
+  {
+    "id": 270,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo X100 X200 official user manual support vivo.com"
+  },
+  {
+    "id": 271,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "iQOO phone official user manual support iqoo.com vivo.com"
+  },
+  {
+    "id": 272,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo phone factory reset recovery mode official guide vivo.com"
+  },
+  {
+    "id": 273,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo enable USB debugging developer options security settings guide"
+  },
+  {
+    "id": 274,
+    "section": "Vivo / iQOO phones",
+    "device": "Vivo Funtouch OS",
+    "query": "Vivo remove bloatware without root ADB pm disable-user"
+  },
+  {
+    "id": 275,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor MagicOS 8 9 debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 276,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor Magic 6 7 Pro debloat safe ADB packages warning"
+  },
+  {
+    "id": 277,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor MagicOS packages never disable bootloop warning com.hihonor"
+  },
+  {
+    "id": 278,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor MagicOS remove bloatware App Market telemetry ADB"
+  },
+  {
+    "id": 279,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor MagicOS debloat broke notifications gestures Magic Portal fix"
+  },
+  {
+    "id": 280,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor MagicOS official user manual support honor.com"
+  },
+  {
+    "id": 281,
+    "section": "Honor & ASUS phones",
+    "device": "Honor MagicOS",
+    "query": "Honor phone factory reset recovery mode official guide honor.com"
+  },
+  {
+    "id": 282,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS Zenfone 10 11 Ultra debloat ADB safe packages list XDA reddit"
+  },
+  {
+    "id": 283,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS ROG Phone 8 9 debloat safe ADB packages Armoury Crate warning"
+  },
+  {
+    "id": 284,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS phone packages never disable bootloop warning com.asus"
+  },
+  {
+    "id": 285,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS Zenfone ROG Phone debloat broke AirTriggers Game Genie fix"
+  },
+  {
+    "id": 286,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS Zenfone official user manual support asus.com"
+  },
+  {
+    "id": 287,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS ROG Phone official user manual support asus.com"
+  },
+  {
+    "id": 288,
+    "section": "Honor & ASUS phones",
+    "device": "ASUS Phone",
+    "query": "ASUS phone factory reset recovery mode official guide asus.com"
+  },
+  {
+    "id": 289,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone ADB debloat packages never disable bootloop list XDA"
+  },
+  {
+    "id": 290,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone debloat broke Play Integrity SafetyNet banking apps fix"
+  },
+  {
+    "id": 291,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone debloat broke Android Auto WebView autofill fix"
+  },
+  {
+    "id": 292,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone debloat broke RCS Google Messages Carrier Services fix"
+  },
+  {
+    "id": 293,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone debloat broke VoLTE VoWiFi IMS calling fix"
+  },
+  {
+    "id": 294,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone pm disable-user bootloop recovery safe mode ADB rollback"
+  },
+  {
+    "id": 295,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone debloat broke notification shade quick settings SystemUI fix"
+  },
+  {
+    "id": 296,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Android Generic",
+    "query": "Android phone remove Digital Turbine Mobile Services Manager carrier bloat ADB"
+  },
+  {
+    "id": 297,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Apple iPhone",
+    "query": "Apple iPhone 16 iOS 18 official user guide support.apple.com"
+  },
+  {
+    "id": 298,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Apple iPhone",
+    "query": "Apple iPhone 15 iOS 18 official user guide support.apple.com"
+  },
+  {
+    "id": 299,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Apple iPhone",
+    "query": "Apple iPhone recovery mode DFU restore official guide support.apple.com"
+  },
+  {
+    "id": 300,
+    "section": "Cross-phone failures & iPhone manuals",
+    "device": "Apple iPhone",
+    "query": "Apple iPhone disable analytics ads tracking privacy hardening guide"
+  }
+]

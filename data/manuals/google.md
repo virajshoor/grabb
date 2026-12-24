@@ -34,10 +34,9 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ### Sources
 
 - [Reset your Pixel phone manually with Fastboot mode](https://support.google.com/pixelphone/answer/16493042?hl=en)
-- [How to Enable Developer Options on Android & Pixels (6 Secret ...](https://support.google.com/android/community-guide/273205728/how-to-enable-developer-options-on-android-pixels-6-secret-android-tips?hl=en) (2024-05-07)
-- [Factory images for Google Pixel / Android Developers](https://developer.android.com/about/versions/16/download)
-- [Factory images for Google Pixel / Android Developers](https://developer.android.com/about/versions/16/qpr2/download)
-- [Factory images for Google Pixel / Android Developers](https://developer.android.com/about/versions/16/qpr3/download)
+- [How to factory reset your Google Pixel phone](https://support.google.com/pixelphone/answer/4596836?hl=en)
+- [Google Help](https://support.google.com/?hl=en)
+- [Live Caption: Caption media & calls on your device - Google Help](https://support.google.com/accessibility/android/answer/9350862?hl=en)
 
 ## Android TV (Platform Guide)
 

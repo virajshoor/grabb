@@ -5,7 +5,7 @@
 - **Brand:** xgimi
 - **Aliases:** XGIMI Horizon, XGIMI MoGo, XGIMI RS10, G0035, G0074, MediaTek m7332, MediaTek m7642, WK03K, WK08K, WM03H, XK03H, XR13A, xgimi horizon 20, xgimi horizon s pro, xgimi mogo 2, xgimi mogo 3 pro, xgimi mogo 4, xgimi mogo 4 laser
 - **Firmware families:** Android TV 11, Google TV 14
-- **Summary counts:** 177 settled-safe · 81 conflict-flagged · 64 do-not-touch · 7 procedures · 9 tested CleanYourTV models
+- **Summary counts:** 166 settled-safe · 81 conflict-flagged · 64 do-not-touch · 7 procedures · 9 tested CleanYourTV models
 - **Manual & recovery guide:** [XGIMI Projector manual](../manuals/xgimi.md) · [Official doc](https://global.xgimi.com/pages/product-support)
 
 ## Safety Rules
@@ -15,12 +15,11 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (177)
+## Settled-Safe Packages (166)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.xgimi.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.xgimi.bugreportsender` | `adb shell pm enable --user 0 com.xgimi.bugreportsender` |
-| `com.google.android.feedback` | 7 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.xgimi.atvwifiverify` | 6 | `adb shell pm disable-user --user 0 com.xgimi.atvwifiverify` | `adb shell pm enable --user 0 com.xgimi.atvwifiverify` |
 | `com.xgimi.minitvfactory` | 6 | `adb shell pm disable-user --user 0 com.xgimi.minitvfactory` | `adb shell pm enable --user 0 com.xgimi.minitvfactory` |
 | `com.android.adservices.api` | 3 | `adb shell pm disable-user --user 0 com.android.adservices.api` | `adb shell pm enable --user 0 com.android.adservices.api` |
@@ -37,8 +36,6 @@
 | `com.xgimi.payview` | 2 | `adb shell pm disable-user --user 0 com.xgimi.payview` | `adb shell pm enable --user 0 com.xgimi.payview` |
 | `com.xgimi.stream.video` | 2 | `adb shell pm disable-user --user 0 com.xgimi.stream.video` | `adb shell pm enable --user 0 com.xgimi.stream.video` |
 | `com.xgimi.user` | 2 | `adb shell pm disable-user --user 0 com.xgimi.user` | `adb shell pm enable --user 0 com.xgimi.user` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
-| `com.android.cts.priv.ctsshim` | 12 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.cts.ctsshim` | 11 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
@@ -49,7 +46,6 @@
 | `com.android.egg` | 6 | `adb shell pm disable-user --user 0 com.android.egg` | `adb shell pm enable --user 0 com.android.egg` |
 | `com.vestel.tv.speedup` | 6 | `adb shell pm disable-user --user 0 com.vestel.tv.speedup` | `adb shell pm enable --user 0 com.vestel.tv.speedup` |
 | `android.autoinstalls.config.JVC` | 5 | `adb shell pm disable-user --user 0 android.autoinstalls.config.JVC` | `adb shell pm enable --user 0 android.autoinstalls.config.JVC` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -59,8 +55,12 @@
 | `com.android.browser` | 4 | `adb shell pm disable-user --user 0 com.android.browser` | `adb shell pm enable --user 0 com.android.browser` |
 | `com.android.dreams.phototable` | 4 | `adb shell pm disable-user --user 0 com.android.dreams.phototable` | `adb shell pm enable --user 0 com.android.dreams.phototable` |
 | `com.android.printservice.recommendation` | 4 | `adb shell pm disable-user --user 0 com.android.printservice.recommendation` | `adb shell pm enable --user 0 com.android.printservice.recommendation` |
+| `com.apps.channels` | 4 | `adb shell pm disable-user --user 0 com.apps.channels` | `adb shell pm enable --user 0 com.apps.channels` |
+| `com.apps.eshow` | 4 | `adb shell pm disable-user --user 0 com.apps.eshow` | `adb shell pm enable --user 0 com.apps.eshow` |
+| `com.apps.wifihotspot` | 4 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
+| `com.cvte.tv.weather` | 4 | `adb shell pm disable-user --user 0 com.cvte.tv.weather` | `adb shell pm enable --user 0 com.cvte.tv.weather` |
 
-_Showing top 40 of 177. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 166. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (81)
 
@@ -142,9 +142,9 @@ _Showing top 40 of 177. Query `data/grabb.db` or use MCP tool `get_verified_proc
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `cytv-android-tv-xgimi-android-tv-adb-disable` | `adb_disable` | Android 12, Android TV 11, Google TV 11 | `risky` | 47 | 24 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

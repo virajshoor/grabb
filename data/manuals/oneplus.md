@@ -7,7 +7,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ## OnePlus (12 / 13 Series)
 
 - **Category:** PHONE | **Platform:** `android_generic` | **Scope:** `oneplus_phone`
-- **Official Manual / Guide:** [User Manuals - OnePlus](http://service.oneplus.com/global/user-manual)
+- **Official Manual / Guide:** [OP7T User Manual - OnePlus](https://service.oneplus.com/content/dam/support/user-manuals/common/OnePlus_7T_User_Manual_EN.pdf)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -29,11 +29,11 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
-- [User Manuals - OnePlus](http://service.oneplus.com/global/user-manual)
-- [User Manual - OnePlus](https://service.oneplus.com/us/user-manual)
-- [FAQs-Theme Studio](https://developer.huawei.com/consumer/en/doc/Tools-Guides/faq-0000001050147125)
-- [OnePlus 12 Recovery and Fastboot Mode](https://droidrecovery.com/oneplus-12-recovery-mode/)
-- [OnePlus 12 - How to switch from Color OS to Oxygen OS](https://tradingshenzhen.com/en/content/oneplus-12-how-to-switch-from-color-os-to-oxygen-os)
+- [OP7T User Manual - OnePlus](https://service.oneplus.com/content/dam/support/user-manuals/common/OnePlus_7T_User_Manual_EN.pdf)
+- [OxygenOS 14.0 User Manual - OnePlus](https://service.oneplus.com/content/dam/support/user-manuals/common/OxygenOS_14.0_User_Manual.pdf)
+- [Product Help - OnePlus (Global)](https://www.oneplus.com/global/support/product)
+- [OnePlus / Notice](https://www.oneplus.com/support/manuals)
+- [OnePlus / Notice](https://www.oneplus.com/us/support/user-manuals)
 
 ## OnePlus TV
 

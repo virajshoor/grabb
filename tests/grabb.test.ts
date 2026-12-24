@@ -400,16 +400,24 @@ test("shipped data/grabb.db passes integrity, CleanYourTV/manuals counts, CORE_R
   assert.equal(privTables.length, 0, "Public OSS grabb.db must not contain private user/key tables");
 
   const count = (sql: string) => (db.prepare(sql).get() as { c: number }).c;
-  assert.ok(count("SELECT COUNT(*) AS c FROM devices") >= 60);
+  assert.ok(count("SELECT COUNT(*) AS c FROM devices") >= 70);
   assert.ok(count("SELECT COUNT(*) AS c FROM tested_models") >= 500);
-  assert.ok(count("SELECT COUNT(*) AS c FROM manuals") >= 30);
-  assert.ok(count("SELECT COUNT(*) AS c FROM manuals WHERE category = 'tv'") >= 20);
-  assert.ok(count("SELECT COUNT(*) AS c FROM manuals WHERE category = 'phone'") >= 10);
-  assert.ok(count("SELECT COUNT(*) AS c FROM troubleshooting") >= 25);
-  assert.ok(count("SELECT COUNT(*) AS c FROM sources") >= 800);
-  assert.ok(count("SELECT COUNT(*) AS c FROM procedures") >= 120);
-  assert.ok(count("SELECT COUNT(*) AS c FROM package_consensus WHERE conflict_status = 'unresolved_conflict'") >= 100);
-  assert.ok(count("SELECT COUNT(*) AS c FROM package_consensus WHERE effective_risk = 'do_not_touch'") >= 200);
+  assert.ok(count("SELECT COUNT(*) AS c FROM manuals") >= 60);
+  assert.ok(count("SELECT COUNT(*) AS c FROM manuals WHERE category = 'tv'") >= 35);
+  assert.ok(count("SELECT COUNT(*) AS c FROM manuals WHERE category = 'phone'") >= 25);
+  assert.ok(count("SELECT COUNT(*) AS c FROM troubleshooting") >= 70);
+  assert.ok(count("SELECT COUNT(*) AS c FROM sources") >= 1500);
+  assert.ok(count("SELECT COUNT(*) AS c FROM procedures") >= 180);
+  assert.ok(
+    count(
+      "SELECT COUNT(*) AS c FROM package_consensus WHERE platform IN ('samsung_oneui','xiaomi_hyperos','android_generic','ios')",
+    ) >= 5000,
+    "Phone corpus should have >= 5000 consensus records",
+  );
+  assert.ok(count("SELECT COUNT(*) AS c FROM package_consensus WHERE conflict_status = 'unresolved_conflict'") >= 500);
+  assert.ok(count("SELECT COUNT(*) AS c FROM package_consensus WHERE effective_risk = 'do_not_touch'") >= 500);
+  assert.equal(isCoreProtectedPackage("com.xiaomi.finddevice"), true);
+  assert.equal(isCoreProtectedPackage("com.miui.securitycenter"), true);
 
   const badProse = count(
     "SELECT COUNT(*) AS c FROM package_consensus WHERE dominant_breaks_what LIKE '%](http%' OR dominant_breaks_what LIKE '%|%'",

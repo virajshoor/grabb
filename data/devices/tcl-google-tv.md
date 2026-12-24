@@ -5,7 +5,7 @@
 - **Brand:** tcl
 - **Aliases:** TCL TV
 - **Firmware families:** Google TV, Android TV
-- **Summary counts:** 48 settled-safe · 70 conflict-flagged · 53 do-not-touch · 10 procedures · 98 tested CleanYourTV models
+- **Summary counts:** 47 settled-safe · 70 conflict-flagged · 53 do-not-touch · 10 procedures · 98 tested CleanYourTV models
 - **Manual & recovery guide:** [TCL Google TV manual](../manuals/tcl.md) · [Official doc](https://www.tcl.com/content/dam/brandsite/region/australia/products/tv/c-series/c6k/downloads/C6K_User_Manual.pdf)
 
 ## Safety Rules
@@ -15,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (48)
+## Settled-Safe Packages (47)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -50,7 +50,6 @@
 | `com.android.cts.ctsshim` | 4 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
 | `com.mediatek.androidbox` | 4 | `adb shell pm disable-user --user 0 com.mediatek.androidbox` | `adb shell pm enable --user 0 com.mediatek.androidbox` |
 | `com.mediatek.tv.retaildemo` | 4 | `adb shell pm disable-user --user 0 com.mediatek.tv.retaildemo` | `adb shell pm enable --user 0 com.mediatek.tv.retaildemo` |
-| `com.android.cts.priv.ctsshim` | 3 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.managedprovisioning` | 3 | `adb shell pm disable-user --user 0 com.android.managedprovisioning` | `adb shell pm enable --user 0 com.android.managedprovisioning` |
 | `com.android.nearby.halfsheet` | 3 | `adb shell pm disable-user --user 0 com.android.nearby.halfsheet` | `adb shell pm enable --user 0 com.android.nearby.halfsheet` |
 | `com.apps.wifihotspot` | 3 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
@@ -59,8 +58,9 @@
 | `com.realtek.karaoke.userguide` | 3 | `adb shell pm disable-user --user 0 com.realtek.karaoke.userguide` | `adb shell pm enable --user 0 com.realtek.karaoke.userguide` |
 | `com.realtek.storemode` | 3 | `adb shell pm disable-user --user 0 com.realtek.storemode` | `adb shell pm enable --user 0 com.realtek.storemode` |
 | `ktc.factorymenu.ui` | 3 | `adb shell pm disable-user --user 0 ktc.factorymenu.ui` | `adb shell pm enable --user 0 ktc.factorymenu.ui` |
+| `android.autoinstalls.config.fomovie` | 2 | `adb shell pm disable-user --user 0 android.autoinstalls.config.fomovie` | `adb shell pm enable --user 0 android.autoinstalls.config.fomovie` |
 
-_Showing top 40 of 48. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 47. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (70)
 
@@ -146,8 +146,8 @@ _Showing top 40 of 48. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `google-tv-tcl-google-tv-ad-telemetry-removal` | `ad_telemetry_removal` | unspecified | `safe` | 1 | 0 | 2026-12-23 |
 | `google-tv-tcl-google-tv-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `google-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11, Android TV 11 | `risky` | 4 | 16 | 2026-12-23 |
-| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `risky` | 176 | 34 | 2026-12-23 |
 | `google-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 1 | 2026-12-23 |
 | `google-tv-all-launcher-replace` | `launcher_replace` | Android TV 11, Android TV 14 | `safe` | 1 | 4 | 2026-12-23 |
+| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 166 | 44 | 2026-12-23 |
 | `google-tv-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `google-tv-all-rollback` | `rollback` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |

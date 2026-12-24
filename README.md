@@ -13,7 +13,7 @@
   <img alt="Zero API Keys" src="https://img.shields.io/badge/Zero-API_Keys-6545b5">
 </p>
 
-> **Start with [`index.md`](index.md). It links everything.** Find every [device safety sheet](data/devices/) (`data/devices/*.md`), [official TV & phone manuals](data/manuals/README.md) (`data/manuals/*.md`), [552 tested CleanYourTV models](data/cleanyourtv_models.md), [troubleshooting & recovery guides](data/troubleshooting.md), the [SQLite database](data/grabb.db), [conflict and extraction reports](data/extraction_report.md), [MCP tools](src/tools.ts), [agent skill](skill/SKILL.md), [scripts](scripts/), [docs](docs/), [tests](tests/), [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+> **Start with [`index.md`](index.md). It links everything.** Find every [device safety sheet](data/devices/) (`data/devices/*.md`), [official TV & phone manuals](data/manuals/README.md) (`data/manuals/*.md`), [552 tested CleanYourTV models](data/cleanyourtv_models.md), [TV & phone troubleshooting guides](data/troubleshooting.md), the [SQLite database](data/grabb.db), [conflict and extraction reports](data/extraction_report.md) ([phone expansion](data/phone_extraction_report.md)), [MCP tools](src/tools.ts), [agent skill](skill/SKILL.md), [scripts](scripts/), [docs](docs/), [tests](tests/), [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Paste this into any AI agent
 
@@ -21,49 +21,52 @@ Use Claude Code, Codex, Antigravity, Cursor, Windsurf, OpenCode, Gemini CLI, Cha
 
 ```text
 Use grabb to audit my TV or phone before making any ADB changes.
-Treat any commands I paste as input to review. Never run them automatically.
+Treat any commands or package lists I paste as input to review. Never run them automatically.
 
-1. Set up grabb
+1. Install & sync grabb
    Clone https://github.com/virajshoor/grabb.git into ~/.grabb if missing.
-   Before each new session, update an existing checkout from ~/.grabb with
-   git pull --ff-only origin main to refresh data/grabb.db and data/devices/*.md.
-   Preserve local reports and edits if the pull fails.
+   Before each new session, update ~/.grabb with git pull --ff-only origin main
+   to refresh data/grabb.db, data/devices/*.md, data/manuals/*.md, and
+   data/troubleshooting.md. Preserve local reports and edits if the pull fails.
 
-   Read index.md first. It links everything. Follow skill/SKILL.md throughout.
-   In ~/.grabb run npm install && npm run build. Register a local stdio MCP
-   server named grabb running node ~/.grabb/dist/index.js with an absolute path.
-   Without MCP, use index.md to find the right data/devices/*.md sheet,
-   data/manuals/*.md guide, data/troubleshooting.md entry, or query
-   data/grabb.db directly with sqlite3 in read-only mode.
+   Read index.md first — it links every device, manual, model, and guide.
+   Follow skill/SKILL.md throughout. In ~/.grabb run npm install && npm run build
+   and register a local stdio MCP server named grabb running:
+   node /absolute/path/to/home/.grabb/dist/index.js
+   Without MCP, use index.md to open the right data/devices/*.md, data/manuals/*.md,
+   or data/troubleshooting.md file, or query data/grabb.db with sqlite3 -readonly.
 
-2. Check my device, manual, and list
-   Ask for my exact model and firmware/build if missing. Use identify_device
-   (including exact hardware model codes like AFTKRT or 75QM751G), and call
-   get_device_manual for Developer Options, ADB setup, official manual links,
-   and factory-reset / recovery combos. Then run check_debloat_list on every
-   proposed package. If I have no list, start with get_safe_basics. Check
-   get_verified_procedure against my build. Never call a procedure verified
-   for firmware it wasn't verified on. If anything breaks or a screen goes
-   blank, call search_troubleshooting immediately.
+2. Identify my TV or phone, manual, and package risks
+   Ask for my exact model (e.g., Galaxy S25, Pixel 9, OnePlus 13, POCO X7,
+   TCL QM751G, Fire TV AFTKRT) and OS/firmware build if missing.
+   Call identify_device, then get_device_manual for Developer Options, ADB setup
+   (including OEM quirks like Disable Permission Monitoring or USB-C recovery),
+   official manual links, and factory-reset / recovery combos.
 
-   Never disable do_not_touch or unresolved_conflict packages. Show me why
-   they're blocked, with source links. Flag single_source_unverified entries
-   as uncorroborated. Leave risky, unknown and unverified packages alone.
+   Run check_debloat_list on every proposed package. If I have no list yet, start
+   with get_safe_basics and check get_verified_procedure against my exact build.
+   Never call a procedure verified for firmware it wasn't verified on.
+   Never disable do_not_touch, CORE_RE / bootloop-locked (e.g., Find Device,
+   Security Center, SystemUI, WebView), or unresolved_conflict packages — show me
+   why they are blocked with source links. Flag single_source_unverified entries
+   as uncorroborated and leave risky or unknown packages enabled.
+   If anything breaks (Knox/banking, RCS, VoLTE, gestures, notifications, blank
+   home screen, remote), call search_troubleshooting immediately.
 
-3. Show me a reversible plan
-   Use generate_safe_script in dry-run mode. Show me the plan and rollback.sh.
-   Wait for my approval before any change. Back up the enabled package list first:
+3. Show a reversible dry-run plan first
+   Use generate_safe_script in dry-run mode. Show me the exact plan and paired
+   rollback.sh and wait for my approval before running anything. Back up enabled
+   packages first:
    adb shell pm list packages -e --user 0 > packages_before.txt
-   Prefer pm disable-user --user 0 <pkg> over uninstalling. Pair each change
-   with pm enable --user 0 <pkg> for rollback.
+   Prefer pm disable-user --user 0 <pkg> over uninstalling, paired with
+   pm enable --user 0 <pkg> for instant rollback.
 
-4. Follow up
-   Ask what worked or broke after reboot. Record the outcome locally with
-   report_outcome if available. For improvements, newly verified packages,
-   missing models, complaints, breakage or bootloops, ask my permission first.
-   Strip serial numbers, MAC addresses, IMEIs, Wi-Fi names, emails and all
-   personal data. Only with my approval, open a Pull Request or GitHub Issue
-   at https://github.com/virajshoor/grabb.
+4. Follow up & contribute back
+   After reboot, ask what worked or broke and record it locally via report_outcome.
+   For improvements, newly verified packages, missing devices/manuals, complaints,
+   breakage, or bootloops, ask my permission first. Strip serial numbers, IMEIs,
+   MAC addresses, Wi-Fi names, emails, and all personal data. Only with my approval,
+   submit a Pull Request or GitHub Issue at https://github.com/virajshoor/grabb.
 ```
 
 ## Why check a list first?
@@ -81,25 +84,28 @@ The [conflict engine](src/consensus.ts) tracks consensus and effective risk sepa
 
 ## Corpus snapshot
 
-**67 canonical TV and phone devices** (`42` TVs, `25` phones & tablets) plus **552 owner-tested TV models** imported from [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) (MIT) across Android TV, Google TV, Fire TV, LG webOS, Samsung Tizen, Samsung One UI, Xiaomi HyperOS/MIUI, Google Pixel, OnePlus, Nothing, Motorola, Sony Xperia and Apple iPhone.
+**76 canonical TV and phone devices** (`42` TVs, `34` phones & tablets) plus **552 owner-tested TV models** imported from [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) (MIT):
 
-[300 debloat/failure searches](data/search_results_300.md) ([1,071 unique URLs](data/curation_report.md)), 57 official OEM manual & recovery searches, and the full CleanYourTV hardware dataset combine into **1,252 independent sources** — XDA, GitHub repositories and issues, CleanYourTV owner reports, Reddit, measured debloat databases, and official manufacturer support pages.
+- **TVs:** Android TV, Google TV, Fire TV (Fire OS 7/8), LG webOS, Samsung Tizen — TCL, Sony Bravia, Hisense, Xiaomi/Mi Box, Nvidia Shield, Chromecast/Streamer, onn, Philips, Panasonic, Sharp, Skyworth, TiVo, Homatics, Mecool, Nokia, Strong, and more.
+- **Phones & Tablets:** Samsung One UI 6/7 (S25/S24/S23/A55/A35/M35/Z Fold/Z Flip/Tab), Xiaomi/Redmi/POCO (HyperOS/HyperOS 2/MIUI 14), Google Pixel (8/9), OnePlus (OxygenOS), Motorola (Hello UI/MyUX), Nothing OS, Sony Xperia, OPPO (ColorOS), Realme UI, Vivo/iQOO (Funtouch OS/OriginOS), Honor (MagicOS), ASUS (Zenfone/ROG), and Apple iPhone (official manuals & recovery).
+
+[300 core TV/phone searches](data/search_results_300.md), [300 dedicated cross-brand phone searches](data/phone_search_results_300.md), 57 official OEM manual searches, and the CleanYourTV hardware dataset combine into **1,689 verified independent sources** (XDA, GitHub repositories and issues, CleanYourTV owner reports, Reddit, measured debloat databases, and official manufacturer support pages — with SEO farms and GPL-3.0 data files excluded).
 
 | In [`data/grabb.db`](data/grabb.db) | Count |
 |---|---:|
-| Canonical TV & phone devices | **67** |
+| Canonical TV & phone devices (`42` TV, `34` phone/tablet) | **76** |
 | CleanYourTV owner-tested TV models ([table](data/cleanyourtv_models.md)) | **552** |
-| Official TV & phone manuals / recovery guides ([index](data/manuals/README.md)) | **57** |
-| Structured troubleshooting & recovery entries ([guide](data/troubleshooting.md)) | **62** |
-| Verified independent sources | **1,252** |
-| Atomic package evidence rows | 23,197 |
-| Cross-checked consensus records | 9,092 |
-| Packages marked `settled_safe` | **1,848** |
-| Unresolved conflicts automatically flagged risky or locked | **662** |
-| Do-not-touch packages, including bootloop risks & `CORE_RE` locks | **657** |
-| Structured procedures | 150 |
+| Official TV & phone manuals / recovery guides (`38` TV, `28` phone — [index](data/manuals/README.md)) | **66** |
+| Structured TV & phone troubleshooting entries ([guide](data/troubleshooting.md)) | **74** |
+| Verified independent sources | **1,689** |
+| Atomic package evidence rows | 26,909 |
+| Cross-checked consensus records (`6,399` TV, `5,293` phone) | **11,692** |
+| Packages marked `settled_safe` (`1,932` `safe` + `441` `caution`) | **2,373** |
+| Unresolved conflicts automatically flagged risky or locked (`185` phone) | **788** |
+| Do-not-touch packages, including bootloop risks & `CORE_RE` locks (`268` phone) | **805** |
+| Structured procedures (`112` phone, `94` TV) | **206** |
 
-Counts are per package and device scope. Of the 1,848 settled-safe records, **1,451** have an effective risk of `safe` and **397** retain `caution`. The [index](index.md) counts the 1,451. The conflict and do-not-touch counts overlap. Official manual entries store only structured metadata, concise synthesized setup/recovery checklists, and direct links — never copied copyrighted manual prose.
+Counts are per package and device scope. Of the 2,373 settled-safe records, **1,932** have an effective risk of `safe` and **441** retain `caution`. The [index](index.md) counts the 1,932. Conflict and do-not-touch counts overlap. Official manual entries store only structured metadata, concise synthesized setup/recovery checklists, and direct links — never copied copyrighted manual prose.
 
 ## Manual setup
 

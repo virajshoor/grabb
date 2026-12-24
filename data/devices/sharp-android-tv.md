@@ -5,7 +5,7 @@
 - **Brand:** sharp
 - **Aliases:** Sharp AQUOS, AQUOS Android TV, AQUOS-TVE21F, AQUOS-TVE23A, AQUOS-TVJ21-2, AQUOS-TVX18, AQUOS-TVX19B, MediaTek MT5891, MediaTek MT9676, MediaTek MTK9612, MediaTek mt5867, MediaTek mt5889, sharp 2k eu, sharp 2t c32gh3000i, sharp 2t c43gh3000x, sharp 32gf3265e, sharp 4t c43dl1, sharp 55gp6260e
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 172 settled-safe · 74 conflict-flagged · 67 do-not-touch · 7 procedures · 12 tested CleanYourTV models
+- **Summary counts:** 162 settled-safe · 74 conflict-flagged · 67 do-not-touch · 7 procedures · 12 tested CleanYourTV models
 - **Manual & recovery guide:** [Sharp AQUOS Android TV manual](../manuals/sharp.md) · [Official doc](https://global.sharp/restricted/support/aquos/emanual/asia/pdf/hl/android14/eng/hl_eng.pdf)
 
 ## Safety Rules
@@ -15,12 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (172)
+## Settled-Safe Packages (162)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 11 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
-| `com.android.settings.intelligence` | 4 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `tv.anoki.acr.anokiacroptin` | 4 | `adb shell pm disable-user --user 0 tv.anoki.acr.anokiacroptin` | `adb shell pm enable --user 0 tv.anoki.acr.anokiacroptin` |
 | `com.Smartdevice.emanual` | 3 | `adb shell pm disable-user --user 0 com.Smartdevice.emanual` | `adb shell pm enable --user 0 com.Smartdevice.emanual` |
 | `com.android.adservices.api` | 3 | `adb shell pm disable-user --user 0 com.android.adservices.api` | `adb shell pm enable --user 0 com.android.adservices.api` |
@@ -36,7 +34,6 @@
 | `com.smartdevice.leanbacklauncher.customizer` | 2 | `adb shell pm disable-user --user 0 com.smartdevice.leanbacklauncher.customizer` | `adb shell pm enable --user 0 com.smartdevice.leanbacklauncher.customizer` |
 | `jp.co.sharp.av.android.storedemoapplication` | 2 | `adb shell pm disable-user --user 0 jp.co.sharp.av.android.storedemoapplication` | `adb shell pm enable --user 0 jp.co.sharp.av.android.storedemoapplication` |
 | `tv.anoki.acr.controller` | 2 | `adb shell pm disable-user --user 0 tv.anoki.acr.controller` | `adb shell pm enable --user 0 tv.anoki.acr.controller` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
 | `com.android.gallery3d` | 8 | `adb shell pm disable-user --user 0 com.android.gallery3d` | `adb shell pm enable --user 0 com.android.gallery3d` |
@@ -59,8 +56,11 @@
 | `com.apps.channels` | 4 | `adb shell pm disable-user --user 0 com.apps.channels` | `adb shell pm enable --user 0 com.apps.channels` |
 | `com.apps.eshow` | 4 | `adb shell pm disable-user --user 0 com.apps.eshow` | `adb shell pm enable --user 0 com.apps.eshow` |
 | `com.apps.wifihotspot` | 4 | `adb shell pm disable-user --user 0 com.apps.wifihotspot` | `adb shell pm enable --user 0 com.apps.wifihotspot` |
+| `com.cvte.tv.weather` | 4 | `adb shell pm disable-user --user 0 com.cvte.tv.weather` | `adb shell pm enable --user 0 com.cvte.tv.weather` |
+| `com.cvte.wonder.cloud.service` | 4 | `adb shell pm disable-user --user 0 com.cvte.wonder.cloud.service` | `adb shell pm enable --user 0 com.cvte.wonder.cloud.service` |
+| `com.google.android.backuptransport` | 4 | `adb shell pm disable-user --user 0 com.google.android.backuptransport` | `adb shell pm enable --user 0 com.google.android.backuptransport` |
 
-_Showing top 40 of 172. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 162. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (74)
 
@@ -141,10 +141,10 @@ _Showing top 40 of 172. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `cytv-android-tv-sharp-android-tv-adb-disable` | `adb_disable` | Android TV 11, Android TV 14, Google TV 11 | `risky` | 70 | 42 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
+| `cytv-android-tv-sharp-android-tv-adb-disable` | `adb_disable` | Android TV 11, Android TV 14, Google TV 11 | `risky` | 68 | 44 | 2026-12-24 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

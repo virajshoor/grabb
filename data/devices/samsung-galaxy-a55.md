@@ -5,8 +5,8 @@
 - **Brand:** samsung
 - **Aliases:** Galaxy A55, A55
 - **Firmware families:** One UI
-- **Summary counts:** 9 settled-safe · 9 conflict-flagged · 24 do-not-touch · 9 procedures
-- **Manual & recovery guide:** [Samsung Galaxy A55 5G manual](../manuals/samsung.md) · [Official doc](https://manuals.plus/asin/B0CYHZ11CM.pdf)
+- **Summary counts:** 7 settled-safe · 9 conflict-flagged · 25 do-not-touch · 9 procedures
+- **Manual & recovery guide:** [Samsung Galaxy A55 5G manual](../manuals/samsung.md) · [Official doc](https://manuals.coolblue.be/05/samsung-galaxy-a55-256gb-dark-blue-5g.pdf)
 
 ## Safety Rules
 
@@ -15,15 +15,13 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (9)
+## Settled-Safe Packages (7)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.facebook.katana` | 4 | `adb shell pm disable-user --user 0 com.facebook.katana` | `adb shell pm enable --user 0 com.facebook.katana` |
 | `com.samsung.android.bixby.service` | 3 | `adb shell pm disable-user --user 0 com.samsung.android.bixby.service` | `adb shell pm enable --user 0 com.samsung.android.bixby.service` |
 | `com.xiaomi.mipicks` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mipicks` | `adb shell pm enable --user 0 com.xiaomi.mipicks` |
 | `com.heytap.cloud` | 2 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |
-| `com.heytap.quicksearchbox` | 2 | `adb shell pm disable-user --user 0 com.heytap.quicksearchbox` | `adb shell pm enable --user 0 com.heytap.quicksearchbox` |
 | `com.heytap.usercenter` | 2 | `adb shell pm disable-user --user 0 com.heytap.usercenter` | `adb shell pm enable --user 0 com.heytap.usercenter` |
 | `com.mi.globalbrowser` | 2 | `adb shell pm disable-user --user 0 com.mi.globalbrowser` | `adb shell pm enable --user 0 com.mi.globalbrowser` |
 | `com.miui.miservice` | 2 | `adb shell pm disable-user --user 0 com.miui.miservice` | `adb shell pm enable --user 0 com.miui.miservice` |
@@ -43,7 +41,7 @@
 | `com.samsung.android.spay` | `risky` | Caution: may affect Remote control / voice assistant depending on firmware. | [src1](https://gist.github.com/itachi-re/6a8751814be39b4cf455dd64efe8d21b) [src2](https://adbtoolkit.com/tools/bloatware-database) |
 | `com.samsung.sdm` | `risky` | Caution: may affect Settings app access depending on firmware. | [src1](https://gist.github.com/jackblk/27ae042363c9ea543cd1f444a3068068) [src2](https://xdaforums.com/t/adb-disable-update-temporarily-to-avoid-more-security-restrictions.4448353) |
 
-## Never-Touch / Bootloop Risk Packages (24)
+## Never-Touch / Bootloop Risk Packages (25)
 
 | Package ID | Bootloop Reports | Warning | Sources |
 |---|---:|---|---|
@@ -67,6 +65,7 @@
 | `com.miui.securitycenter` | 1 | Bootloop or soft-brick risk reported after disabling. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.miui.securitycore` | 1 | Bootloop or soft-brick risk reported after disabling. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.package.name` | 1 | Bootloop or soft-brick risk reported after disabling. | [src1](https://stackoverflow.com/questions/63859597/how-do-i-restore-previously-removed-android-system-app-with-adb) |
+| `com.samsung.android.intellivoiceservice` | 1 | Bootloop or brick risk reported; also impacts Remote control / voice assistant, Banking apps / Knox / Play Integrity. | [src1](https://github.com/itxjobe/samsungdebloat) |
 | `com.xiaomi.account` | 0 | Marked load-bearing / do-not-disable by community evidence. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.xiaomi.discover` | 0 | Marked load-bearing / do-not-disable by community evidence. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.xiaomi.finddevice` | 0 | Load-bearing system component affecting Settings app access; do not disable. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
@@ -78,10 +77,10 @@
 |---|---|---|---|---:|---:|---|
 | `samsung-oneui-samsung-galaxy-a55-launcher-replace` | `launcher_replace` | unspecified | `safe` | 1 | 1 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-a55-ad-telemetry-removal` | `ad_telemetry_removal` | unspecified | `safe` | 1 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-a55-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 367 | 44 | 2026-12-23 |
-| `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 4.0, One UI 6 | `conflict_flagged` | 12 | 0 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-a55-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 353 | 58 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
+| `samsung-oneui-all-adb-disable` | `adb_disable` | One UI 8 | `conflict_flagged` | 2 | 3 | 2026-12-24 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
-| `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 13 | 3 | 2026-12-23 |
-| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 69 | 34 | 2026-12-23 |
+| `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 12 | 4 | 2026-12-23 |
+| `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 8 | `do_not_touch` | 0 | 1 | 2026-12-24 |
 | `samsung-oneui-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 3 | 2026-12-23 |

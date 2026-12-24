@@ -41,11 +41,15 @@ selinuxproject.org source.android.com developer.android.com avsforum.com
 android.stackexchange.com stackoverflow.com cleanyour.tv cleanyourtv.tools cleanyourtv.wiki
 tidytv.winkle.dev tvremotely.com firetoolbox.net dumbtv.org dev.to github.io gitlab.io
 xiaomifirmware.com velmo.one
+samsung.com support.google.com oneplus.com motorola.com nothing.tech helpguide.sony.net
+sony.com oppo.com realme.com vivo.com iqoo.com honor.com asus.com mi.com po.co support.apple.com
 """.split())
 SUBS = set("""
 androidtv firetv degoogle googletv shieldandroidtv android samsunggalaxy galaxys24
 galaxys25 galaxys23 galaxytab oneui xiaomi pocophones redmi hyperos miui bravia hisense
 tcltvs chromecast mibox onngoogletv universalandroiddebloater
+googlepixel pixel_phones oneplus motorola nothingtech sonyxperia sony oppo realme vivo
+honor asus samsung galaxyfold galaxyzflip androidquestions privacy iphone lineageos grapheneos
 """.split())
 BASE = {"tier1_github": 44, "tier1_xda": 42, "tier1_reddit": 39,
         "tier2_specialist_blog": 34, "tier3_technical_blog": 16, "other": 0}
@@ -142,6 +146,10 @@ def classify(row: Row) -> Tuple[str, str]:
 
     if matches(host, BLOCKED) or re.search(r"(^|\.)(amazon|ebay|pinterest|easeus)\.", host):
         return "blocked", "excluded domain"
+    if path.endswith(".pdf"):
+        return "blocked", "binary pdf"
+    if host == "github.com" and "universal-android-debloater" in path and "uad_lists.json" in path:
+        return "blocked", "gpl data file excluded"
     if (host.startswith(("shop.", "store.")) or
             re.search(r"/(?:shop|store|products?|cart|checkout|deals)(?:/|$)", path) and host not in CODE):
         return "blocked", "shopping"
@@ -164,7 +172,9 @@ def classify(row: Row) -> Tuple[str, str]:
 
 def select(rows: List[Row], limit: int) -> List[Row]:
     """Give scarce sections first choice. Count each URL once even if shared."""
-    pools = {s: [r for r in rows if s in r["sections"]] for s in SECTIONS}
+    all_sections = list(dict.fromkeys(list(SECTIONS) + sorted({s for r in rows for s in r.get("sections") or []})))
+    pools = {s: [r for r in rows if s in r["sections"]] for s in all_sections}
+    pools = {s: p for s, p in pools.items() if p}
     order = sorted(pools, key=lambda s: len(pools[s]))
     used = set()
     counts = Counter()

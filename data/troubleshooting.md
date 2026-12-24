@@ -2,7 +2,19 @@
 
 > Back to [index.md](../index.md) | Synthesized from [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (MIT — see [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)).
 
-Total structured troubleshooting entries: **62**.
+Total structured troubleshooting entries: **74**.
+
+## App Crashes
+
+### Apps crash on login screens or Android Auto fails after debloat
+
+- **Brands:** all | **Platforms:** `android_generic, samsung_oneui, xiaomi_hyperos`
+- **Cause:** Android System WebView (`com.google.android.webview`), Chrome, or Android Auto (`com.google.android.projection.gearhead`) was disabled.
+- **Fix steps:**
+  - Re-enable WebView: `adb shell pm enable --user 0 com.google.android.webview`.
+  - For Android Auto, re-enable `com.google.android.projection.gearhead` and `com.google.android.tts`.
+  - Reboot and verify WebView implementation in Settings > Developer options > WebView implementation.
+- **Source:** [CleanYourTV docs](https://support.google.com/androidauto/thread/410338458/connection-unstable?hl=en)
 
 ## Audio Hdmi
 
@@ -26,6 +38,51 @@ settings put global tcl_device_out_type 4'
 - **Fix steps:**
   - Check the linked CleanYourTV documentation section for model-specific mitigation steps before modifying system packages.
 - **Source:** [CleanYourTV docs](https://github.com/Gathin23/cleanyourtv/blob/main/docs/TROUBLESHOOTING.md#the-inputs-list-shows-the-empty-hdmi-1-as-connected-and-a-device-on-hdmi)
+
+## Banking Knox
+
+### Samsung banking apps, Samsung Wallet, Secure Folder, or Play Integrity broken after debloat
+
+- **Brands:** samsung | **Platforms:** `samsung_oneui`
+- **Cause:** Knox attestation, KLMS/SKMS agent, or Google Play Services/Play Store helper packages were disabled.
+- **Fix steps:**
+  - Re-enable Knox/Wallet/Play helpers via `adb shell pm enable --user 0 <pkg>` (or `cmd package install-existing --user 0 <pkg>` if uninstalled).
+  - Keep `com.google.android.gms`, `com.google.android.gsf`, `com.android.vending`, and Samsung Knox/Pass packages enabled.
+  - Reboot and verify Play Integrity / banking login before making any further changes.
+- **Source:** [CleanYourTV docs](https://github.com/kowx712/playintegrityfix)
+
+## Bootloop
+
+### Xiaomi / Redmi / POCO bootloop after disabling Find Device or MIUI Security Center
+
+- **Brands:** xiaomi, redmi, poco | **Platforms:** `xiaomi_hyperos`
+- **Cause:** `com.xiaomi.finddevice` or `com.miui.securitycenter` (both load-bearing on MIUI/HyperOS) was disabled or uninstalled.
+- **Fix steps:**
+  - If ADB still responds briefly during boot, run `adb shell cmd package install-existing --user 0 com.xiaomi.finddevice` and `com.miui.securitycenter`, then `pm enable`.
+  - If ADB is unreachable, enter Mi Recovery (Power + Volume Up) and restore via Mi Assistant or Factory Data Reset.
+  - Never disable `com.xiaomi.finddevice` or `com.miui.securitycenter` on MIUI/HyperOS.
+- **Source:** [CleanYourTV docs](https://github.com/leekaomin380/android-debloat-rescue/blob/master/docs/01-finddevice-bootloop.md)
+
+## Messaging Network
+
+### RCS chat / Google Messages stuck connecting or failing after debloat
+
+- **Brands:** all | **Platforms:** `android_generic, samsung_oneui, xiaomi_hyperos`
+- **Cause:** Carrier Services (`com.google.android.ims`) or IMS/Play Services helpers were disabled.
+- **Fix steps:**
+  - Re-enable Carrier Services (`adb shell pm enable --user 0 com.google.android.ims`) and confirm Google Play Services (`com.google.android.gms`) is enabled.
+  - Clear cache of Google Messages, toggle RCS off and back on, and reboot.
+- **Source:** [CleanYourTV docs](https://eu.community.samsung.com/t5/galaxy-s24-series/rcs-not-verified-for-over-a-week/td-p/11363732/page/2)
+
+### VoLTE or Wi-Fi Calling (VoWiFi) disappeared after phone debloat
+
+- **Brands:** all | **Platforms:** `android_generic, samsung_oneui, xiaomi_hyperos`
+- **Cause:** OEM IMS, carrier config, or telephony entitlement packages were disabled.
+- **Fix steps:**
+  - Re-enable IMS and carrier entitlement packages from your `rollback.sh` backup.
+  - Check `adb shell pm list packages -d --user 0 | grep -iE 'ims|carrier|epdg|wfc'` and re-enable any disabled telephony helpers.
+  - Toggle Airplane Mode on/off or reboot.
+- **Source:** [CleanYourTV docs](https://github.com/khrj/volte-fix)
 
 ## Network Dns
 
@@ -189,6 +246,75 @@ pm enable
 pm enable mitv.service"
 ```
 - **Source:** [CleanYourTV docs](https://github.com/Gathin23/cleanyourtv/blob/main/docs/TROUBLESHOOTING.md#xiaomi-cn-firmware-settings-freezes-or-crashes-after-the-debloat)
+
+## Notifications Gestures
+
+### Xiaomi / POCO HyperOS delayed notifications or broken full-screen gestures
+
+- **Brands:** xiaomi, redmi, poco | **Platforms:** `xiaomi_hyperos`
+- **Cause:** System launcher (`com.miui.home` / `com.mi.android.globallauncher`) or battery/push helper services were disabled.
+- **Fix steps:**
+  - Re-enable the stock launcher (`adb shell pm enable --user 0 com.miui.home` or `com.mi.android.globallauncher`) to restore HyperOS navigation gestures.
+  - Do not disable `com.miui.powerkeeper` without checking notification delivery; set messaging apps to No Restrictions in Battery settings.
+  - Reboot after re-enabling stock launcher or notification services.
+- **Source:** [CleanYourTV docs](https://github.com/h3nc4/hypergesture)
+
+## Oem Features
+
+### Google Pixel Call Screening, Now Playing, or Live Caption stopped working
+
+- **Brands:** google | **Platforms:** `android_generic`
+- **Cause:** Android System Intelligence (`com.google.android.as`) or Private Compute Services (`com.google.android.as.oss`) was disabled.
+- **Fix steps:**
+  - Run `adb shell pm enable --user 0 com.google.android.as` and `adb shell pm enable --user 0 com.google.android.as.oss`.
+  - Reboot and re-verify Call Screening / Live Caption toggles inside Phone and Sound settings.
+- **Source:** [CleanYourTV docs](https://github.com/emylfy/pixel-debloat)
+
+### Motorola Moto Actions, Smart Connect (Ready For), or lock screen broken after debloat
+
+- **Brands:** motorola | **Platforms:** `android_generic`
+- **Cause:** `com.motorola.actions`, `com.motorola.moto`, or Smart Connect helper packages were disabled.
+- **Fix steps:**
+  - Re-enable `com.motorola.actions` and `com.motorola.moto` via `adb shell pm enable --user 0 <pkg>`.
+  - Only disable carrier/ad packages such as Live Lock Screen / Glance / AppBox rather than core `com.motorola.*` UX services.
+- **Source:** [CleanYourTV docs](https://github.com/universal-debloater-alliance/universal-android-debloater-next-generation/issues/1301)
+
+### Nothing OS Glyph Interface, Essential Notifications, or widgets broken after debloat
+
+- **Brands:** nothing | **Platforms:** `android_generic`
+- **Cause:** Core `com.nothing.*` Glyph or Nothing Launcher packages were disabled.
+- **Fix steps:**
+  - Run `adb shell pm list packages -d --user 0 | grep -i nothing` and re-enable affected `com.nothing.*` packages with `pm enable --user 0`.
+  - Reboot the phone to re-initialize the Glyph service.
+- **Source:** [CleanYourTV docs](https://github.com/nothing-developer-programme/glyph-developer-kit/issues/14)
+
+### OnePlus / OPPO / Realme ADB permission errors, broken gestures, or delayed notifications
+
+- **Brands:** oneplus, oppo, realme | **Platforms:** `android_generic`
+- **Cause:** Disable Permission Monitoring was not toggled in Developer options, or core `com.oplus.*` system/launcher packages were disabled.
+- **Fix steps:**
+  - In Settings > Developer options, enable 'Disable permission monitoring' (or 'USB debugging (Security settings)') before running ADB commands.
+  - Re-enable stock launcher/system OPlus packages via `adb shell pm enable --user 0 <pkg>` if gestures or Settings crash.
+  - Keep `com.oplus.battery` / core telephony services enabled to avoid notification failures.
+- **Source:** [CleanYourTV docs](https://gist.github.com/eusonlito/adf335aeac5815543e9b9f023f776893)
+
+### Sony Xperia Photography/Video Pro, Side Sense, or audio enhancements broken
+
+- **Brands:** sony | **Platforms:** `android_generic`
+- **Cause:** Sony camera/audio framework or Side Sense system packages were disabled.
+- **Fix steps:**
+  - Re-enable disabled `com.sonymobile.*` packages from your `rollback.sh` script.
+  - If bootlooped, use Sony Xperia Companion Software Repair on a computer.
+- **Source:** [CleanYourTV docs](https://github.com/0x192/universal-android-debloater/issues/816)
+
+### Vivo / iQOO, Honor MagicOS, or ASUS Zenfone/ROG Phone feature breakage after debloat
+
+- **Brands:** vivo, honor, asus | **Platforms:** `android_generic`
+- **Cause:** OEM-specific middleware (`com.vivo.*`, `com.hihonor.*`, `com.asus.*`) was disabled alongside ad bloat.
+- **Fix steps:**
+  - Re-enable the affected OEM package via `adb shell pm enable --user 0 <pkg>` and reboot.
+  - On Vivo/Honor, leave core security/system launcher services enabled and disable only ad stores (V-Appstore/Hot Apps/App Market).
+- **Source:** [CleanYourTV docs](https://github.com/bruceczk/honor-debloat)
 
 ## Ota
 

@@ -7,7 +7,7 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ## Sony Xperia
 
 - **Category:** PHONE | **Platform:** `android_generic` | **Scope:** `sony_xperia`
-- **Official Manual / Guide:** [Xperia 1 VI XQ-EC54/XQ-EC72 / Help Guide / Restarting and ...](https://helpguide.sony.net/mobile/xperia-1m6/v1/en/contents/restart_reset_device.html)
+- **Official Manual / Guide:** [User guide - Sony Group Portal](https://www.sony.com/electronics/support/res/manuals/F132/45366d0a12548be88ac539270872b6ad/F1321001M.pdf)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -29,11 +29,11 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [User guide - Sony Group Portal](https://www.sony.com/electronics/support/res/manuals/F132/45366d0a12548be88ac539270872b6ad/F1321001M.pdf)
+- [Restarting, resetting and repairing - Sony](https://helpguide.sony.net/mobile/xperia-1/v1/en-us/contents/restarting-resetting-and-repairing.html)
 - [Xperia 1 VI XQ-EC54/XQ-EC72 / Help Guide / Restarting and ...](https://helpguide.sony.net/mobile/xperia-1m6/v1/en/contents/restart_reset_device.html)
 - [Manuals for Mobile Phones / Sony UK](https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/manuals)
 - [Manuals for Xperia 1 VI 256GB / Sony UK](https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1-vi-256gb/manuals)
-- [Manuals for Sony products / Sony USA](https://www.sony.com/electronics/support/manuals)
-- [Manuals for Mobile phones / Sony USA](https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones/manuals)
 
 ## Sony Bravia Google TV
 

@@ -5,7 +5,7 @@
 - **Brand:** jvc
 - **Aliases:** JVC Smart TV, JVC Google TV, KTC_JVC_2K_25GV1, KTC_JVC_4K_24GV1, KTC_JVC_4K_ISDB_22GV1, MTCMSD6886UK, MediaTek MSD6886, MediaTek m7322, MediaTek m7632, MediaTek mt5867, UK 4K Android TV, jvc 4k isdb ktc hongkong, jvc 4k smart tv elliniko, jvc android tv menlo, jvc lt 39vah3055, jvc lt 43km348, jvc lt 43km4584, jvc lt55mb508
 - **Firmware families:** Android TV 11, Android TV 14
-- **Summary counts:** 166 settled-safe · 80 conflict-flagged · 64 do-not-touch · 7 procedures · 9 tested CleanYourTV models
+- **Summary counts:** 156 settled-safe · 80 conflict-flagged · 64 do-not-touch · 7 procedures · 9 tested CleanYourTV models
 - **Manual & recovery guide:** [JVC Android TV manual](../manuals/jvc.md) · [Official doc](https://support.google.com/googletv/answer/12360626?hl=en)
 
 ## Safety Rules
@@ -15,15 +15,13 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (166)
+## Settled-Safe Packages (156)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 8 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.android.providers.calendar` | 4 | `adb shell pm disable-user --user 0 com.android.providers.calendar` | `adb shell pm enable --user 0 com.android.providers.calendar` |
 | `com.android.backupconfirm` | 3 | `adb shell pm disable-user --user 0 com.android.backupconfirm` | `adb shell pm enable --user 0 com.android.backupconfirm` |
 | `com.android.cts.ctsshim` | 3 | `adb shell pm disable-user --user 0 com.android.cts.ctsshim` | `adb shell pm enable --user 0 com.android.cts.ctsshim` |
-| `com.android.cts.priv.ctsshim` | 3 | `adb shell pm disable-user --user 0 com.android.cts.priv.ctsshim` | `adb shell pm enable --user 0 com.android.cts.priv.ctsshim` |
 | `com.android.dynsystem` | 3 | `adb shell pm disable-user --user 0 com.android.dynsystem` | `adb shell pm enable --user 0 com.android.dynsystem` |
 | `com.android.wallpaperbackup` | 3 | `adb shell pm disable-user --user 0 com.android.wallpaperbackup` | `adb shell pm enable --user 0 com.android.wallpaperbackup` |
 | `com.electronic.manual` | 3 | `adb shell pm disable-user --user 0 com.electronic.manual` | `adb shell pm enable --user 0 com.electronic.manual` |
@@ -40,7 +38,6 @@
 | `com.android.egg` | 6 | `adb shell pm disable-user --user 0 com.android.egg` | `adb shell pm enable --user 0 com.android.egg` |
 | `com.android.providers.userdictionary` | 6 | `adb shell pm disable-user --user 0 com.android.providers.userdictionary` | `adb shell pm enable --user 0 com.android.providers.userdictionary` |
 | `com.android.providers.contacts` | 5 | `adb shell pm disable-user --user 0 com.android.providers.contacts` | `adb shell pm enable --user 0 com.android.providers.contacts` |
-| `com.android.settings.intelligence` | 5 | `adb shell pm disable-user --user 0 com.android.settings.intelligence` | `adb shell pm enable --user 0 com.android.settings.intelligence` |
 | `com.android.wallpaper.livepicker` | 5 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.cvte.tv.pictorial` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.pictorial` | `adb shell pm enable --user 0 com.cvte.tv.pictorial` |
 | `com.cvte.tv.steward` | 5 | `adb shell pm disable-user --user 0 com.cvte.tv.steward` | `adb shell pm enable --user 0 com.cvte.tv.steward` |
@@ -59,8 +56,11 @@
 | `android.autoinstalls.config.arcelik.an` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.arcelik.an` | `adb shell pm enable --user 0 android.autoinstalls.config.arcelik.an` |
 | `android.autoinstalls.config.realtek.device` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.realtek.device` | `adb shell pm enable --user 0 android.autoinstalls.config.realtek.device` |
 | `android.autoinstalls.config.sdmc` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.sdmc` | `adb shell pm enable --user 0 android.autoinstalls.config.sdmc` |
+| `android.autoinstalls.config.sei` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.sei` | `adb shell pm enable --user 0 android.autoinstalls.config.sei` |
+| `com.amazon.avod.thirdpartyclient` | 3 | `adb shell pm disable-user --user 0 com.amazon.avod.thirdpartyclient` | `adb shell pm enable --user 0 com.amazon.avod.thirdpartyclient` |
+| `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
 
-_Showing top 40 of 166. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 156. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (80)
 
@@ -141,10 +141,10 @@ _Showing top 40 of 166. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `cytv-android-tv-jvc-android-tv-adb-disable` | `adb_disable` | Android TV 11, Android TV 14, Google TV 14 | `risky` | 34 | 23 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
+| `cytv-android-tv-jvc-android-tv-adb-disable` | `adb_disable` | Android TV 11, Android TV 14, Google TV 14 | `risky` | 33 | 24 | 2026-12-24 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

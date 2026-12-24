@@ -5,7 +5,7 @@
 - **Brand:** sony
 - **Aliases:** Sony Bravia
 - **Firmware families:** Google TV, Android TV
-- **Summary counts:** 77 settled-safe · 70 conflict-flagged · 35 do-not-touch · 9 procedures · 54 tested CleanYourTV models
+- **Summary counts:** 75 settled-safe · 70 conflict-flagged · 35 do-not-touch · 9 procedures · 54 tested CleanYourTV models
 - **Manual & recovery guide:** [Sony Bravia Google TV manual](../manuals/sony.md) · [Official doc](https://helpguide.sony.net/tv/faep1/v1/en/08-01_03.html)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (77)
+## Settled-Safe Packages (75)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 54 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.sony.dtv.da.service` | 51 | `adb shell pm disable-user --user 0 com.sony.dtv.da.service` | `adb shell pm enable --user 0 com.sony.dtv.da.service` |
 | `com.sony.dtv.multiscreendemo` | 47 | `adb shell pm disable-user --user 0 com.sony.dtv.multiscreendemo` | `adb shell pm enable --user 0 com.sony.dtv.multiscreendemo` |
 | `com.sony.dtv.demosupport` | 43 | `adb shell pm disable-user --user 0 com.sony.dtv.demosupport` | `adb shell pm enable --user 0 com.sony.dtv.demosupport` |
@@ -59,8 +58,9 @@
 | `com.android.wallpaper.livepicker` | 2 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.sony.dangbeimarket` | 2 | `adb shell pm disable-user --user 0 com.sony.dangbeimarket` | `adb shell pm enable --user 0 com.sony.dangbeimarket` |
 | `com.sony.dtv.braviashow` | 2 | `adb shell pm disable-user --user 0 com.sony.dtv.braviashow` | `adb shell pm enable --user 0 com.sony.dtv.braviashow` |
+| `com.sony.dtv.mysony` | 2 | `adb shell pm disable-user --user 0 com.sony.dtv.mysony` | `adb shell pm enable --user 0 com.sony.dtv.mysony` |
 
-_Showing top 40 of 77. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 75. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (70)
 
@@ -142,11 +142,11 @@ _Showing top 40 of 77. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `google-tv-sony-bravia-google-tv-rollback` | `rollback` | Android TV 12 | `caution` | 0 | 0 | 2026-12-23 |
-| `google-tv-sony-bravia-google-tv-adb-disable` | `adb_disable` | Android 14, Android TV 12 | `conflict_flagged` | 67 | 26 | 2026-12-23 |
+| `google-tv-sony-bravia-google-tv-adb-disable` | `adb_disable` | Android 14, Android TV 12 | `conflict_flagged` | 66 | 27 | 2026-12-23 |
 | `google-tv-sony-bravia-google-tv-launcher-replace` | `launcher_replace` | Android 14 | `conflict_flagged` | 39 | 10 | 2026-12-23 |
 | `google-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11, Android TV 11 | `risky` | 4 | 16 | 2026-12-23 |
-| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `risky` | 176 | 34 | 2026-12-23 |
 | `google-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 1 | 2026-12-23 |
 | `google-tv-all-launcher-replace` | `launcher_replace` | Android TV 11, Android TV 14 | `safe` | 1 | 4 | 2026-12-23 |
+| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 166 | 44 | 2026-12-23 |
 | `google-tv-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `google-tv-all-rollback` | `rollback` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |

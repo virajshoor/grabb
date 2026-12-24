@@ -5,7 +5,7 @@
 - **Brand:** toshiba
 - **Aliases:** Toshiba Google TV, Toshiba ATV, MediaTek m7332, Vestel Cosmos170, toshiba 65ua2363dg, toshiba cosmos android tv, toshiba shandao atv11
 - **Firmware families:** Android TV 11, Google TV 12
-- **Summary counts:** 157 settled-safe · 73 conflict-flagged · 66 do-not-touch · 7 procedures · 3 tested CleanYourTV models
+- **Summary counts:** 148 settled-safe · 73 conflict-flagged · 66 do-not-touch · 7 procedures · 3 tested CleanYourTV models
 
 ## Safety Rules
 
@@ -14,13 +14,11 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (157)
+## Settled-Safe Packages (148)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.google.android.feedback` | 2 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
 | `com.vestel.vestelreporter` | 2 | `adb shell pm disable-user --user 0 com.vestel.vestelreporter` | `adb shell pm enable --user 0 com.vestel.vestelreporter` |
-| `com.android.htmlviewer` | 15 | `adb shell pm disable-user --user 0 com.android.htmlviewer` | `adb shell pm enable --user 0 com.android.htmlviewer` |
 | `com.google.android.leanbacklauncher.recommendations` | 10 | `adb shell pm disable-user --user 0 com.google.android.leanbacklauncher.recommendations` | `adb shell pm enable --user 0 com.google.android.leanbacklauncher.recommendations` |
 | `com.google.android.tv.bugreportsender` | 9 | `adb shell pm disable-user --user 0 com.google.android.tv.bugreportsender` | `adb shell pm enable --user 0 com.google.android.tv.bugreportsender` |
 | `tv.anoki.acr.controller` | 9 | `adb shell pm disable-user --user 0 tv.anoki.acr.controller` | `adb shell pm enable --user 0 tv.anoki.acr.controller` |
@@ -50,16 +48,18 @@
 | `android.autoinstalls.config.sdmc` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.sdmc` | `adb shell pm enable --user 0 android.autoinstalls.config.sdmc` |
 | `android.autoinstalls.config.sei` | 3 | `adb shell pm disable-user --user 0 android.autoinstalls.config.sei` | `adb shell pm enable --user 0 android.autoinstalls.config.sei` |
 | `com.amazon.avod.thirdpartyclient` | 3 | `adb shell pm disable-user --user 0 com.amazon.avod.thirdpartyclient` | `adb shell pm enable --user 0 com.amazon.avod.thirdpartyclient` |
-| `com.android.companiondevicemanager` | 3 | `adb shell pm disable-user --user 0 com.android.companiondevicemanager` | `adb shell pm enable --user 0 com.android.companiondevicemanager` |
 | `com.android.proxyhandler` | 3 | `adb shell pm disable-user --user 0 com.android.proxyhandler` | `adb shell pm enable --user 0 com.android.proxyhandler` |
 | `com.apowersoft.mirror.tv` | 3 | `adb shell pm disable-user --user 0 com.apowersoft.mirror.tv` | `adb shell pm enable --user 0 com.apowersoft.mirror.tv` |
 | `com.apps.clear` | 3 | `adb shell pm disable-user --user 0 com.apps.clear` | `adb shell pm enable --user 0 com.apps.clear` |
 | `com.apps.function.gdpr` | 3 | `adb shell pm disable-user --user 0 com.apps.function.gdpr` | `adb shell pm enable --user 0 com.apps.function.gdpr` |
 | `com.cvte.gaia.ad.service` | 3 | `adb shell pm disable-user --user 0 com.cvte.gaia.ad.service` | `adb shell pm enable --user 0 com.cvte.gaia.ad.service` |
-| `com.facebook.appmanager` | 3 | `adb shell pm disable-user --user 0 com.facebook.appmanager` | `adb shell pm enable --user 0 com.facebook.appmanager` |
-| `com.facebook.katana` | 3 | `adb shell pm disable-user --user 0 com.facebook.katana` | `adb shell pm enable --user 0 com.facebook.katana` |
+| `com.facebook.services` | 3 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
+| `com.facebook.system` | 3 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
+| `com.google.android.tvtutorials` | 3 | `adb shell pm disable-user --user 0 com.google.android.tvtutorials` | `adb shell pm enable --user 0 com.google.android.tvtutorials` |
+| `com.htc.screensaver` | 3 | `adb shell pm disable-user --user 0 com.htc.screensaver` | `adb shell pm enable --user 0 com.htc.screensaver` |
+| `com.ionitech.airscreen` | 3 | `adb shell pm disable-user --user 0 com.ionitech.airscreen` | `adb shell pm enable --user 0 com.ionitech.airscreen` |
 
-_Showing top 40 of 157. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 148. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (73)
 
@@ -140,10 +140,10 @@ _Showing top 40 of 157. Query `data/grabb.db` or use MCP tool `get_verified_proc
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `cytv-android-tv-toshiba-android-tv-adb-disable` | `adb_disable` | Android TV 11, Android TV 14 | `caution` | 20 | 28 | 2026-12-24 |
-| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 38 | 31 | 2026-12-23 |
+| `cytv-android-tv-toshiba-android-tv-adb-disable` | `adb_disable` | Android TV 11, Android TV 14 | `caution` | 18 | 30 | 2026-12-24 |
 | `android-tv-all-launcher-replace` | `launcher_replace` | Android 10, Fire OS 7, Fire OS 8 | `safe` | 5 | 8 | 2026-12-23 |
+| `android-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11 | `risky` | 32 | 37 | 2026-12-23 |
 | `android-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11 | `safe` | 3 | 3 | 2026-12-23 |
-| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 306 | 38 | 2026-12-23 |
+| `android-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 291 | 53 | 2026-12-23 |
 | `android-tv-all-recovery` | `recovery` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `android-tv-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 2 | 2026-12-23 |

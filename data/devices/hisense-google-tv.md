@@ -5,7 +5,7 @@
 - **Brand:** hisense
 - **Aliases:** Hisense TV
 - **Firmware families:** Google TV, Android TV
-- **Summary counts:** 78 settled-safe · 57 conflict-flagged · 50 do-not-touch · 12 procedures · 26 tested CleanYourTV models
+- **Summary counts:** 76 settled-safe · 57 conflict-flagged · 50 do-not-touch · 12 procedures · 26 tested CleanYourTV models
 - **Manual & recovery guide:** [Hisense Google TV manual](../manuals/hisense.md) · [Official doc](https://assets.hisense-usa.com/assets/ProductDownloads/425/2ef3150a92/40A4H-user-manual.pdf)
 
 ## Safety Rules
@@ -15,11 +15,10 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (78)
+## Settled-Safe Packages (76)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.android.printspooler` | 19 | `adb shell pm disable-user --user 0 com.android.printspooler` | `adb shell pm enable --user 0 com.android.printspooler` |
 | `com.google.android.syncadapters.calendar` | 16 | `adb shell pm disable-user --user 0 com.google.android.syncadapters.calendar` | `adb shell pm enable --user 0 com.google.android.syncadapters.calendar` |
 | `com.hisense.service.message` | 13 | `adb shell pm disable-user --user 0 com.hisense.service.message` | `adb shell pm enable --user 0 com.hisense.service.message` |
 | `com.hisense.service.ad` | 11 | `adb shell pm disable-user --user 0 com.hisense.service.ad` | `adb shell pm enable --user 0 com.hisense.service.ad` |
@@ -59,8 +58,9 @@
 | `com.hispeech.ai.area` | 3 | `adb shell pm disable-user --user 0 com.hispeech.ai.area` | `adb shell pm enable --user 0 com.hispeech.ai.area` |
 | `com.mediatek.android.leanbacklauncher.partnercustomizer` | 3 | `adb shell pm disable-user --user 0 com.mediatek.android.leanbacklauncher.partnercustomizer` | `adb shell pm enable --user 0 com.mediatek.android.leanbacklauncher.partnercustomizer` |
 | `android.autoinstalls.config.hisense` | 2 | `adb shell pm disable-user --user 0 android.autoinstalls.config.hisense` | `adb shell pm enable --user 0 android.autoinstalls.config.hisense` |
+| `android.autoinstalls.config.hisense.xiaoyushan` | 2 | `adb shell pm disable-user --user 0 android.autoinstalls.config.hisense.xiaoyushan` | `adb shell pm enable --user 0 android.autoinstalls.config.hisense.xiaoyushan` |
 
-_Showing top 40 of 78. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 76. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (57)
 
@@ -148,8 +148,8 @@ _Showing top 40 of 78. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `google-tv-hisense-google-tv-recovery` | `recovery` | Google TV 14 | `do_not_touch` | 0 | 6 | 2026-12-23 |
 | `google-tv-hisense-google-tv-rollback` | `rollback` | Android TV 12 | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `google-tv-all-adb-disable` | `adb_disable` | Android 10, Android 11, Android TV 11 | `risky` | 4 | 16 | 2026-12-23 |
-| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `risky` | 176 | 34 | 2026-12-23 |
 | `google-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 1 | 2026-12-23 |
 | `google-tv-all-launcher-replace` | `launcher_replace` | Android TV 11, Android TV 14 | `safe` | 1 | 4 | 2026-12-23 |
+| `google-tv-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 166 | 44 | 2026-12-23 |
 | `google-tv-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `google-tv-all-rollback` | `rollback` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |

@@ -7,7 +7,8 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 ## Nothing Phone (2 / 2a / 3a)
 
 - **Category:** PHONE | **Platform:** `android_generic` | **Scope:** `nothing_phone`
-- **Official Manual / Guide:** [Product Guide - Nothing Intl](https://intl.nothing.tech/pages/support-product-help)
+- **Official Manual / Guide:** [Phone (2a) User Guide 202501-new - nothing.wiki](http://nothing.wiki/download/phone_2a_user_guide.pdf)
+- **Support Page:** [https://in.nothing.tech/pages/support-product-help](https://in.nothing.tech/pages/support-product-help)
 - **ADB / Debug Notes:** Standard TCP/USB ADB port is 5555 once Developer options are enabled.
 
 ### Developer Options & Debugging
@@ -33,8 +34,6 @@ Concise synthesized checklists + direct links to official OEM manuals and suppor
 
 ### Sources
 
+- [Product Guide – Nothing India](https://in.nothing.tech/pages/support-product-help)
 - [Product Guide - Nothing Intl](https://intl.nothing.tech/pages/support-product-help)
 - [Product Guide – Nothing](https://nothing.tech/pages/support-product-help)
-- [How do I enable USB debugging? - NOTHING](https://support.nothing.tech/hc/en-us/articles/22753992576913-How-do-I-enable-USB-debugging) (2024-03-05)
-- [NOTHING PHONE 2A USER MANUAL Pdf Download / ManualsLib](https://www.manualslib.com/manual/3608603/Nothing-Phone-2a.html)
-- [Nothing Phone (2) Recovery and Fastboot Mode](https://droidrecovery.com/nothing-phone-2-recovery-mode/)

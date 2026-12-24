@@ -1,0 +1,186 @@
+# Corpus extraction
+
+- Pages kept 425 of 435
+- Skipped 2 (duplicate or mirror)
+- Skipped 8 (thin)
+- Distinct packages 1527
+- Evidence rows 3712
+- Procedures 71
+- Troubleshooting entries 12
+
+## Verdicts
+
+- causes_bootloop 39
+- never_touch 168
+- breaks_feature 44
+- caution 290
+- safe 3171
+
+## Preliminary conflicts (166)
+
+- android_generic / honor_magicos / com.google.android.gm — caution, safe
+- android_generic / honor_magicos / com.google.android.googlequicksearchbox — caution, safe
+- android_generic / honor_magicos / com.touchtype.swiftkey — caution, safe
+- android_generic / motorola_phone / com.motorola.ccc.ota — causes_bootloop, caution, safe
+- android_generic / motorola_phone / com.motorola.moto — breaks_feature, safe
+- android_generic / oneplus_phone / com.google.android.apps.restore — caution, safe
+- android_generic / oneplus_phone / com.oplus.aod — caution, safe
+- android_generic / oneplus_phone / com.oplus.location — caution, safe
+- android_generic / oneplus_phone / com.oplus.locationproxy — caution, safe
+- android_generic / oneplus_phone / com.oplus.logkit — caution, safe
+- android_generic / oneplus_phone / com.oplus.sauhelper — caution, safe
+- android_generic / oneplus_phone / com.oplus.smartengine — caution, safe
+- android_generic / oneplus_phone / com.oplus.statistics.rom — caution, safe
+- android_generic / oneplus_phone / com.qualcomm.qti.modemtestmode — caution, safe
+- android_generic / oppo_coloros / com.android.mms.service — caution, safe
+- android_generic / oppo_coloros / com.coloros.alarmclock — caution, safe
+- android_generic / oppo_coloros / com.coloros.assistantscreen — caution, safe
+- android_generic / oppo_coloros / com.coloros.backuprestore — caution, safe
+- android_generic / oppo_coloros / com.coloros.calculator — caution, safe
+- android_generic / oppo_coloros / com.coloros.childrenspace — caution, safe
+- android_generic / oppo_coloros / com.coloros.compass2 — caution, safe
+- android_generic / oppo_coloros / com.coloros.filemanager — caution, safe
+- android_generic / oppo_coloros / com.coloros.floatassistant — caution, safe
+- android_generic / oppo_coloros / com.coloros.oppomultiapp — breaks_feature, safe
+- android_generic / oppo_coloros / com.coloros.oshare — caution, safe
+- android_generic / oppo_coloros / com.coloros.phonemanager — caution, safe
+- android_generic / oppo_coloros / com.coloros.safecenter — causes_bootloop, safe
+- android_generic / oppo_coloros / com.coloros.securitypermission — never_touch, safe
+- android_generic / oppo_coloros / com.coloros.soundrecorder — caution, safe
+- android_generic / oppo_coloros / com.coloros.weather.service — causes_bootloop, safe
+- android_generic / oppo_coloros / com.coloros.weather2 — causes_bootloop, caution, never_touch, safe
+- android_generic / oppo_coloros / com.heytap.mcs — caution, safe
+- android_generic / oppo_coloros / com.nearme.statistics.rom — caution, safe
+- android_generic / oppo_coloros / com.oplus.metis — never_touch, safe
+- android_generic / oppo_coloros / com.opos.ads — caution, safe
+- android_generic / oppo_coloros / com.oppo.launcher — breaks_feature, safe
+- android_generic / realme_ui / com.android.bookmarkprovider — caution, safe
+- android_generic / realme_ui / com.android.email.partnerprovider — caution, safe
+- android_generic / realme_ui / com.android.inputdevices — causes_bootloop, safe
+- android_generic / realme_ui / com.android.providers.partnerbookmarks — caution, safe
+- android_generic / realme_ui / com.coloros.activation — caution, safe
+- android_generic / realme_ui / com.coloros.athena — caution, safe
+- android_generic / realme_ui / com.coloros.backuprestore — caution, safe
+- android_generic / realme_ui / com.coloros.encryption — caution, never_touch, safe
+- android_generic / realme_ui / com.coloros.logkit — caution, safe
+- android_generic / realme_ui / com.coloros.onekeylockscreen — caution, safe
+- android_generic / realme_ui / com.coloros.oppomultiapp — breaks_feature, safe
+- android_generic / realme_ui / com.coloros.oshare — caution, safe
+- android_generic / realme_ui / com.coloros.phonemanager — caution, safe
+- android_generic / realme_ui / com.coloros.securitykeyboard — caution, safe
+- android_generic / realme_ui / com.coloros.video — caution, safe
+- android_generic / realme_ui / com.coloros.weather.service — never_touch, safe
+- android_generic / realme_ui / com.coloros.weather2 — caution, never_touch, safe
+- android_generic / realme_ui / com.coloros.wifibackuprestore — caution, safe
+- android_generic / realme_ui / com.facebook.appmanager — caution, safe
+- android_generic / realme_ui / com.facebook.katana — caution, safe
+- android_generic / realme_ui / com.facebook.services — caution, safe
+- android_generic / realme_ui / com.facebook.system — caution, safe
+- android_generic / realme_ui / com.finshell.fin — caution, safe
+- android_generic / realme_ui / com.glance.internet — caution, safe
+- android_generic / realme_ui / com.google.android.apps.googleassistant — caution, safe
+- android_generic / realme_ui / com.google.android.apps.magazines — caution, safe
+- android_generic / realme_ui / com.google.android.apps.nbu.files — caution, safe
+- android_generic / realme_ui / com.google.android.apps.nbu.paisa.user — caution, safe
+- android_generic / realme_ui / com.google.android.apps.podcasts — caution, safe
+- android_generic / realme_ui / com.google.android.apps.tachyon — caution, safe
+- android_generic / realme_ui / com.google.android.apps.youtube.music — caution, safe
+- android_generic / realme_ui / com.google.android.feedback — caution, safe
+- android_generic / realme_ui / com.google.android.keep — caution, safe
+- android_generic / realme_ui / com.google.android.videos — caution, safe
+- android_generic / realme_ui / com.google.android.youtube — caution, safe
+- android_generic / realme_ui / com.heytap.browser — caution, safe
+- android_generic / realme_ui / com.heytap.cloud — caution, safe
+- android_generic / realme_ui / com.heytap.market — caution, safe
+- android_generic / realme_ui / com.heytap.mcs — caution, safe
+- android_generic / realme_ui / com.heytap.openid — caution, safe
+- android_generic / realme_ui / com.heytap.pictorial — caution, safe
+- android_generic / realme_ui / com.heytap.synergy — caution, safe
+- android_generic / realme_ui / com.heytap.themestore — never_touch, safe
+- android_generic / realme_ui / com.heytap.usercenter — caution, safe
+- android_generic / realme_ui / com.mediatek.omacp — caution, safe
+- android_generic / realme_ui / com.nearme.atlas — caution, safe
+- android_generic / realme_ui / com.nearme.statistics.rom — caution, safe
+- android_generic / realme_ui / com.netflix.mediaclient — caution, safe
+- android_generic / realme_ui / com.netflix.partner.activation — caution, safe
+- android_generic / realme_ui / com.oplus.crashbox — caution, safe
+- android_generic / realme_ui / com.oplus.onetrace — caution, safe
+- android_generic / realme_ui / com.oppo.bttestmode — caution, safe
+- android_generic / realme_ui / com.oppo.qualityprotect — caution, safe
+- android_generic / realme_ui / com.oppo.quicksearchbox — caution, safe
+- android_generic / realme_ui / com.oppo.sos — caution, safe
+- android_generic / realme_ui / com.realme.securitycheck — caution, safe
+- android_generic / realme_ui / com.realme.wellbeing — caution, safe
+- android_generic / realme_ui / com.realmecomm.app — caution, safe
+- android_generic / realme_ui / com.realmestore.app — caution, safe
+- android_generic / realme_ui / com.redteamobile.roaming — caution, safe
+- android_generic / realme_ui / com.tencent.soter.soterserver — caution, safe
+- android_generic / sony_xperia / com.facebook.appmanager — caution, safe
+- android_generic / sony_xperia / com.facebook.katana — caution, safe
+- android_generic / sony_xperia / com.netflix.mediaclient — caution, safe
+- android_generic / sony_xperia / com.sonyericsson.xhs — caution, safe
+- android_generic / sony_xperia / com.sonymobile.deqp — caution, safe
+- android_generic / sony_xperia / com.sonymobile.retaildemo — breaks_feature, safe
+- android_generic / vivo_funtouch_os / com.android.bips — never_touch, safe
+- android_generic / vivo_funtouch_os / com.android.printspooler — caution, safe
+- android_generic / vivo_funtouch_os / com.bbk.account — never_touch, safe
+- android_generic / vivo_funtouch_os / com.bbk.cloud — never_touch, safe
+- android_generic / vivo_funtouch_os / com.bbk.theme — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.agent — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.appstore — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.assistant — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.browser — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.doubletimezoneclock — caution, safe
+- android_generic / vivo_funtouch_os / com.vivo.email — caution, safe
+- android_generic / vivo_funtouch_os / com.vivo.game — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.gamewatch — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.smartshot — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.weather — never_touch, safe
+- android_generic / vivo_funtouch_os / com.vivo.website — never_touch, safe
+- samsung_oneui / samsung_one_ui_7 / com.android.chrome — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.facebook.katana — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.google.android.googlequicksearchbox — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.google.ar.core — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.linkedin.android — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.microsoft.skydrive — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.bixby.agent — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.fmm — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.game.gamehome — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.honeyboard — breaks_feature, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.kidsinstaller — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.mdx — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.mdx.kit — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.spay — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.spayfw — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.android.themecenter — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.samsung.sree — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.sec.android.app.desktoplauncher — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.sec.android.app.kidshome — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.sec.android.app.shealth — caution, safe
+- samsung_oneui / samsung_one_ui_7 / com.sec.android.desktopmode.uiservice — caution, safe
+- xiaomi_hyperos / poco_x7 / com.facebook.appmanager — caution, safe
+- xiaomi_hyperos / poco_x7 / com.facebook.services — caution, safe
+- xiaomi_hyperos / poco_x7 / com.facebook.system — caution, safe
+- xiaomi_hyperos / poco_x7 / com.mi.globalminusscreen — caution, safe
+- xiaomi_hyperos / poco_x7 / com.miui.analytics — caution, safe
+- xiaomi_hyperos / poco_x7 / com.miui.cloudbackup — caution, safe
+- xiaomi_hyperos / poco_x7 / com.miui.cloudservice — caution, safe
+- xiaomi_hyperos / poco_x7 / com.miui.micloudsync — caution, safe
+- xiaomi_hyperos / poco_x7 / com.miui.player — caution, safe
+- xiaomi_hyperos / poco_x7 / com.miui.videoplayer — caution, safe
+- xiaomi_hyperos / poco_x7 / com.xiaomi.discover — never_touch, safe
+- xiaomi_hyperos / poco_x7 / com.xiaomi.glgm — caution, safe
+- xiaomi_hyperos / poco_x7 / com.xiaomi.payment — caution, safe
+- xiaomi_hyperos / redmi_note_14 / com.mi.globalbrowser — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.mipay.wallet.id — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.analytics — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.android.fashiongallery — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.hybrid — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.hybrid.accessory — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.msa.global — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.player — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.powerkeeper — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.videoplayer — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.miui.yellowpage — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.xiaomi.joyose — never_touch, safe
+- xiaomi_hyperos / redmi_note_14 / com.xiaomi.mipicks — never_touch, safe

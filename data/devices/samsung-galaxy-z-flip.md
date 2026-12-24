@@ -5,8 +5,8 @@
 - **Brand:** samsung
 - **Aliases:** Galaxy Z Flip, Z Flip
 - **Firmware families:** One UI
-- **Summary counts:** 15 settled-safe · 27 conflict-flagged · 27 do-not-touch · 8 procedures
-- **Manual & recovery guide:** [Samsung Galaxy Z Flip manual](../manuals/samsung.md) · [Official doc](https://www.samsung.com/us/support/downloads/)
+- **Summary counts:** 12 settled-safe · 27 conflict-flagged · 28 do-not-touch · 8 procedures
+- **Manual & recovery guide:** [Samsung Galaxy Z Flip manual](../manuals/samsung.md) · [Official doc](https://www.consumercellular.com/api/assets/custom-content/manuals/Samsung_Galaxy_Flip6_Fold6_UG_EN.pdf)
 
 ## Safety Rules
 
@@ -15,19 +15,16 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (15)
+## Settled-Safe Packages (12)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.facebook.services` | 6 | `adb shell pm disable-user --user 0 com.facebook.services` | `adb shell pm enable --user 0 com.facebook.services` |
-| `com.facebook.appmanager` | 4 | `adb shell pm disable-user --user 0 com.facebook.appmanager` | `adb shell pm enable --user 0 com.facebook.appmanager` |
-| `com.facebook.katana` | 4 | `adb shell pm disable-user --user 0 com.facebook.katana` | `adb shell pm enable --user 0 com.facebook.katana` |
 | `com.facebook.system` | 4 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.samsung.android.bixby.service` | 3 | `adb shell pm disable-user --user 0 com.samsung.android.bixby.service` | `adb shell pm enable --user 0 com.samsung.android.bixby.service` |
 | `com.xiaomi.mipicks` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mipicks` | `adb shell pm enable --user 0 com.xiaomi.mipicks` |
 | `com.heytap.cloud` | 2 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |
-| `com.heytap.quicksearchbox` | 2 | `adb shell pm disable-user --user 0 com.heytap.quicksearchbox` | `adb shell pm enable --user 0 com.heytap.quicksearchbox` |
 | `com.heytap.usercenter` | 2 | `adb shell pm disable-user --user 0 com.heytap.usercenter` | `adb shell pm enable --user 0 com.heytap.usercenter` |
 | `com.mi.globalbrowser` | 2 | `adb shell pm disable-user --user 0 com.mi.globalbrowser` | `adb shell pm enable --user 0 com.mi.globalbrowser` |
 | `com.miui.miservice` | 2 | `adb shell pm disable-user --user 0 com.miui.miservice` | `adb shell pm enable --user 0 com.miui.miservice` |
@@ -47,6 +44,7 @@
 | `com.miui.daemon` | `risky` | Reported breakage: Notifications or system gestures. | [src1](https://adbtoolkit.com/blog/best-android-debloat-package-list-2026) [src2](https://adbtoolkit.com/tools/bloatware-database) [src3](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.miui.player` | `risky` | Reported breakage: Notifications or system gestures. | [src1](https://adbtoolkit.com/blog/best-android-debloat-package-list-2026) [src2](https://adbtoolkit.com/tools/bloatware-database) [src3](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.miui.videoplayer` | `risky` | Reported breakage: Notifications or system gestures. | [src1](https://adbtoolkit.com/blog/best-android-debloat-package-list-2026) [src2](https://adbtoolkit.com/tools/bloatware-database) [src3](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
+| `com.samsung.android.app.omcagent` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) [src3](https://r2.community.samsung.com/t5/Galaxy-S/Debloat-Your-Samsung-Galaxy-Device-Safely-Using-ADB/td-p/22637215) |
 | `com.sec.android.app.sbrowser` | `risky` | Reported breakage: Wi-Fi / network connectivity. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://adbtoolkit.com/blog/best-android-debloat-package-list-2026) [src3](https://adbtoolkit.com/tools/bloatware-database) |
 | `com.android.chrome` | `risky` | Reported feature breakage or app crashes after disabling. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
 | `com.google.android.apps.restore` | `risky` | Reported feature breakage or app crashes after disabling. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://github.com/willie169/samsung-android-debloat-list) |
@@ -54,7 +52,6 @@
 | `com.google.audio.hearing.visualization.accessibility.scribe` | `risky` | Reported breakage: Notifications or system gestures. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
 | `com.linkedin.android` | `risky` | Caution: may affect Remote control / voice assistant depending on firmware. | [src1](https://adbtoolkit.com/tutorials/how-to-debloat-samsung-galaxy) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.miui.bugreport` | `risky` | Reported breakage: Notifications or system gestures. | [src1](https://adbtoolkit.com/blog/best-android-debloat-package-list-2026) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
-| `com.samsung.android.app.omcagent` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
 | `com.samsung.android.app.reminder` | `risky` | Reported feature breakage or app crashes after disabling. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
 | `com.samsung.android.aremoji` | `risky` | Reported feature breakage or app crashes after disabling. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
 | `com.samsung.android.coldwalletservice` | `risky` | Load-bearing system component affecting Banking apps / Knox / Play Integrity; do not disable. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
@@ -67,7 +64,7 @@
 | `com.sec.android.app.myfiles` | `risky` | Reported breakage: Settings app access. | [src1](https://github.com/willie169/samsung-android-debloat-list) [src2](https://github.com/olivierluethy/samsung-debloat-adb) |
 | `com.sec.android.app.samsungapps` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://reddit.com/r/samsung/comments/rzhz13) [src2](https://xdaforums.com/t/definitive-oneui-guide-tweaks-optimization-privacy.4685716) |
 
-## Never-Touch / Bootloop Risk Packages (27)
+## Never-Touch / Bootloop Risk Packages (28)
 
 | Package ID | Bootloop Reports | Warning | Sources |
 |---|---:|---|---|
@@ -93,6 +90,7 @@
 | `com.miui.securitycenter` | 1 | Bootloop or soft-brick risk reported after disabling. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.miui.securitycore` | 1 | Bootloop or soft-brick risk reported after disabling. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.package.name` | 1 | Bootloop or soft-brick risk reported after disabling. | [src1](https://stackoverflow.com/questions/63859597/how-do-i-restore-previously-removed-android-system-app-with-adb) |
+| `com.samsung.android.intellivoiceservice` | 1 | Bootloop or brick risk reported; also impacts Remote control / voice assistant, Banking apps / Knox / Play Integrity. | [src1](https://github.com/itxjobe/samsungdebloat) |
 | `com.samsung.android.kgclient` | 0 | Load-bearing system component affecting Banking apps / Knox / Play Integrity; do not disable. | [src1](https://reddit.com/r/samsung/comments/rzhz13) |
 | `com.xiaomi.account` | 0 | Marked load-bearing / do-not-disable by community evidence. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.xiaomi.discover` | 0 | Marked load-bearing / do-not-disable by community evidence. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
@@ -105,9 +103,9 @@
 |---|---|---|---|---:|---:|---|
 | `samsung-oneui-samsung-galaxy-z-flip-adb-uninstall-user0` | `adb_uninstall_user0` | Android 12 | `risky` | 2 | 0 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-z-flip-adb-disable` | `adb_disable` | Android 12 | `safe` | 1 | 0 | 2026-12-23 |
-| `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 4.0, One UI 6 | `conflict_flagged` | 12 | 0 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
+| `samsung-oneui-all-adb-disable` | `adb_disable` | One UI 8 | `conflict_flagged` | 2 | 3 | 2026-12-24 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
-| `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 13 | 3 | 2026-12-23 |
-| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 69 | 34 | 2026-12-23 |
+| `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 12 | 4 | 2026-12-23 |
+| `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 8 | `do_not_touch` | 0 | 1 | 2026-12-24 |
 | `samsung-oneui-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 3 | 2026-12-23 |

@@ -5,8 +5,8 @@
 - **Brand:** xiaomi
 - **Aliases:** RN13
 - **Firmware families:** HyperOS, MIUI
-- **Summary counts:** 68 settled-safe · 20 conflict-flagged · 28 do-not-touch · 8 procedures
-- **Manual & recovery guide:** [Redmi Note 13 manual](../manuals/xiaomi.md) · [Official doc](https://www.mi.com/global/support/user-guide/)
+- **Summary counts:** 55 settled-safe · 21 conflict-flagged · 28 do-not-touch · 8 procedures
+- **Manual & recovery guide:** [Redmi Note 13 manual](../manuals/xiaomi.md) · [Official doc](https://manuals.plus/m/90c4ecc8ac2f1c368ed3ed70a0b509d97da4984aad962b2aadae9747048c1388_optim.pdf)
 
 ## Safety Rules
 
@@ -15,37 +15,27 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (68)
+## Settled-Safe Packages (55)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
-| `com.miui.android.fashiongallery` | 7 | `adb shell pm disable-user --user 0 com.miui.android.fashiongallery` | `adb shell pm enable --user 0 com.miui.android.fashiongallery` |
 | `com.android.stk` | 5 | `adb shell pm disable-user --user 0 com.android.stk` | `adb shell pm enable --user 0 com.android.stk` |
 | `com.miui.weather2` | 5 | `adb shell pm disable-user --user 0 com.miui.weather2` | `adb shell pm enable --user 0 com.miui.weather2` |
 | `com.android.browser` | 4 | `adb shell pm disable-user --user 0 com.android.browser` | `adb shell pm enable --user 0 com.android.browser` |
 | `com.google.android.apps.docs` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.docs` | `adb shell pm enable --user 0 com.google.android.apps.docs` |
 | `com.google.android.apps.photos` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.photos` | `adb shell pm enable --user 0 com.google.android.apps.photos` |
-| `com.google.android.apps.tachyon` | 4 | `adb shell pm disable-user --user 0 com.google.android.apps.tachyon` | `adb shell pm enable --user 0 com.google.android.apps.tachyon` |
 | `com.miui.compass` | 4 | `adb shell pm disable-user --user 0 com.miui.compass` | `adb shell pm enable --user 0 com.miui.compass` |
-| `com.xiaomi.glgm` | 4 | `adb shell pm disable-user --user 0 com.xiaomi.glgm` | `adb shell pm enable --user 0 com.xiaomi.glgm` |
-| `com.android.bips` | 3 | `adb shell pm disable-user --user 0 com.android.bips` | `adb shell pm enable --user 0 com.android.bips` |
 | `com.android.bookmarkprovider` | 3 | `adb shell pm disable-user --user 0 com.android.bookmarkprovider` | `adb shell pm enable --user 0 com.android.bookmarkprovider` |
 | `com.android.deskclock` | 3 | `adb shell pm disable-user --user 0 com.android.deskclock` | `adb shell pm enable --user 0 com.android.deskclock` |
 | `com.android.egg` | 3 | `adb shell pm disable-user --user 0 com.android.egg` | `adb shell pm enable --user 0 com.android.egg` |
 | `com.android.emergency` | 3 | `adb shell pm disable-user --user 0 com.android.emergency` | `adb shell pm enable --user 0 com.android.emergency` |
-| `com.android.printspooler` | 3 | `adb shell pm disable-user --user 0 com.android.printspooler` | `adb shell pm enable --user 0 com.android.printspooler` |
 | `com.android.wallpaper.livepicker` | 3 | `adb shell pm disable-user --user 0 com.android.wallpaper.livepicker` | `adb shell pm enable --user 0 com.android.wallpaper.livepicker` |
 | `com.google.android.apps.subscriptions.red` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.subscriptions.red` | `adb shell pm enable --user 0 com.google.android.apps.subscriptions.red` |
 | `com.google.android.apps.wellbeing` | 3 | `adb shell pm disable-user --user 0 com.google.android.apps.wellbeing` | `adb shell pm enable --user 0 com.google.android.apps.wellbeing` |
-| `com.google.android.feedback` | 3 | `adb shell pm disable-user --user 0 com.google.android.feedback` | `adb shell pm enable --user 0 com.google.android.feedback` |
-| `com.google.android.googlequicksearchbox` | 3 | `adb shell pm disable-user --user 0 com.google.android.googlequicksearchbox` | `adb shell pm enable --user 0 com.google.android.googlequicksearchbox` |
 | `com.google.android.printservice.recommendation` | 3 | `adb shell pm disable-user --user 0 com.google.android.printservice.recommendation` | `adb shell pm enable --user 0 com.google.android.printservice.recommendation` |
 | `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.mi.global.bbs` | 3 | `adb shell pm disable-user --user 0 com.mi.global.bbs` | `adb shell pm enable --user 0 com.mi.global.bbs` |
-| `com.mipay.wallet.id` | 3 | `adb shell pm disable-user --user 0 com.mipay.wallet.id` | `adb shell pm enable --user 0 com.mipay.wallet.id` |
-| `com.miui.fm` | 3 | `adb shell pm disable-user --user 0 com.miui.fm` | `adb shell pm enable --user 0 com.miui.fm` |
 | `com.miui.screenrecorder` | 3 | `adb shell pm disable-user --user 0 com.miui.screenrecorder` | `adb shell pm enable --user 0 com.miui.screenrecorder` |
-| `com.netflix.mediaclient` | 3 | `adb shell pm disable-user --user 0 com.netflix.mediaclient` | `adb shell pm enable --user 0 com.netflix.mediaclient` |
 | `com.xiaomi.calendar` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.calendar` | `adb shell pm enable --user 0 com.xiaomi.calendar` |
 | `com.xiaomi.mircs` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mircs` | `adb shell pm enable --user 0 com.xiaomi.mircs` |
 | `com.xiaomi.scanner` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.scanner` | `adb shell pm enable --user 0 com.xiaomi.scanner` |
@@ -59,24 +49,35 @@
 | `com.android.hotwordenrollment.xgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.xgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.xgoogle` |
 | `com.android.statementservice` | 2 | `adb shell pm disable-user --user 0 com.android.statementservice` | `adb shell pm enable --user 0 com.android.statementservice` |
 | `com.android.wallpaperbackup` | 2 | `adb shell pm disable-user --user 0 com.android.wallpaperbackup` | `adb shell pm enable --user 0 com.android.wallpaperbackup` |
+| `com.android.wallpapercropper` | 2 | `adb shell pm disable-user --user 0 com.android.wallpapercropper` | `adb shell pm enable --user 0 com.android.wallpapercropper` |
+| `com.google.android.apps.googleassistant` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.googleassistant` | `adb shell pm enable --user 0 com.google.android.apps.googleassistant` |
+| `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
+| `com.google.android.marvin.talkback` | 2 | `adb shell pm disable-user --user 0 com.google.android.marvin.talkback` | `adb shell pm enable --user 0 com.google.android.marvin.talkback` |
+| `com.google.android.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
+| `com.google.android.tts` | 2 | `adb shell pm disable-user --user 0 com.google.android.tts` | `adb shell pm enable --user 0 com.google.android.tts` |
+| `com.google.ar.lens` | 2 | `adb shell pm disable-user --user 0 com.google.ar.lens` | `adb shell pm enable --user 0 com.google.ar.lens` |
+| `com.mi.global.shop` | 2 | `adb shell pm disable-user --user 0 com.mi.global.shop` | `adb shell pm enable --user 0 com.mi.global.shop` |
+| `com.mi.health` | 2 | `adb shell pm disable-user --user 0 com.mi.health` | `adb shell pm enable --user 0 com.mi.health` |
+| `com.mi.healthglobal` | 2 | `adb shell pm disable-user --user 0 com.mi.healthglobal` | `adb shell pm enable --user 0 com.mi.healthglobal` |
 
-_Showing top 40 of 68. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 55. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
-## Conflict-Flagged Packages — Sources Disagree (20)
+## Conflict-Flagged Packages — Sources Disagree (21)
 
 | Package ID | Effective Risk | Summary | Sources |
 |---|---|---|---|
+| `com.miui.analytics` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://gist.github.com/gabeweb/a126aa204c2c08882ed192e16173457c?permalink_comment_id=6180350) [src2](https://xdaforums.com/t/what-bloatwares-are-safe-to-removed-in-hyper-os-for-note-13.4673808) |
+| `com.miui.bugreport` | `risky` | Caution: may affect Remote control / voice assistant, Camera or gallery features depending on firmware. | [src1](https://gist.github.com/gabeweb/a126aa204c2c08882ed192e16173457c?permalink_comment_id=6180350) [src2](https://xdaforums.com/t/what-bloatwares-are-safe-to-removed-in-hyper-os-for-note-13.4673808) |
+| `com.miui.miservice` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://gist.github.com/gabeweb/a126aa204c2c08882ed192e16173457c?permalink_comment_id=6180350) [src2](https://xdaforums.com/t/what-bloatwares-are-safe-to-removed-in-hyper-os-for-note-13.4673808) |
 | `com.xiaomi.joyose` | `risky` | Marked load-bearing / do-not-disable by community evidence. | [src1](https://gist.github.com/l1asis/b28037afeb2f628790c12a7f000cce33) [src2](https://gist.github.com/siamkreative/3a839942c7a62f31fdaf57e53118c44d) [src3](https://github.com/finas/hyperos-telemetry-audit/blob/main/docs/mitigation-and-debloat.md) |
 | `com.miui.securitycenter` | `do_not_touch` | Bootloop or soft-brick risk reported after disabling. | [src1](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) [src2](https://gist.github.com/KernelTruth/d2a9bbb2a709598aad18cfa1f51b7e49) [src3](https://gist.github.com/l1asis/b28037afeb2f628790c12a7f000cce33) |
 | `com.android.thememanager` | `risky` | Marked load-bearing / do-not-disable by community evidence. | [src1](https://gist.github.com/KernelTruth/d2a9bbb2a709598aad18cfa1f51b7e49) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src3](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
 | `com.miui.securityadd` | `do_not_touch` | Marked load-bearing / do-not-disable by community evidence. | [src1](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) [src2](https://gist.github.com/KernelTruth/d2a9bbb2a709598aad18cfa1f51b7e49) [src3](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) |
 | `com.xiaomi.account` | `do_not_touch` | Bootloop or soft-brick risk reported after disabling. | [src1](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src3](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
 | `com.xiaomi.discover` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://reddit.com/r/xiaomi/comments/m9c6v4) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src3](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
-| `com.android.chrome` | `risky` | Caution: may affect Remote control / voice assistant depending on firmware. | [src1](https://gist.github.com/gabeweb/a126aa204c2c08882ed192e16173457c) [src2](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) [src3](https://xdaforums.com/t/updated-01-15-2026-guide-remove-xiaomi-bloatware-without-root-free-up-storage-boost-performance-privacy.4775646) |
 | `com.android.updater` | `do_not_touch` | Bootloop or soft-brick risk reported after disabling. | [src1](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src3](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
 | `com.google.android.gms.location.history` | `risky` | Marked load-bearing / do-not-disable by community evidence. | [src1](https://gist.github.com/KernelTruth/d2a9bbb2a709598aad18cfa1f51b7e49) [src2](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) [src3](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
 | `com.miui.gallery` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://xdaforums.com/t/debloating-miui-without-root-access-manual-method.4149707) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src3](https://xdaforums.com/t/how-to-remove-bloatware-without-root-access.4350387) |
-| `com.xiaomi.simactivate.service` | `risky` | Caution: optional component with firmware-dependent side effects. | [src1](https://gist.github.com/gabeweb/a126aa204c2c08882ed192e16173457c) [src2](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) [src3](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
 | `com.xiaomi.xmsf` | `do_not_touch` | Bootloop or soft-brick risk reported after disabling. | [src1](https://github.com/ghostersk/android-debloat-poco) [src2](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src3](https://gist.github.com/KernelTruth/739cc34245be9654d0a654cf2d93e6ff) |
 | `com.android.provision` | `do_not_touch` | Bootloop or soft-brick risk reported after disabling. | [src1](https://xiaomifirmware.com/guides-and-tips/debloat-hyperos-adb-safe-list-no-root) [src2](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
 | `com.android.systemui.gesture.line.overlay` | `risky` | Load-bearing system component affecting On-screen keyboard input, Notifications or system gestures; do not disable. | [src1](https://xiaomifirmware.com/guides-and-tips/hyperos-hidden-settings-gesture-bar-control-center) [src2](https://xdaforums.com/t/tutorial-miui-14-bloatware-removal-list.4584575) |
@@ -124,11 +125,11 @@ _Showing top 40 of 68. Query `data/grabb.db` or use MCP tool `get_verified_proce
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `xiaomi-hyperos-redmi-note-13-adb-disable` | `adb_disable` | MIUI 14 | `conflict_flagged` | 30 | 5 | 2026-12-23 |
+| `xiaomi-hyperos-redmi-note-13-adb-disable` | `adb_disable` | Android 15 | `do_not_touch` | 0 | 6 | 2026-12-24 |
 | `xiaomi-hyperos-redmi-note-13-adb-uninstall-user0` | `adb_uninstall_user0` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
-| `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 8 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 224 | 46 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 40 | 6 | 2026-12-23 |
+| `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 6 | 6 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 29 | 17 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 212 | 58 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |
 | `xiaomi-hyperos-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 4 | 2026-12-23 |
