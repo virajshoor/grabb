@@ -5,7 +5,7 @@
 - **Brand:** xiaomi
 - **Aliases:** HyperOS2
 - **Firmware families:** HyperOS 2
-- **Summary counts:** 62 settled-safe · 17 conflict-flagged · 21 do-not-touch · 11 procedures
+- **Summary counts:** 60 settled-safe · 17 conflict-flagged · 21 do-not-touch · 11 procedures
 
 ## Safety Rules
 
@@ -14,7 +14,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (62)
+## Settled-Safe Packages (60)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -55,11 +55,11 @@
 | `com.android.dreams.phototable` | 2 | `adb shell pm disable-user --user 0 com.android.dreams.phototable` | `adb shell pm enable --user 0 com.android.dreams.phototable` |
 | `com.android.hotwordenrollment.okgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.okgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.okgoogle` |
 | `com.android.hotwordenrollment.xgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.xgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.xgoogle` |
-| `com.android.providers.downloads.ui` | 2 | `adb shell pm disable-user --user 0 com.android.providers.downloads.ui` | `adb shell pm enable --user 0 com.android.providers.downloads.ui` |
-| `com.android.providers.partnerbookmarks` | 2 | `adb shell pm disable-user --user 0 com.android.providers.partnerbookmarks` | `adb shell pm enable --user 0 com.android.providers.partnerbookmarks` |
 | `com.android.statementservice` | 2 | `adb shell pm disable-user --user 0 com.android.statementservice` | `adb shell pm enable --user 0 com.android.statementservice` |
+| `com.android.wallpapercropper` | 2 | `adb shell pm disable-user --user 0 com.android.wallpapercropper` | `adb shell pm enable --user 0 com.android.wallpapercropper` |
+| `com.google.android.apps.googleassistant` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.googleassistant` | `adb shell pm enable --user 0 com.google.android.apps.googleassistant` |
 
-_Showing top 40 of 62. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 60. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (17)
 
@@ -114,12 +114,12 @@ _Showing top 40 of 62. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `xiaomi-hyperos-hyperos-2-adb-disable` | `adb_disable` | HyperOS 2.0 | `caution` | 7 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-hyperos-2-adb-uninstall-user0` | `adb_uninstall_user0` | HyperOS 2.0 | `conflict_flagged` | 105 | 6 | 2026-12-23 |
+| `xiaomi-hyperos-hyperos-2-adb-uninstall-user0` | `adb_uninstall_user0` | HyperOS 2.0 | `conflict_flagged` | 104 | 7 | 2026-12-23 |
 | `xiaomi-hyperos-hyperos-2-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2.0 | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `xiaomi-hyperos-hyperos-2-launcher-replace` | `launcher_replace` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `xiaomi-hyperos-hyperos-2-rollback` | `rollback` | HyperOS 2.0 | `do_not_touch` | 0 | 2 | 2026-12-23 |
 | `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 8 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 231 | 39 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 224 | 46 | 2026-12-23 |
 | `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 40 | 6 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |

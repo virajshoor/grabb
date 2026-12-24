@@ -13,9 +13,28 @@
     "seed": "node --experimental-strip-types scripts/build_db.ts",
     "index": "node scripts/generate_index.mjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "mcp",
+    "adb",
+    "debloat",
+    "android-tv",
+    "google-tv",
+    "fire-tv",
+    "android",
+    "tv",
+    "sqlite",
+    "fts5"
+  ],
+  "author": "Viraj Shoor",
+  "license": "MIT",
+  "homepage": "https://github.com/virajshoor/grabb#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/virajshoor/grabb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/virajshoor/grabb/issues"
+  },
   "type": "module",
   "bin": {
     "grabb": "dist/index.js"

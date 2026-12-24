@@ -5,7 +5,8 @@
 - **Brand:** amazon
 - **Aliases:** Fire Cube
 - **Firmware families:** Fire OS
-- **Summary counts:** 29 settled-safe · 10 conflict-flagged · 9 do-not-touch · 9 procedures
+- **Summary counts:** 6 settled-safe · 10 conflict-flagged · 9 do-not-touch · 9 procedures
+- **Manual & recovery guide:** [Fire TV Cube manual](../manuals/amazon.md) · [Official doc](https://digprjsurvey.amazon.com/csad/help/node/GVPTVP6XXK7YKCHF)
 
 ## Safety Rules
 
@@ -14,38 +15,15 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (29)
+## Settled-Safe Packages (6)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
 | `com.amazon.ags.app` | 2 | `adb shell pm disable-user --user 0 com.amazon.ags.app` | `adb shell pm enable --user 0 com.amazon.ags.app` |
-| `com.amazon.bueller.music` | 2 | `adb shell pm disable-user --user 0 com.amazon.bueller.music` | `adb shell pm enable --user 0 com.amazon.bueller.music` |
-| `com.amazon.bueller.photos` | 2 | `adb shell pm disable-user --user 0 com.amazon.bueller.photos` | `adb shell pm enable --user 0 com.amazon.bueller.photos` |
-| `com.amazon.device.software.ota.override` | 2 | `adb shell pm disable-user --user 0 com.amazon.device.software.ota.override` | `adb shell pm enable --user 0 com.amazon.device.software.ota.override` |
-| `com.amazon.firehomestarter` | 2 | `adb shell pm disable-user --user 0 com.amazon.firehomestarter` | `adb shell pm enable --user 0 com.amazon.firehomestarter` |
-| `com.amazon.dp.logger` | 5 | `adb shell pm disable-user --user 0 com.amazon.dp.logger` | `adb shell pm enable --user 0 com.amazon.dp.logger` |
-| `com.amazon.hybridadidservice` | 4 | `adb shell pm disable-user --user 0 com.amazon.hybridadidservice` | `adb shell pm enable --user 0 com.amazon.hybridadidservice` |
-| `com.amazon.wirelessmetrics.service` | 4 | `adb shell pm disable-user --user 0 com.amazon.wirelessmetrics.service` | `adb shell pm enable --user 0 com.amazon.wirelessmetrics.service` |
-| `com.amazon.client.metrics.api` | 3 | `adb shell pm disable-user --user 0 com.amazon.client.metrics.api` | `adb shell pm enable --user 0 com.amazon.client.metrics.api` |
-| `com.amazon.perfcollection` | 3 | `adb shell pm disable-user --user 0 com.amazon.perfcollection` | `adb shell pm enable --user 0 com.amazon.perfcollection` |
-| `com.amazon.providers.contentsupport` | 3 | `adb shell pm disable-user --user 0 com.amazon.providers.contentsupport` | `adb shell pm enable --user 0 com.amazon.providers.contentsupport` |
-| `com.amazon.sneakpeek` | 3 | `adb shell pm disable-user --user 0 com.amazon.sneakpeek` | `adb shell pm enable --user 0 com.amazon.sneakpeek` |
-| `com.amazon.tv.fw.metrics` | 3 | `adb shell pm disable-user --user 0 com.amazon.tv.fw.metrics` | `adb shell pm enable --user 0 com.amazon.tv.fw.metrics` |
-| `com.amazon.client.metrics` | 2 | `adb shell pm disable-user --user 0 com.amazon.client.metrics` | `adb shell pm enable --user 0 com.amazon.client.metrics` |
+| `com.amazon.neo.minerva` | 3 | `adb shell pm disable-user --user 0 com.amazon.neo.minerva` | `adb shell pm enable --user 0 com.amazon.neo.minerva` |
 | `com.amazon.dcp` | 2 | `adb shell pm disable-user --user 0 com.amazon.dcp` | `adb shell pm enable --user 0 com.amazon.dcp` |
-| `com.amazon.franktvinput` | 2 | `adb shell pm disable-user --user 0 com.amazon.franktvinput` | `adb shell pm enable --user 0 com.amazon.franktvinput` |
-| `com.amazon.livedeviceservice` | 2 | `adb shell pm disable-user --user 0 com.amazon.livedeviceservice` | `adb shell pm enable --user 0 com.amazon.livedeviceservice` |
-| `com.amazon.neo.minerva` | 2 | `adb shell pm disable-user --user 0 com.amazon.neo.minerva` | `adb shell pm enable --user 0 com.amazon.neo.minerva` |
-| `com.amazon.perfc` | 2 | `adb shell pm disable-user --user 0 com.amazon.perfc` | `adb shell pm enable --user 0 com.amazon.perfc` |
-| `com.amazon.privacypassservice` | 2 | `adb shell pm disable-user --user 0 com.amazon.privacypassservice` | `adb shell pm enable --user 0 com.amazon.privacypassservice` |
+| `com.amazon.neo.minerva.logcat` | 2 | `adb shell pm disable-user --user 0 com.amazon.neo.minerva.logcat` | `adb shell pm enable --user 0 com.amazon.neo.minerva.logcat` |
 | `com.amazon.shpm` | 2 | `adb shell pm disable-user --user 0 com.amazon.shpm` | `adb shell pm enable --user 0 com.amazon.shpm` |
-| `com.amazon.systemnotices` | 2 | `adb shell pm disable-user --user 0 com.amazon.systemnotices` | `adb shell pm enable --user 0 com.amazon.systemnotices` |
-| `com.amazon.tv.developer.dataservice` | 2 | `adb shell pm disable-user --user 0 com.amazon.tv.developer.dataservice` | `adb shell pm enable --user 0 com.amazon.tv.developer.dataservice` |
-| `com.amazon.tv.releasenotes` | 2 | `adb shell pm disable-user --user 0 com.amazon.tv.releasenotes` | `adb shell pm enable --user 0 com.amazon.tv.releasenotes` |
-| `com.amazon.uxnotification` | 2 | `adb shell pm disable-user --user 0 com.amazon.uxnotification` | `adb shell pm enable --user 0 com.amazon.uxnotification` |
-| `com.amazon.whisperlink.core.android` | 2 | `adb shell pm disable-user --user 0 com.amazon.whisperlink.core.android` | `adb shell pm enable --user 0 com.amazon.whisperlink.core.android` |
-| `com.ivona.orchestrator` | 2 | `adb shell pm disable-user --user 0 com.ivona.orchestrator` | `adb shell pm enable --user 0 com.ivona.orchestrator` |
-| `com.ivona.tts.oem` | 2 | `adb shell pm disable-user --user 0 com.ivona.tts.oem` | `adb shell pm enable --user 0 com.ivona.tts.oem` |
 | `com.svox.pico` | 2 | `adb shell pm disable-user --user 0 com.svox.pico` | `adb shell pm enable --user 0 com.svox.pico` |
 
 ## Conflict-Flagged Packages — Sources Disagree (10)
@@ -81,12 +59,12 @@
 
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
-| `fire-tv-fire-tv-cube-ota-block` | `ota_block` | unspecified | `caution` | 1 | 1 | 2026-12-23 |
-| `fire-tv-fire-tv-cube-launcher-replace` | `launcher_replace` | unspecified | `safe` | 2 | 2 | 2026-12-23 |
-| `fire-tv-fire-tv-cube-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 45 | 12 | 2026-12-23 |
-| `fire-tv-all-ota-block` | `ota_block` | Android 11, Fire OS 6 | `safe` | 1 | 4 | 2026-12-23 |
-| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 7 | 5 | 2026-12-23 |
+| `fire-tv-fire-tv-cube-launcher-replace` | `launcher_replace` | unspecified | `safe` | 1 | 3 | 2026-12-23 |
+| `fire-tv-fire-tv-cube-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 38 | 19 | 2026-12-23 |
+| `fire-tv-fire-tv-cube-ota-block` | `ota_block` | unspecified | `do_not_touch` | 0 | 2 | 2026-12-23 |
+| `fire-tv-all-launcher-replace` | `launcher_replace` | Android 11, Fire OS 5, Fire OS 6 | `safe` | 6 | 6 | 2026-12-23 |
 | `fire-tv-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, Fire OS 7 | `safe` | 4 | 0 | 2026-12-23 |
-| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 153 | 26 | 2026-12-23 |
+| `fire-tv-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 6 | `conflict_flagged` | 137 | 42 | 2026-12-23 |
 | `fire-tv-all-rollback` | `rollback` | Fire OS 6 | `caution` | 0 | 0 | 2026-12-23 |
+| `fire-tv-all-ota-block` | `ota_block` | Android 11, Fire OS 6 | `do_not_touch` | 0 | 5 | 2026-12-23 |
 | `fire-tv-all-recovery` | `recovery` | Fire OS 5 | `do_not_touch` | 0 | 1 | 2026-12-23 |

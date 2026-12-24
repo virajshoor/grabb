@@ -5,7 +5,8 @@
 - **Brand:** samsung
 - **Aliases:** Galaxy S24, S24
 - **Firmware families:** One UI
-- **Summary counts:** 55 settled-safe · 7 conflict-flagged · 25 do-not-touch · 10 procedures
+- **Summary counts:** 54 settled-safe · 7 conflict-flagged · 25 do-not-touch · 10 procedures
+- **Manual & recovery guide:** [Samsung Galaxy S24 manual](../manuals/samsung.md) · [Official doc](https://www.samsung.com/us/support/answer/ANS10001611/)
 
 ## Safety Rules
 
@@ -14,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (55)
+## Settled-Safe Packages (54)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -29,7 +30,6 @@
 | `com.android.dreams.phototable` | 2 | `adb shell pm disable-user --user 0 com.android.dreams.phototable` | `adb shell pm enable --user 0 com.android.dreams.phototable` |
 | `com.android.hotwordenrollment.okgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.okgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.okgoogle` |
 | `com.android.hotwordenrollment.xgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.xgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.xgoogle` |
-| `com.android.providers.partnerbookmarks` | 2 | `adb shell pm disable-user --user 0 com.android.providers.partnerbookmarks` | `adb shell pm enable --user 0 com.android.providers.partnerbookmarks` |
 | `com.facebook.system` | 2 | `adb shell pm disable-user --user 0 com.facebook.system` | `adb shell pm enable --user 0 com.facebook.system` |
 | `com.google.android.adservices.api` | 2 | `adb shell pm disable-user --user 0 com.google.android.adservices.api` | `adb shell pm enable --user 0 com.google.android.adservices.api` |
 | `com.google.android.apps.aiwallpapers` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.aiwallpapers` | `adb shell pm enable --user 0 com.google.android.apps.aiwallpapers` |
@@ -58,8 +58,9 @@
 | `com.samsung.android.mapsagent` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.mapsagent` | `adb shell pm enable --user 0 com.samsung.android.mapsagent` |
 | `com.samsung.android.mdecservice` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.mdecservice` | `adb shell pm enable --user 0 com.samsung.android.mdecservice` |
 | `com.samsung.android.messaging` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.messaging` | `adb shell pm enable --user 0 com.samsung.android.messaging` |
+| `com.samsung.android.rubin.app` | 2 | `adb shell pm disable-user --user 0 com.samsung.android.rubin.app` | `adb shell pm enable --user 0 com.samsung.android.rubin.app` |
 
-_Showing top 40 of 55. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 54. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (7)
 
@@ -109,11 +110,11 @@ _Showing top 40 of 55. Query `data/grabb.db` or use MCP tool `get_verified_proce
 |---|---|---|---|---:|---:|---|
 | `samsung-oneui-samsung-galaxy-s24-launcher-replace` | `launcher_replace` | Android 14 | `safe` | 3 | 0 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-s24-ota-block` | `ota_block` | Android 14 | `safe` | 1 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-s24-adb-disable` | `adb_disable` | Android 14, One UI 7 | `conflict_flagged` | 78 | 3 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-s24-adb-uninstall-user0` | `adb_uninstall_user0` | Android 14 | `conflict_flagged` | 475 | 11 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-s24-adb-disable` | `adb_disable` | Android 14, One UI 7 | `conflict_flagged` | 76 | 5 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-s24-adb-uninstall-user0` | `adb_uninstall_user0` | Android 14 | `conflict_flagged` | 470 | 16 | 2026-12-23 |
 | `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 4.0, One UI 6 | `conflict_flagged` | 12 | 0 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 13 | 3 | 2026-12-23 |
-| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 70 | 33 | 2026-12-23 |
+| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 69 | 34 | 2026-12-23 |
 | `samsung-oneui-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 3 | 2026-12-23 |

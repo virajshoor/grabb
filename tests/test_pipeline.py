@@ -6,6 +6,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import clean_urls
 import extract_corpus
+import extract_manuals
+import import_cleanyourtv
 import scrape_curated
 
 
@@ -81,6 +83,36 @@ class TestPipeline(unittest.TestCase):
         self.assertIn("fire os 7", joined)
         self.assertIn("one ui 6", joined)
         self.assertIn("hyperos 2", joined)
+
+    def test_cleanyourtv_parser_and_core_re(self):
+        sample = """
+# Example TV (Android TV 14, build UKR1.260308)
+# Kept on purpose: com.amazon.imp (load-bearing for Home rendering)
+# Protected: com.google.android.tungsten.setupwraith causes RecoveryActivity bootloop
+com.vendor.telemetry
+# com.vendor.voice  # voice remote breaks without this
+# com.vendor.optional
+"""
+        disabled, commented, header_warn, _ = import_cleanyourtv.parse_debloat_file(sample)
+        self.assertIn("com.vendor.telemetry", disabled)
+        self.assertIn("com.vendor.voice", commented)
+        self.assertIn("com.vendor.optional", commented)
+        self.assertEqual(header_warn["com.google.android.tungsten.setupwraith"][0], "causes_bootloop")
+        self.assertEqual(header_warn["com.amazon.imp"][0], "never_touch")
+        self.assertTrue(import_cleanyourtv.is_core_protected("com.android.shell"))
+        self.assertTrue(import_cleanyourtv.is_core_protected("com.mediatek.tv.service"))
+        self.assertTrue(import_cleanyourtv.is_core_protected("com.cltv.mal"))
+        self.assertFalse(import_cleanyourtv.is_core_protected("com.android.providers.calendar"))
+
+    def test_manual_quirk_synthesis_no_prose_or_pipes(self):
+        text = "Connect USB-C cable to computer and hold Volume Up + Power. Also check Safe Mode | https://spam.example.com [link](https://x.com)"
+        quirks, buttons, reset_notes = extract_manuals.detect_extracted_quirks(text, "samsung_oneui")
+        self.assertTrue(any("Volume Up + Power" in b for b in buttons))
+        self.assertTrue(any("USB-C" in q for q in quirks))
+        self.assertTrue(any("Safe Mode" in r for r in reset_notes))
+        for item in [*quirks, *buttons, *reset_notes]:
+            self.assertNotIn("http", item)
+            self.assertNotIn("|", item)
 
 
 if __name__ == "__main__":

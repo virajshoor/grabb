@@ -6,6 +6,10 @@ data/raw_searches.jsonl
 data/scraped_pages.jsonl
 data/scraped_pages/
 data/extracted_bundle.json
+data/cleanyourtv_bundle.json
+data/manuals_bundle.json
+data/manual_searches.jsonl
+data/scraped_manuals.jsonl
 .DS_Store
 *.log
 .env

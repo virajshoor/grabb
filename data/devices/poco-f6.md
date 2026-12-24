@@ -5,7 +5,8 @@
 - **Brand:** xiaomi
 - **Aliases:** Pocophone F6
 - **Firmware families:** HyperOS, MIUI
-- **Summary counts:** 57 settled-safe · 12 conflict-flagged · 15 do-not-touch · 8 procedures
+- **Summary counts:** 55 settled-safe · 12 conflict-flagged · 15 do-not-touch · 8 procedures
+- **Manual & recovery guide:** [POCO F6 manual](../manuals/xiaomi.md) · [Official doc](https://files.phonecompass.com/2026/03/xiaomi-poco-f6-manual.pdf)
 
 ## Safety Rules
 
@@ -14,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (57)
+## Settled-Safe Packages (55)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -48,8 +49,6 @@
 | `com.android.dreams.phototable` | 2 | `adb shell pm disable-user --user 0 com.android.dreams.phototable` | `adb shell pm enable --user 0 com.android.dreams.phototable` |
 | `com.android.hotwordenrollment.okgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.okgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.okgoogle` |
 | `com.android.hotwordenrollment.xgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.xgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.xgoogle` |
-| `com.android.providers.downloads.ui` | 2 | `adb shell pm disable-user --user 0 com.android.providers.downloads.ui` | `adb shell pm enable --user 0 com.android.providers.downloads.ui` |
-| `com.android.providers.partnerbookmarks` | 2 | `adb shell pm disable-user --user 0 com.android.providers.partnerbookmarks` | `adb shell pm enable --user 0 com.android.providers.partnerbookmarks` |
 | `com.android.statementservice` | 2 | `adb shell pm disable-user --user 0 com.android.statementservice` | `adb shell pm enable --user 0 com.android.statementservice` |
 | `com.android.wallpaperbackup` | 2 | `adb shell pm disable-user --user 0 com.android.wallpaperbackup` | `adb shell pm enable --user 0 com.android.wallpaperbackup` |
 | `com.android.wallpapercropper` | 2 | `adb shell pm disable-user --user 0 com.android.wallpapercropper` | `adb shell pm enable --user 0 com.android.wallpapercropper` |
@@ -58,8 +57,10 @@
 | `com.google.android.apps.maps` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.maps` | `adb shell pm enable --user 0 com.google.android.apps.maps` |
 | `com.google.android.apps.podcasts` | 2 | `adb shell pm disable-user --user 0 com.google.android.apps.podcasts` | `adb shell pm enable --user 0 com.google.android.apps.podcasts` |
 | `com.google.android.gm` | 2 | `adb shell pm disable-user --user 0 com.google.android.gm` | `adb shell pm enable --user 0 com.google.android.gm` |
+| `com.google.android.marvin.talkback` | 2 | `adb shell pm disable-user --user 0 com.google.android.marvin.talkback` | `adb shell pm enable --user 0 com.google.android.marvin.talkback` |
+| `com.google.android.tts` | 2 | `adb shell pm disable-user --user 0 com.google.android.tts` | `adb shell pm enable --user 0 com.google.android.tts` |
 
-_Showing top 40 of 57. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 55. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (12)
 
@@ -105,7 +106,7 @@ _Showing top 40 of 57. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `xiaomi-hyperos-poco-f6-adb-uninstall-user0` | `adb_uninstall_user0` | unspecified | `caution` | 2 | 2 | 2026-12-23 |
 | `xiaomi-hyperos-poco-f6-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 81 | 17 | 2026-12-23 |
 | `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 8 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 231 | 39 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 224 | 46 | 2026-12-23 |
 | `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 40 | 6 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |

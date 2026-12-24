@@ -63,9 +63,9 @@
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `android-generic-all-adb-uninstall-user0` | `adb_uninstall_user0` | Android TV 14 | `safe` | 1 | 0 | 2026-12-23 |
-| `android-generic-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 7 | `safe` | 180 | 43 | 2026-12-23 |
-| `android-generic-all-launcher-replace` | `launcher_replace` | Fire OS 5, Fire OS 7, Google TV 12 | `safe` | 21 | 11 | 2026-12-23 |
-| `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | Fire OS 5, Fire OS 7, MIUI 14 | `conflict_flagged` | 12 | 0 | 2026-12-23 |
+| `android-generic-all-adb-disable` | `adb_disable` | Android 11, Fire OS 5, Fire OS 7 | `safe` | 173 | 50 | 2026-12-23 |
+| `android-generic-all-launcher-replace` | `launcher_replace` | Fire OS 5, Fire OS 7, Google TV 12 | `safe` | 19 | 13 | 2026-12-23 |
+| `android-generic-all-ad-telemetry-removal` | `ad_telemetry_removal` | Fire OS 5, Fire OS 7, MIUI 14 | `safe` | 9 | 3 | 2026-12-23 |
 | `android-generic-all-ota-block` | `ota_block` | Fire OS 7 | `safe` | 1 | 0 | 2026-12-23 |
 | `android-generic-all-recovery` | `recovery` | Fire OS 7, Google TV 12 | `do_not_touch` | 0 | 5 | 2026-12-23 |
 | `android-generic-all-rollback` | `rollback` | Fire OS 7, Google TV 12 | `do_not_touch` | 0 | 5 | 2026-12-23 |

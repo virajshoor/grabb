@@ -5,7 +5,8 @@
 - **Brand:** xiaomi
 - **Aliases:** RN13
 - **Firmware families:** HyperOS, MIUI
-- **Summary counts:** 70 settled-safe · 20 conflict-flagged · 28 do-not-touch · 8 procedures
+- **Summary counts:** 68 settled-safe · 20 conflict-flagged · 28 do-not-touch · 8 procedures
+- **Manual & recovery guide:** [Redmi Note 13 manual](../manuals/xiaomi.md) · [Official doc](https://www.mi.com/global/support/user-guide/)
 
 ## Safety Rules
 
@@ -14,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (70)
+## Settled-Safe Packages (68)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -56,10 +57,10 @@
 | `com.android.dreams.phototable` | 2 | `adb shell pm disable-user --user 0 com.android.dreams.phototable` | `adb shell pm enable --user 0 com.android.dreams.phototable` |
 | `com.android.hotwordenrollment.okgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.okgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.okgoogle` |
 | `com.android.hotwordenrollment.xgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.xgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.xgoogle` |
-| `com.android.providers.downloads.ui` | 2 | `adb shell pm disable-user --user 0 com.android.providers.downloads.ui` | `adb shell pm enable --user 0 com.android.providers.downloads.ui` |
-| `com.android.providers.partnerbookmarks` | 2 | `adb shell pm disable-user --user 0 com.android.providers.partnerbookmarks` | `adb shell pm enable --user 0 com.android.providers.partnerbookmarks` |
+| `com.android.statementservice` | 2 | `adb shell pm disable-user --user 0 com.android.statementservice` | `adb shell pm enable --user 0 com.android.statementservice` |
+| `com.android.wallpaperbackup` | 2 | `adb shell pm disable-user --user 0 com.android.wallpaperbackup` | `adb shell pm enable --user 0 com.android.wallpaperbackup` |
 
-_Showing top 40 of 70. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 68. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (20)
 
@@ -126,7 +127,7 @@ _Showing top 40 of 70. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `xiaomi-hyperos-redmi-note-13-adb-disable` | `adb_disable` | MIUI 14 | `conflict_flagged` | 30 | 5 | 2026-12-23 |
 | `xiaomi-hyperos-redmi-note-13-adb-uninstall-user0` | `adb_uninstall_user0` | unspecified | `do_not_touch` | 0 | 1 | 2026-12-23 |
 | `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 8 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 231 | 39 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 224 | 46 | 2026-12-23 |
 | `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 40 | 6 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |

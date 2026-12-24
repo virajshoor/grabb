@@ -5,7 +5,7 @@
 - **Brand:** xiaomi
 - **Aliases:** MIUI14
 - **Firmware families:** MIUI 14
-- **Summary counts:** 22 settled-safe · 8 conflict-flagged · 18 do-not-touch · 8 procedures
+- **Summary counts:** 21 settled-safe · 8 conflict-flagged · 18 do-not-touch · 8 procedures
 
 ## Safety Rules
 
@@ -14,7 +14,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (22)
+## Settled-Safe Packages (21)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -27,7 +27,6 @@
 | `com.xiaomi.scanner` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.scanner` | `adb shell pm enable --user 0 com.xiaomi.scanner` |
 | `com.android.cellbroadcastreceiver` | 2 | `adb shell pm disable-user --user 0 com.android.cellbroadcastreceiver` | `adb shell pm enable --user 0 com.android.cellbroadcastreceiver` |
 | `com.android.cellbroadcastreceiver.overlay.common` | 2 | `adb shell pm disable-user --user 0 com.android.cellbroadcastreceiver.overlay.common` | `adb shell pm enable --user 0 com.android.cellbroadcastreceiver.overlay.common` |
-| `com.android.providers.downloads.ui` | 2 | `adb shell pm disable-user --user 0 com.android.providers.downloads.ui` | `adb shell pm enable --user 0 com.android.providers.downloads.ui` |
 | `com.android.statementservice` | 2 | `adb shell pm disable-user --user 0 com.android.statementservice` | `adb shell pm enable --user 0 com.android.statementservice` |
 | `com.google.android.music` | 2 | `adb shell pm disable-user --user 0 com.google.android.music` | `adb shell pm enable --user 0 com.google.android.music` |
 | `com.google.ar.lens` | 2 | `adb shell pm disable-user --user 0 com.google.ar.lens` | `adb shell pm enable --user 0 com.google.ar.lens` |
@@ -82,9 +81,9 @@
 | Slug | Method | Firmware Range | Risk | Safe Pkgs | Never-Touch | Verified |
 |---|---|---|---|---:|---:|---|
 | `xiaomi-hyperos-miui-14-ad-telemetry-removal` | `ad_telemetry_removal` | unspecified | `safe` | 1 | 0 | 2026-12-23 |
-| `xiaomi-hyperos-miui-14-adb-disable` | `adb_disable` | MIUI 14 | `conflict_flagged` | 167 | 22 | 2026-12-23 |
+| `xiaomi-hyperos-miui-14-adb-disable` | `adb_disable` | MIUI 14 | `conflict_flagged` | 162 | 27 | 2026-12-23 |
 | `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 8 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 231 | 39 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 224 | 46 | 2026-12-23 |
 | `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 40 | 6 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |

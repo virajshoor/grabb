@@ -4,13 +4,13 @@ import { z } from "zod";
 import {
   type AuditedPackage,
   type ConsensusRow,
-  CORE_PROTECTED_PACKAGES,
+  isCoreProtectedPackage,
   lookupPackageAudit,
   recomputeAffectedProcedures,
   recomputePackageConsensus,
   resolveDevice,
 } from "./consensus.js";
-import { type PlatformId, type RiskLevel, toPlain, withTransaction } from "./db.js";
+import { type PlatformId, type RiskLevel, sanitizeFtsQuery, toPlain, withTransaction } from "./db.js";
 import { PACKAGE_ID_REGEX, SLUG_REGEX, parsePackageListInput } from "./parser.js";
 import { generateSafeDebloatScripts } from "./script_gen.js";
 
@@ -32,6 +32,10 @@ function jsonResult(data: Record<string, unknown>, isError = false) {
   };
 }
 
+function tableExists(db: DatabaseSync, name: string): boolean {
+  return Boolean(db.prepare(`SELECT 1 FROM sqlite_master WHERE type IN ('table','view') AND name = ?`).get(name));
+}
+
 export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSync): void {
   // ==========================================================================
   // 1. identify_device
@@ -41,19 +45,69 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
     {
       title: "Identify Device & Coverage",
       description:
-        "Resolves a TV or phone model/brand/OS string into grabb's canonical device_scope, platform, known pitfalls, and verified coverage/conflict counts.",
+        "Resolves a TV or phone model/brand/codename/OS string (including CleanYourTV tested model codes like AFTKRT or 55U8H) into grabb's canonical device_scope, platform, known pitfalls, tested model matches, and coverage/conflict counts.",
       inputSchema: {
         query: z
           .string()
           .min(2)
           .max(160)
           .describe(
-            "Model, brand, or OS string (e.g. 'TCL Google TV 14', 'Fire TV Stick 4K Max', 'Galaxy S24 One UI 7').",
+            "Model, codename, brand, or OS string (e.g. 'TCL Google TV 14', 'AFTKRT', '55U8H', 'Galaxy S24 One UI 7').",
           ),
       },
     },
     async ({ query }) => {
-      const res = resolveDevice(db, query);
+      let res = resolveDevice(db, query);
+      let testedModelMatches: Array<Record<string, unknown>> = [];
+
+      if (tableExists(db, "tested_models_fts")) {
+        const ftsQ = sanitizeFtsQuery(query);
+        if (ftsQ) {
+          try {
+            testedModelMatches = db
+              .prepare(
+                `SELECT tm.model_slug, tm.brand, tm.model_name, tm.device_scope, tm.platform,
+                        tm.os_version, tm.build_hint, tm.disabled_count, tm.kept_count, tm.summary, tm.source_url
+                 FROM tested_models_fts f
+                 JOIN tested_models tm ON tm.id = f.rowid
+                 WHERE tested_models_fts MATCH ?
+                 ORDER BY bm25(tested_models_fts)
+                 LIMIT 5`,
+              )
+              .all(ftsQ)
+              .map((r) => toPlain<Record<string, unknown>>(r));
+          } catch {
+            testedModelMatches = [];
+          }
+        }
+        // If generic resolve missed exact model code (e.g. "AFTKRT"), refine from top tested_model match
+        if ((!res.matched || res.confidence === "low") && testedModelMatches.length > 0) {
+          const topScope = String(testedModelMatches[0].device_scope || "all");
+          if (topScope !== "all") {
+            const devRow = db.prepare(`SELECT * FROM devices WHERE device_scope = ?`).get(topScope);
+            if (devRow) {
+              const d = toPlain<{
+                display_name: string;
+                device_scope: string;
+                platform: PlatformId;
+                brand: string;
+                firmware_families_json: string;
+                pitfalls_json: string;
+              }>(devRow);
+              res = {
+                matched: true,
+                confidence: "medium",
+                device: d.display_name,
+                device_scope: d.device_scope,
+                platform: d.platform,
+                brand: d.brand,
+                firmware_families: JSON.parse(d.firmware_families_json || "[]"),
+                high_level_pitfalls: JSON.parse(d.pitfalls_json || "[]"),
+              };
+            }
+          }
+        }
+      }
 
       const procCount = (
         db
@@ -86,6 +140,26 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
           .get(res.platform, res.device_scope) as { c: number }
       ).c;
 
+      const testedModelsCount = tableExists(db, "tested_models")
+        ? (
+            db
+              .prepare(
+                `SELECT COUNT(*) AS c FROM tested_models WHERE platform = ? AND (device_scope = ? OR device_scope = 'all')`,
+              )
+              .get(res.platform, res.device_scope) as { c: number }
+          ).c
+        : 0;
+
+      const manualsCount = tableExists(db, "manuals")
+        ? (
+            db
+              .prepare(
+                `SELECT COUNT(*) AS c FROM manuals WHERE platform = ? AND (device_scope = ? OR brand = ?)`,
+              )
+              .get(res.platform, res.device_scope, res.brand) as { c: number }
+          ).c
+        : 0;
+
       return jsonResult({
         matched: res.matched,
         confidence: res.confidence,
@@ -95,11 +169,14 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
         brand: res.brand,
         firmware_families: res.firmware_families,
         high_level_pitfalls: res.high_level_pitfalls,
+        tested_model_matches: testedModelMatches,
         coverage: {
           verified_procedures: procCount,
           consensus_packages: consStats.total || 0,
           unresolved_conflicts: consStats.conflicts || 0,
           do_not_touch_packages: consStats.do_not_touch || 0,
+          tested_models_count: testedModelsCount,
+          manuals_count: manualsCount,
           user_reports: reportCount,
         },
       });
@@ -139,6 +216,26 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       let unverifiedSafeCount = 0;
 
       for (const pkgId of parsed.packages) {
+        if (isCoreProtectedPackage(pkgId)) {
+          neverTouch.push({
+            package_id: pkgId,
+            found: true,
+            conflict_status: "settled_do_not_touch",
+            effective_risk: "do_not_touch",
+            unverified: false,
+            distinct_source_count: 1,
+            safe_source_count: 0,
+            caution_source_count: 0,
+            hard_neg_source_count: 1,
+            bootloop_source_count: 1,
+            user_worked_count: 0,
+            user_broke_count: 0,
+            user_bricked_count: 0,
+            dominant_breaks_what: "Core Android or TV middleware package protected by grabb & CleanYourTV CORE_RE; never disable.",
+            resolution_reason: "Hard-blocked core system package.",
+          });
+          continue;
+        }
         const audit = lookupPackageAudit(db, pkgId, dev.platform, dev.device_scope);
         if (!audit.found) {
           unknown.push(audit);
@@ -199,7 +296,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
     {
       title: "Get Safe Starter Packages & Rollback Basics",
       description:
-        "Returns strictly settled_safe, reversible-only starter packages (excluding any cross-scope bootloop/risky or core system packages) plus ADB backup and rollback basics for a device.",
+        "Returns strictly settled_safe, reversible-only starter packages (excluding any cross-scope bootloop/risky or core system/TV-middleware packages) plus ADB backup and rollback basics for a device.",
       inputSchema: {
         device: z.string().min(2).max(160),
         firmware: z.string().max(80).optional(),
@@ -229,7 +326,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
              CASE WHEN device_scope = ? THEN 0 ELSE 1 END,
              distinct_source_count DESC,
              weighted_score DESC
-           LIMIT 100`,
+           LIMIT 150`,
         )
         .all(dev.platform, dev.device_scope, dev.device_scope)
         .map((r) => toPlain<ConsensusRow>(r));
@@ -238,7 +335,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       const rows: ConsensusRow[] = [];
       for (const r of candidates) {
         if (seen.has(r.package_id)) continue;
-        if (unsafeCrossScope.has(r.package_id) || CORE_PROTECTED_PACKAGES.has(r.package_id)) continue;
+        if (unsafeCrossScope.has(r.package_id) || isCoreProtectedPackage(r.package_id)) continue;
         seen.add(r.package_id);
         rows.push(r);
         if (rows.length >= limit) break;
@@ -284,7 +381,7 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
           never_touch: omitted.never_touch || 0,
         },
         next_step:
-          "Use get_verified_procedure or generate_safe_script to inspect the full firmware-scoped procedure and generate a dry-run debloat script with paired rollback.sh.",
+          "Use get_verified_procedure, generate_safe_script, get_device_manual, or search_troubleshooting for full firmware-scoped details, manuals, and recovery fixes.",
       });
     },
   );
@@ -625,7 +722,25 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       }
 
       const audits = candidatePkgs.map((pkgId) =>
-        lookupPackageAudit(db, pkgId, dev.platform, dev.device_scope),
+        isCoreProtectedPackage(pkgId)
+          ? {
+              package_id: pkgId,
+              found: true,
+              conflict_status: "settled_do_not_touch" as const,
+              effective_risk: "do_not_touch" as const,
+              unverified: false,
+              distinct_source_count: 1,
+              safe_source_count: 0,
+              caution_source_count: 0,
+              hard_neg_source_count: 1,
+              bootloop_source_count: 1,
+              user_worked_count: 0,
+              user_broke_count: 0,
+              user_bricked_count: 0,
+              dominant_breaks_what: "Core protected package; never disable.",
+              resolution_reason: "Hard-blocked core system package.",
+            }
+          : lookupPackageAudit(db, pkgId, dev.platform, dev.device_scope),
       );
 
       const bundle = generateSafeDebloatScripts({
@@ -644,6 +759,168 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
   );
 
   // ==========================================================================
+  // 7. get_device_manual
+  // ==========================================================================
+  server.registerTool(
+    "get_device_manual",
+    {
+      title: "Get TV or Phone Official Manual & Recovery Guide",
+      description:
+        "Searches curated TV & phone manual records for official vendor documentation/PDF links, Developer Options & ADB/Dev-Mode steps, factory-reset steps, hardware recovery button combos, remote quirks, and model numbers.",
+      inputSchema: {
+        query: z.string().min(2).max(160).describe("Device, brand, or model number (e.g. 'LG webOS', 'Galaxy S24', 'TCL', 'iPhone')."),
+        brand: z.string().max(60).optional(),
+        category: z.enum(["tv", "phone"]).optional(),
+        limit: z.number().int().min(1).max(10).default(5),
+      },
+    },
+    async ({ query, brand, category, limit }) => {
+      if (!tableExists(db, "manuals")) {
+        return jsonResult({ count: 0, manuals: [], note: "manuals table not populated in this DB." });
+      }
+      const ftsQ = sanitizeFtsQuery(query);
+      let rawRows: Record<string, unknown>[] = [];
+      if (ftsQ && tableExists(db, "manuals_fts")) {
+        try {
+          rawRows = db
+            .prepare(
+              `SELECT m.*
+               FROM manuals_fts f
+               JOIN manuals m ON m.id = f.rowid
+               WHERE manuals_fts MATCH ?
+                 AND (? IS NULL OR lower(m.brand) = lower(?))
+                 AND (? IS NULL OR m.category = ?)
+               ORDER BY bm25(manuals_fts)
+               LIMIT ?`,
+            )
+            .all(ftsQ, brand ?? null, brand ?? null, category ?? null, category ?? null, limit)
+            .map((r) => toPlain<Record<string, unknown>>(r));
+        } catch {
+          rawRows = [];
+        }
+      }
+      if (rawRows.length === 0) {
+        const like = `%${query.trim().toLowerCase()}%`;
+        rawRows = db
+          .prepare(
+            `SELECT * FROM manuals
+             WHERE (lower(device_name) LIKE ? OR lower(brand) LIKE ? OR lower(device_scope) LIKE ? OR lower(model_numbers_json) LIKE ?)
+               AND (? IS NULL OR lower(brand) = lower(?))
+               AND (? IS NULL OR category = ?)
+             ORDER BY device_name ASC
+             LIMIT ?`,
+          )
+          .all(like, like, like, like, brand ?? null, brand ?? null, category ?? null, category ?? null, limit)
+          .map((r) => toPlain<Record<string, unknown>>(r));
+      }
+
+      const manuals = rawRows.map((m) => ({
+        slug: String(m.slug),
+        device_scope: String(m.device_scope),
+        device_name: String(m.device_name),
+        brand: String(m.brand),
+        category: String(m.category),
+        platform: String(m.platform),
+        model_numbers: JSON.parse(String(m.model_numbers_json || "[]")),
+        manual_title: String(m.manual_title),
+        manual_url: String(m.manual_url),
+        support_page_url: String(m.support_page_url),
+        source_domain: String(m.source_domain),
+        published_date: String(m.published_date),
+        developer_options_steps: JSON.parse(String(m.developer_options_steps_json || "[]")),
+        factory_reset_steps: JSON.parse(String(m.factory_reset_steps_json || "[]")),
+        recovery_mode_steps: JSON.parse(String(m.recovery_mode_steps_json || "[]")),
+        adb_notes: String(m.adb_notes),
+        remote_and_buttons: JSON.parse(String(m.remote_and_buttons_json || "[]")),
+        known_quirks: JSON.parse(String(m.known_quirks_json || "[]")),
+        summary: String(m.summary),
+        source_links: JSON.parse(String(m.source_links_json || "[]")),
+      }));
+
+      return jsonResult({ query, count: manuals.length, manuals });
+    },
+  );
+
+  // ==========================================================================
+  // 8. search_troubleshooting
+  // ==========================================================================
+  server.registerTool(
+    "search_troubleshooting",
+    {
+      title: "Search Troubleshooting & Recovery Fixes",
+      description:
+        "Full-text search across structured TV & phone troubleshooting entries (sourced from CleanYourTV docs + recovery guides) returning concise symptoms, causes, fix steps, ADB commands, affected packages, and source URLs.",
+      inputSchema: {
+        query: z.string().min(2).max(160).describe("Symptom or topic (e.g. 'blank home', 'key_filter', 'soundbar arc', 'private dns', 'settings freeze')."),
+        brand: z.string().max(60).optional(),
+        platform: z.string().max(40).optional(),
+        limit: z.number().int().min(1).max(15).default(6),
+      },
+    },
+    async ({ query, brand, platform, limit }) => {
+      if (!tableExists(db, "troubleshooting")) {
+        return jsonResult({ count: 0, entries: [], note: "troubleshooting table not populated in this DB." });
+      }
+      const ftsQ = sanitizeFtsQuery(query);
+      let rawRows: Record<string, unknown>[] = [];
+      if (ftsQ && tableExists(db, "troubleshooting_fts")) {
+        try {
+          rawRows = db
+            .prepare(
+              `SELECT t.*
+               FROM troubleshooting_fts f
+               JOIN troubleshooting t ON t.id = f.rowid
+               WHERE troubleshooting_fts MATCH ?
+                 AND (? IS NULL OR lower(t.brands_json) LIKE ? OR lower(t.brands_json) LIKE '%"all"%')
+                 AND (? IS NULL OR lower(t.platforms_json) LIKE ?)
+               ORDER BY bm25(troubleshooting_fts)
+               LIMIT ?`,
+            )
+            .all(
+              ftsQ,
+              brand ?? null,
+              brand ? `%${brand.toLowerCase()}%` : null,
+              platform ?? null,
+              platform ? `%${platform.toLowerCase()}%` : null,
+              limit,
+            )
+            .map((r) => toPlain<Record<string, unknown>>(r));
+        } catch {
+          rawRows = [];
+        }
+      }
+      if (rawRows.length === 0) {
+        const like = `%${query.trim().toLowerCase()}%`;
+        rawRows = db
+          .prepare(
+            `SELECT * FROM troubleshooting
+             WHERE (lower(title) LIKE ? OR lower(symptom) LIKE ? OR lower(cause) LIKE ? OR lower(affected_packages_json) LIKE ?)
+             ORDER BY title ASC
+             LIMIT ?`,
+          )
+          .all(like, like, like, like, limit)
+          .map((r) => toPlain<Record<string, unknown>>(r));
+      }
+
+      const entries = rawRows.map((t) => ({
+        slug: String(t.slug),
+        title: String(t.title),
+        category: String(t.category),
+        brands: JSON.parse(String(t.brands_json || "[]")),
+        platforms: JSON.parse(String(t.platforms_json || "[]")),
+        symptom: String(t.symptom),
+        cause: String(t.cause),
+        fix_steps: JSON.parse(String(t.fix_steps_json || "[]")),
+        commands: JSON.parse(String(t.commands_json || "[]")),
+        affected_packages: JSON.parse(String(t.affected_packages_json || "[]")),
+        source_url: String(t.source_url),
+      }));
+
+      return jsonResult({ query, count: entries.length, entries });
+    },
+  );
+
+  // ==========================================================================
   // RESOURCES
   // ==========================================================================
   server.registerResource(
@@ -651,12 +928,14 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
     "grabb://stats",
     {
       title: "grabb Database Stats",
-      description: "Live row counts, conflict totals, and latest verification date.",
+      description: "Live row counts, conflict totals, tested models, manuals, troubleshooting entries, and latest verification date.",
       mimeType: "application/json",
     },
     async () => {
       const countOf = (table: string) =>
-        (db.prepare(`SELECT COUNT(*) AS c FROM ${table}`).get() as { c: number }).c;
+        tableExists(db, table)
+          ? (db.prepare(`SELECT COUNT(*) AS c FROM ${table}`).get() as { c: number }).c
+          : 0;
       const unresolved = (
         db
           .prepare(
@@ -674,8 +953,11 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
       ).d;
 
       const stats = {
-        schema_version: 1,
+        schema_version: 2,
         devices: countOf("devices"),
+        tested_models: countOf("tested_models"),
+        manuals: countOf("manuals"),
+        troubleshooting: countOf("troubleshooting"),
         sources: countOf("sources"),
         procedures: countOf("procedures"),
         package_evidence: countOf("package_evidence"),
@@ -714,10 +996,10 @@ export function registerGrabbToolsAndResources(server: McpServer, db: DatabaseSy
           text: [
             "# grabb Safety & Scope Rules",
             "",
-            "1. **100% open-source, local-first, owner-authorized customization only**: ADB debloating, ad/telemetry reduction, custom launchers, OTA caveats, and rollback/recovery on devices you own.",
+            "1. **100% open-source, local-first, owner-authorized customization only**: ADB debloating, ad/telemetry reduction, custom launchers, OTA caveats, official manuals, and rollback/recovery on devices you own.",
             "2. **Never auto-executes ADB**: grabb audits lists and generates dry-run scripts; the user runs commands explicitly.",
             "3. **Reversible first**: Always prefer `pm disable-user --user 0 <pkg>` over `pm uninstall --user 0 <pkg>`, back up `pm list packages -e --user 0` first, and pair with `pm enable --user 0 <pkg>`.",
-            "4. **Conflict safety lock**: When 2+ independent sources disagree on a package, it is flagged `unresolved_conflict` (`risky`, or `do_not_touch` if any bootloop/brick is reported) until corroborated or settled.",
+            "4. **Conflict safety lock & CORE_RE**: When 2+ independent sources disagree on a package, it is flagged `unresolved_conflict` (`risky`, or `do_not_touch` if any bootloop/brick is reported). Core Android & TV middleware packages matching CleanYourTV `CORE_RE` are hard-blocked.",
             "5. **Community PR loop**: Pull updates regularly (`git pull`) from https://github.com/virajshoor/grabb and submit a PR for any improvements, verified outcomes, or breakage complaints (with user permission and zero personal data).",
           ].join("\n"),
         },

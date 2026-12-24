@@ -16,7 +16,8 @@ CREATE TABLE IF NOT EXISTS devices (
   brand                  TEXT    NOT NULL,
   platform               TEXT    NOT NULL CHECK (platform IN (
                            'android_tv', 'google_tv', 'fire_tv',
-                           'samsung_oneui', 'xiaomi_hyperos', 'android_generic'
+                           'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
+                           'webos', 'tizen', 'ios'
                          )),
   aliases_json           TEXT    NOT NULL DEFAULT '[]'
                          CHECK (json_valid(aliases_json) AND json_type(aliases_json) = 'array'),
@@ -250,3 +251,162 @@ END;
 
 INSERT OR IGNORE INTO schema_migrations (version, description)
 VALUES (1, 'Initial grabb v1 lean schema with conflict consensus and user feedback loop');
+
+-- ============================================================================
+-- grabb v2 Expansion: CleanYourTV tested models, OEM manuals & troubleshooting
+-- ============================================================================
+
+-- 7. Tested TV/phone model configurations (e.g., 552+ Gathin23/cleanyourtv models)
+CREATE TABLE IF NOT EXISTS tested_models (
+  id             INTEGER PRIMARY KEY AUTOINCREMENT,
+  model_slug     TEXT    NOT NULL UNIQUE,
+  brand          TEXT    NOT NULL,
+  model_name     TEXT    NOT NULL,
+  device_scope   TEXT    NOT NULL DEFAULT 'all',
+  platform       TEXT    NOT NULL CHECK (platform IN (
+                   'android_tv', 'google_tv', 'fire_tv',
+                   'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
+                   'webos', 'tizen', 'ios'
+                 )),
+  os_version     TEXT    NOT NULL DEFAULT '',
+  build_hint     TEXT    NOT NULL DEFAULT '',
+  disabled_count INTEGER NOT NULL DEFAULT 0,
+  kept_count     INTEGER NOT NULL DEFAULT 0,
+  summary        TEXT    NOT NULL DEFAULT '',
+  source_url     TEXT    NOT NULL DEFAULT '',
+  source_repo    TEXT    NOT NULL DEFAULT 'Gathin23/cleanyourtv',
+  updated_at     TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
+
+-- 8. Official TV & phone manuals, developer options, factory reset & recovery guides
+CREATE TABLE IF NOT EXISTS manuals (
+  id                           INTEGER PRIMARY KEY AUTOINCREMENT,
+  slug                         TEXT    NOT NULL UNIQUE,
+  device_scope                 TEXT    NOT NULL DEFAULT 'all',
+  device_name                  TEXT    NOT NULL,
+  brand                        TEXT    NOT NULL,
+  category                     TEXT    NOT NULL CHECK (category IN ('tv', 'phone')),
+  platform                     TEXT    NOT NULL CHECK (platform IN (
+                                 'android_tv', 'google_tv', 'fire_tv',
+                                 'samsung_oneui', 'xiaomi_hyperos', 'android_generic',
+                                 'webos', 'tizen', 'ios'
+                               )),
+  model_numbers_json           TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(model_numbers_json) AND json_type(model_numbers_json) = 'array'),
+  manual_title                 TEXT    NOT NULL DEFAULT '',
+  manual_url                   TEXT    NOT NULL DEFAULT '',
+  support_page_url             TEXT    NOT NULL DEFAULT '',
+  source_domain                TEXT    NOT NULL DEFAULT '',
+  published_date               TEXT    NOT NULL DEFAULT '',
+  developer_options_steps_json TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(developer_options_steps_json) AND json_type(developer_options_steps_json) = 'array'),
+  factory_reset_steps_json     TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(factory_reset_steps_json) AND json_type(factory_reset_steps_json) = 'array'),
+  recovery_mode_steps_json     TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(recovery_mode_steps_json) AND json_type(recovery_mode_steps_json) = 'array'),
+  adb_notes                    TEXT    NOT NULL DEFAULT '',
+  remote_and_buttons_json      TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(remote_and_buttons_json) AND json_type(remote_and_buttons_json) = 'array'),
+  known_quirks_json            TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(known_quirks_json) AND json_type(known_quirks_json) = 'array'),
+  summary                      TEXT    NOT NULL DEFAULT '',
+  source_links_json            TEXT    NOT NULL DEFAULT '[]'
+                               CHECK (json_valid(source_links_json) AND json_type(source_links_json) = 'array'),
+  fetched_at                   TEXT    NOT NULL DEFAULT '',
+  origin                       TEXT    NOT NULL DEFAULT 'curated' CHECK (origin IN ('curated', 'user'))
+);
+
+-- 9. Structured troubleshooting & recovery entries
+CREATE TABLE IF NOT EXISTS troubleshooting (
+  id                     INTEGER PRIMARY KEY AUTOINCREMENT,
+  slug                   TEXT    NOT NULL UNIQUE,
+  title                  TEXT    NOT NULL,
+  category               TEXT    NOT NULL DEFAULT 'general',
+  brands_json            TEXT    NOT NULL DEFAULT '[]'
+                         CHECK (json_valid(brands_json) AND json_type(brands_json) = 'array'),
+  platforms_json         TEXT    NOT NULL DEFAULT '[]'
+                         CHECK (json_valid(platforms_json) AND json_type(platforms_json) = 'array'),
+  symptom                TEXT    NOT NULL DEFAULT '',
+  cause                  TEXT    NOT NULL DEFAULT '',
+  fix_steps_json         TEXT    NOT NULL DEFAULT '[]'
+                         CHECK (json_valid(fix_steps_json) AND json_type(fix_steps_json) = 'array'),
+  commands_json          TEXT    NOT NULL DEFAULT '[]'
+                         CHECK (json_valid(commands_json) AND json_type(commands_json) = 'array'),
+  affected_packages_json TEXT    NOT NULL DEFAULT '[]'
+                         CHECK (json_valid(affected_packages_json) AND json_type(affected_packages_json) = 'array'),
+  source_url             TEXT    NOT NULL DEFAULT '',
+  updated_at             TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
+
+-- v2 secondary indexes
+CREATE INDEX IF NOT EXISTS idx_tested_models_scope  ON tested_models(platform, device_scope);
+CREATE INDEX IF NOT EXISTS idx_tested_models_brand  ON tested_models(brand);
+CREATE INDEX IF NOT EXISTS idx_manuals_scope_cat    ON manuals(category, platform, device_scope);
+CREATE INDEX IF NOT EXISTS idx_manuals_brand        ON manuals(brand);
+CREATE INDEX IF NOT EXISTS idx_troubleshooting_cat  ON troubleshooting(category);
+
+-- v2 FTS5 virtual tables + sync triggers
+CREATE VIRTUAL TABLE IF NOT EXISTS tested_models_fts USING fts5(
+  model_slug, brand, model_name, device_scope, platform, os_version, build_hint, summary,
+  content='tested_models', content_rowid='id', tokenize='porter unicode61'
+);
+
+CREATE VIRTUAL TABLE IF NOT EXISTS manuals_fts USING fts5(
+  slug, device_scope, device_name, brand, category, platform,
+  model_numbers_json, manual_title, adb_notes, known_quirks_json, summary,
+  content='manuals', content_rowid='id', tokenize='porter unicode61'
+);
+
+CREATE VIRTUAL TABLE IF NOT EXISTS troubleshooting_fts USING fts5(
+  slug, title, category, brands_json, platforms_json,
+  symptom, cause, fix_steps_json, affected_packages_json,
+  content='troubleshooting', content_rowid='id', tokenize='porter unicode61'
+);
+
+CREATE TRIGGER IF NOT EXISTS trg_tested_models_ai AFTER INSERT ON tested_models BEGIN
+  INSERT INTO tested_models_fts(rowid, model_slug, brand, model_name, device_scope, platform, os_version, build_hint, summary)
+  VALUES (new.id, new.model_slug, new.brand, new.model_name, new.device_scope, new.platform, new.os_version, new.build_hint, new.summary);
+END;
+CREATE TRIGGER IF NOT EXISTS trg_tested_models_ad AFTER DELETE ON tested_models BEGIN
+  INSERT INTO tested_models_fts(tested_models_fts, rowid, model_slug, brand, model_name, device_scope, platform, os_version, build_hint, summary)
+  VALUES ('delete', old.id, old.model_slug, old.brand, old.model_name, old.device_scope, old.platform, old.os_version, old.build_hint, old.summary);
+END;
+CREATE TRIGGER IF NOT EXISTS trg_tested_models_au AFTER UPDATE ON tested_models BEGIN
+  INSERT INTO tested_models_fts(tested_models_fts, rowid, model_slug, brand, model_name, device_scope, platform, os_version, build_hint, summary)
+  VALUES ('delete', old.id, old.model_slug, old.brand, old.model_name, old.device_scope, old.platform, old.os_version, old.build_hint, old.summary);
+  INSERT INTO tested_models_fts(rowid, model_slug, brand, model_name, device_scope, platform, os_version, build_hint, summary)
+  VALUES (new.id, new.model_slug, new.brand, new.model_name, new.device_scope, new.platform, new.os_version, new.build_hint, new.summary);
+END;
+
+CREATE TRIGGER IF NOT EXISTS trg_manuals_ai AFTER INSERT ON manuals BEGIN
+  INSERT INTO manuals_fts(rowid, slug, device_scope, device_name, brand, category, platform, model_numbers_json, manual_title, adb_notes, known_quirks_json, summary)
+  VALUES (new.id, new.slug, new.device_scope, new.device_name, new.brand, new.category, new.platform, new.model_numbers_json, new.manual_title, new.adb_notes, new.known_quirks_json, new.summary);
+END;
+CREATE TRIGGER IF NOT EXISTS trg_manuals_ad AFTER DELETE ON manuals BEGIN
+  INSERT INTO manuals_fts(manuals_fts, rowid, slug, device_scope, device_name, brand, category, platform, model_numbers_json, manual_title, adb_notes, known_quirks_json, summary)
+  VALUES ('delete', old.id, old.slug, old.device_scope, old.device_name, old.brand, old.category, old.platform, old.model_numbers_json, old.manual_title, old.adb_notes, old.known_quirks_json, old.summary);
+END;
+CREATE TRIGGER IF NOT EXISTS trg_manuals_au AFTER UPDATE ON manuals BEGIN
+  INSERT INTO manuals_fts(manuals_fts, rowid, slug, device_scope, device_name, brand, category, platform, model_numbers_json, manual_title, adb_notes, known_quirks_json, summary)
+  VALUES ('delete', old.id, old.slug, old.device_scope, old.device_name, old.brand, old.category, old.platform, old.model_numbers_json, old.manual_title, old.adb_notes, old.known_quirks_json, old.summary);
+  INSERT INTO manuals_fts(rowid, slug, device_scope, device_name, brand, category, platform, model_numbers_json, manual_title, adb_notes, known_quirks_json, summary)
+  VALUES (new.id, new.slug, new.device_scope, new.device_name, new.brand, new.category, new.platform, new.model_numbers_json, new.manual_title, new.adb_notes, new.known_quirks_json, new.summary);
+END;
+
+CREATE TRIGGER IF NOT EXISTS trg_troubleshooting_ai AFTER INSERT ON troubleshooting BEGIN
+  INSERT INTO troubleshooting_fts(rowid, slug, title, category, brands_json, platforms_json, symptom, cause, fix_steps_json, affected_packages_json)
+  VALUES (new.id, new.slug, new.title, new.category, new.brands_json, new.platforms_json, new.symptom, new.cause, new.fix_steps_json, new.affected_packages_json);
+END;
+CREATE TRIGGER IF NOT EXISTS trg_troubleshooting_ad AFTER DELETE ON troubleshooting BEGIN
+  INSERT INTO troubleshooting_fts(troubleshooting_fts, rowid, slug, title, category, brands_json, platforms_json, symptom, cause, fix_steps_json, affected_packages_json)
+  VALUES ('delete', old.id, old.slug, old.title, old.category, old.brands_json, old.platforms_json, old.symptom, old.cause, old.fix_steps_json, old.affected_packages_json);
+END;
+CREATE TRIGGER IF NOT EXISTS trg_troubleshooting_au AFTER UPDATE ON troubleshooting BEGIN
+  INSERT INTO troubleshooting_fts(troubleshooting_fts, rowid, slug, title, category, brands_json, platforms_json, symptom, cause, fix_steps_json, affected_packages_json)
+  VALUES ('delete', old.id, old.slug, old.title, old.category, old.brands_json, old.platforms_json, old.symptom, old.cause, old.fix_steps_json, old.affected_packages_json);
+  INSERT INTO troubleshooting_fts(rowid, slug, title, category, brands_json, platforms_json, symptom, cause, fix_steps_json, affected_packages_json)
+  VALUES (new.id, new.slug, new.title, new.category, new.brands_json, new.platforms_json, new.symptom, new.cause, new.fix_steps_json, new.affected_packages_json);
+END;
+
+INSERT OR IGNORE INTO schema_migrations (version, description)
+VALUES (2, 'Add tested_models, manuals, and troubleshooting tables with FTS5 indexes and webos/tizen/ios platform support');

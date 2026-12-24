@@ -19,6 +19,7 @@ export const RISK_RANK: Record<RiskLevel, number> = {
 };
 
 export const CORE_PROTECTED_PACKAGES = new Set([
+  "android",
   "com.google.android.inputmethod.latin",
   "com.google.android.leanbacklauncher",
   "com.google.android.tvlauncher",
@@ -33,6 +34,20 @@ export const CORE_PROTECTED_PACKAGES = new Set([
   "com.google.android.gms",
   "com.google.android.gsf",
 ]);
+
+// Core Android / TV middleware protection regex adapted from Gathin23/cleanyourtv/tools/recovery.py (MIT).
+export const CORE_PROTECTED_RE =
+  /^(android|android\.ext\.(services|shared)|com\.(google\.)?android\.sdksandbox|com\.android\.location\.fused|com\.android\.systemui|com\.android\.shell|com\.android\.phone|com\.android\.settings|com\.android\.tv\.settings|com\.(google\.)?android\.(permissioncontroller|packageinstaller|ext\.services|ext\.shared|modulemetadata)|com\.google\.android\.overlay\.modules.*|com\.android\.providers\..*|com\.cltv\.mal|com\.mediatek\.(tis|tv\.service|tv\.agent))$/;
+
+export const CORE_ALLOWED_PROVIDERS_RE =
+  /^com\.android\.providers\.(calendar|contacts|userdictionary|blockednumber)$/;
+
+export function isCoreProtectedPackage(pkg: string): boolean {
+  const clean = pkg.trim();
+  if (!clean) return false;
+  if (CORE_PROTECTED_PACKAGES.has(clean)) return true;
+  return CORE_PROTECTED_RE.test(clean) && !CORE_ALLOWED_PROVIDERS_RE.test(clean);
+}
 
 export const SOURCE_TRUST_WEIGHT: Record<SourceType, number> = {
   github_issue: 1.3,

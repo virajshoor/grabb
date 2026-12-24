@@ -5,7 +5,8 @@
 - **Brand:** samsung
 - **Aliases:** Galaxy M35, M35
 - **Firmware families:** One UI
-- **Summary counts:** 16 settled-safe · 27 conflict-flagged · 27 do-not-touch · 6 procedures
+- **Summary counts:** 15 settled-safe · 27 conflict-flagged · 27 do-not-touch · 6 procedures
+- **Manual & recovery guide:** [Samsung Galaxy M35 5G manual](../manuals/samsung.md) · [Official doc](https://www.samsung.com/us/support/downloads/)
 
 ## Safety Rules
 
@@ -14,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (16)
+## Settled-Safe Packages (15)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -25,7 +26,6 @@
 | `com.google.android.youtube` | 3 | `adb shell pm disable-user --user 0 com.google.android.youtube` | `adb shell pm enable --user 0 com.google.android.youtube` |
 | `com.samsung.android.bixby.service` | 3 | `adb shell pm disable-user --user 0 com.samsung.android.bixby.service` | `adb shell pm enable --user 0 com.samsung.android.bixby.service` |
 | `com.xiaomi.mipicks` | 3 | `adb shell pm disable-user --user 0 com.xiaomi.mipicks` | `adb shell pm enable --user 0 com.xiaomi.mipicks` |
-| `com.android.providers.partnerbookmarks` | 2 | `adb shell pm disable-user --user 0 com.android.providers.partnerbookmarks` | `adb shell pm enable --user 0 com.android.providers.partnerbookmarks` |
 | `com.heytap.cloud` | 2 | `adb shell pm disable-user --user 0 com.heytap.cloud` | `adb shell pm enable --user 0 com.heytap.cloud` |
 | `com.heytap.quicksearchbox` | 2 | `adb shell pm disable-user --user 0 com.heytap.quicksearchbox` | `adb shell pm enable --user 0 com.heytap.quicksearchbox` |
 | `com.heytap.usercenter` | 2 | `adb shell pm disable-user --user 0 com.heytap.usercenter` | `adb shell pm enable --user 0 com.heytap.usercenter` |
@@ -107,5 +107,5 @@
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 13 | 3 | 2026-12-23 |
-| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 70 | 33 | 2026-12-23 |
+| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 69 | 34 | 2026-12-23 |
 | `samsung-oneui-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 3 | 2026-12-23 |

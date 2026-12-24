@@ -6,6 +6,7 @@
 - **Aliases:** Galaxy A55, A55
 - **Firmware families:** One UI
 - **Summary counts:** 9 settled-safe · 9 conflict-flagged · 24 do-not-touch · 9 procedures
+- **Manual & recovery guide:** [Samsung Galaxy A55 5G manual](../manuals/samsung.md) · [Official doc](https://manuals.plus/asin/B0CYHZ11CM.pdf)
 
 ## Safety Rules
 
@@ -77,10 +78,10 @@
 |---|---|---|---|---:|---:|---|
 | `samsung-oneui-samsung-galaxy-a55-launcher-replace` | `launcher_replace` | unspecified | `safe` | 1 | 1 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-a55-ad-telemetry-removal` | `ad_telemetry_removal` | unspecified | `safe` | 1 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-a55-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 389 | 22 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-a55-adb-disable` | `adb_disable` | unspecified | `conflict_flagged` | 367 | 44 | 2026-12-23 |
 | `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 4.0, One UI 6 | `conflict_flagged` | 12 | 0 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 13 | 3 | 2026-12-23 |
-| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 70 | 33 | 2026-12-23 |
+| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 69 | 34 | 2026-12-23 |
 | `samsung-oneui-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 3 | 2026-12-23 |

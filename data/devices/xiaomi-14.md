@@ -5,7 +5,8 @@
 - **Brand:** xiaomi
 - **Aliases:** Mi 14
 - **Firmware families:** HyperOS, MIUI
-- **Summary counts:** 73 settled-safe · 12 conflict-flagged · 23 do-not-touch · 10 procedures
+- **Summary counts:** 71 settled-safe · 12 conflict-flagged · 23 do-not-touch · 10 procedures
+- **Manual & recovery guide:** [Xiaomi 14 manual](../manuals/xiaomi.md) · [Official doc](https://www.mi.com/global/support/article/KA-06515/)
 
 ## Safety Rules
 
@@ -14,7 +15,7 @@
 - Restore any disabled package with `adb shell pm enable --user 0 <package>`.
 - Never treat a procedure as verified for a firmware version not listed in its `firmware_range`.
 
-## Settled-Safe Packages (73)
+## Settled-Safe Packages (71)
 
 | Package ID | Sources | Disable Command | Rollback Command |
 |---|---:|---|---|
@@ -59,7 +60,7 @@
 | `com.android.hotwordenrollment.okgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.okgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.okgoogle` |
 | `com.android.hotwordenrollment.xgoogle` | 2 | `adb shell pm disable-user --user 0 com.android.hotwordenrollment.xgoogle` | `adb shell pm enable --user 0 com.android.hotwordenrollment.xgoogle` |
 
-_Showing top 40 of 73. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
+_Showing top 40 of 71. Query `data/grabb.db` or use MCP tool `get_verified_procedure` for the full list._
 
 ## Conflict-Flagged Packages — Sources Disagree (12)
 
@@ -115,7 +116,7 @@ _Showing top 40 of 73. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `xiaomi-hyperos-xiaomi-14-adb-disable` | `adb_disable` | HyperOS 2 | `conflict_flagged` | 11 | 16 | 2026-12-23 |
 | `xiaomi-hyperos-xiaomi-14-launcher-replace` | `launcher_replace` | HyperOS 2 | `do_not_touch` | 0 | 2 | 2026-12-23 |
 | `xiaomi-hyperos-all-ad-telemetry-removal` | `ad_telemetry_removal` | HyperOS 2 | `caution` | 8 | 4 | 2026-12-23 |
-| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 231 | 39 | 2026-12-23 |
+| `xiaomi-hyperos-all-adb-disable` | `adb_disable` | Android 11, Android 13, Android 15 | `conflict_flagged` | 224 | 46 | 2026-12-23 |
 | `xiaomi-hyperos-all-adb-uninstall-user0` | `adb_uninstall_user0` | MIUI 12 | `conflict_flagged` | 40 | 6 | 2026-12-23 |
 | `xiaomi-hyperos-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `xiaomi-hyperos-all-launcher-replace` | `launcher_replace` | HyperOS 2, MIUI 12 | `do_not_touch` | 0 | 2 | 2026-12-23 |

@@ -9,7 +9,10 @@ export type PlatformId =
   | "fire_tv"
   | "samsung_oneui"
   | "xiaomi_hyperos"
-  | "android_generic";
+  | "android_generic"
+  | "webos"
+  | "tizen"
+  | "ios";
 
 export type RiskLevel =
   | "safe"

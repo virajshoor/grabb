@@ -6,6 +6,7 @@
 - **Aliases:** Galaxy Tab, Tab
 - **Firmware families:** One UI
 - **Summary counts:** 54 settled-safe · 5 conflict-flagged · 24 do-not-touch · 10 procedures
+- **Manual & recovery guide:** [Samsung Galaxy Tab manual](../manuals/samsung.md) · [Official doc](https://s7.vzw.com/is/content/VerizonWireless/Catalog%20Assets/Devices/Samsung/Galaxy-Tab-S10-plus/user-manual/samsung-galaxy-tab-s10-plus-smx828uzaa-en-ug-os14-091324-final.pdf)
 
 ## Safety Rules
 
@@ -107,10 +108,10 @@ _Showing top 40 of 54. Query `data/grabb.db` or use MCP tool `get_verified_proce
 | `samsung-oneui-samsung-galaxy-tab-adb-disable` | `adb_disable` | Android 10, Android 11, Android 12 | `safe` | 1 | 5 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-tab-ad-telemetry-removal` | `ad_telemetry_removal` | Android 10, Android 11 | `safe` | 2 | 0 | 2026-12-23 |
 | `samsung-oneui-samsung-galaxy-tab-launcher-replace` | `launcher_replace` | Android 10 | `safe` | 2 | 0 | 2026-12-23 |
-| `samsung-oneui-samsung-galaxy-tab-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 308 | 24 | 2026-12-23 |
+| `samsung-oneui-samsung-galaxy-tab-adb-uninstall-user0` | `adb_uninstall_user0` | Android 10 | `conflict_flagged` | 303 | 29 | 2026-12-23 |
 | `samsung-oneui-all-adb-uninstall-user0` | `adb_uninstall_user0` | One UI 4.0, One UI 6 | `conflict_flagged` | 12 | 0 | 2026-12-23 |
 | `samsung-oneui-all-launcher-replace` | `launcher_replace` | Android 11, Android 16 | `conflict_flagged` | 2 | 4 | 2026-12-23 |
 | `samsung-oneui-all-recovery` | `recovery` | unspecified | `caution` | 0 | 0 | 2026-12-23 |
 | `samsung-oneui-all-ad-telemetry-removal` | `ad_telemetry_removal` | Android 11, One UI 4.0 | `conflict_flagged` | 13 | 3 | 2026-12-23 |
-| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 70 | 33 | 2026-12-23 |
+| `samsung-oneui-all-adb-disable` | `adb_disable` | Android 11, Android 15, Android 16 | `conflict_flagged` | 69 | 34 | 2026-12-23 |
 | `samsung-oneui-all-rollback` | `rollback` | Android 13 | `do_not_touch` | 0 | 3 | 2026-12-23 |
